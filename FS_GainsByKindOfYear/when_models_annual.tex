@@ -1,0 +1,30 @@
+\begin{table}[htbp]\centering\footnotesize
+\caption{Annual gain of each language model over the matched historical forecast}\label{tab:whenmodelsannual}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlrlrl@{}}\toprule
+ & \multicolumn{2}{c}{Claude Haiku 5.5} & \multicolumn{2}{c}{GPT-6 Sol} & \multicolumn{2}{c}{Qwen 4}\\\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Year & Gain & 95\% interval & Gain & 95\% interval & Gain & 95\% interval\\\midrule
+2018 & $-$110.9 & [$-$146.0, $-$75.8] & 147.0 & [$-$15.7, 216.9] & $-$95.7 & [$-$142.5, $-$45.9]\\
+2019 & 51.8 & [$-$30.9, 96.1] & 14.5 & [$-$13.8, 40.5] & $-$36.8 & [$-$133.1, 64.0]\\
+2020 & $-$53.1 & [$-$134.8, 32.6] & 18.4 & [$-$15.4, 37.6] & $-$10.6 & [$-$96.5, 71.7]\\
+2021 & $-$2.5 & [$-$15.1, 10.5] & $-$0.7 & [$-$4.2, 2.8] & 6.7 & [$-$5.5, 14.0]\\
+2022 & $-$170.9 & [$-$327.0, 103.4] & 33.7 & [$-$80.3, 170.2] & 63.3 & [$-$100.1, 186.1]\\
+2023 & 428.6 & [282.9, 550.4] & 473.4 & [278.4, 576.6] & 364.5 & [206.4, 506.9]\\
+2024 & 144.4 & [50.9, 224.3] & 132.0 & [$-$140.8, 374.2] & $-$1,137.7 & [$-$1,289.9, $-$987.2]\\
+2025 & 27.4 & [$-$50.4, 70.2] & $-$44.4 & [$-$151.9, 122.5] & $-$290.1 & [$-$370.1, $-$178.6]\\
+2026 & 290.8 & [78.1, 331.0] & 156.4 & [$-$54.0, 355.9] & 17.2 & [$-$208.7, 235.3]\\
+\end{tabular*}\par
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlrlrl@{}}\midrule
+ & \multicolumn{2}{c}{gpt-oss-120b} & \multicolumn{2}{c}{Nemotron 3.5} & \multicolumn{2}{c}{}\\\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Year & Gain & 95\% interval & Gain & 95\% interval &  & \\\midrule
+2018 & $-$157.9 & [$-$196.1, $-$118.3] & 119.9 & [79.2, 155.5] &  & \\
+2019 & 60.3 & [$-$20.1, 94.5] & 69.7 & [$-$4.3, 86.0] &  & \\
+2020 & $-$31.7 & [$-$119.3, 57.7] & 16.3 & [$-$67.6, 72.1] &  & \\
+2021 & 2.0 & [$-$10.9, 14.7] & 6.0 & [$-$6.8, 14.3] &  & \\
+2022 & $-$63.1 & [$-$217.1, 201.7] & $-$109.5 & [$-$211.1, 64.4] &  & \\
+2023 & $-$469.0 & [$-$739.9, $-$208.9] & $-$807.5 & [$-$1,068.7, $-$552.0] &  & \\
+2024 & $-$672.5 & [$-$758.4, $-$584.9] & $-$322.8 & [$-$390.6, $-$254.6] &  & \\
+2025 & $-$126.1 & [$-$185.2, $-$23.7] & $-$149.1 & [$-$266.0, 57.7] &  & \\
+2026 & 120.1 & [61.0, 181.3] & $-$44.6 & [$-$100.6, 14.2] &  & \\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Million lei. The gain is the absolute error of the matched historical forecast in combined tax liability less that of the model, so positive values favour the model. Brackets give paired 95\% intervals from 3{,}000 replicates, on the same firms and weights as Table~\mref{tab:whenmodels} of the paper. The Claude Haiku 5.5 columns repeat the first gain and its interval in Table~\ref{tab:when}. Nemotron 3.5 is asked in yes-or-no form and cannot call the calculator (Table~\ref{tab:nemotron}).\end{minipage}\end{table}

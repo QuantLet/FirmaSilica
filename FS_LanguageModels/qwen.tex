@@ -1,0 +1,21 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Combined tax liability forecasts for Qwen 4 and Claude Haiku 5.5}\label{tab:qwen}
+\smallskip
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+ & \multicolumn{3}{c}{Absolute error} & \multicolumn{2}{c}{Reduction in error from using Qwen 4}\\\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Period & \shortstack{Matched\\historical} & \shortstack{Claude\\Haiku 5.5} & Qwen 4 & \shortstack{Relative to\\the matched\\historical} & \shortstack{Relative to\\Claude\\Haiku 5.5}\\\midrule
+2018 & 190.0 & 300.9 & 285.7 & $-$95.7 [$-$142.5, $-$45.9] & 15.2 [$-$18.3, 50.9]\\
+2019 & 73.8 & 22.0 & 110.6 & $-$36.8 [$-$133.1, 64.0] & $-$88.6 [$-$144.5, $-$12.9]\\
+2020 & 43.5 & 96.6 & 54.1 & $-$10.6 [$-$96.5, 71.7] & 42.5 [16.6, 66.8]\\
+2021 & 10.0 & 12.6 & 3.3 & 6.7 [$-$5.5, 14.0] & 9.3 [1.5, 13.1]\\
+2022 & 65.1 & 236.1 & 1.9 & 63.3 [$-$100.1, 186.1] & 234.2 [$-$28.3, 282.9]\\
+2023 & 509.3 & 80.8 & 144.8 & 364.5 [206.4, 506.9] & $-$64.1 [$-$178.6, 43.8]\\
+2024 & 253.2 & 108.8 & 1,390.9 & $-$1,137.7 [$-$1,289.9, $-$987.2] & $-$1,282.1 [$-$1,399.5, $-$1,142.6]\\
+2025 & 42.4 & 15.0 & 332.5 & $-$290.1 [$-$370.1, $-$178.6] & $-$317.5 [$-$389.6, $-$158.7]\\
+2026 & 291.1 & 0.3 & 273.9 & 17.2 [$-$208.7, 235.3] & $-$273.6 [$-$325.0, $-$55.9]\\
+\midrule
+Mean, 2018--2026 & 164.3 & 97.0 & 288.6 & $-$124.4 [$-$169.3, $-$82.1] & $-$191.6 [$-$223.6, $-$155.5]\\
+Mean, 2023--2026 & 274.0 & 51.2 & 535.5 & $-$261.5 [$-$339.2, $-$180.5] & $-$484.3 [$-$522.5, $-$400.4]\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Million lei. The firms, the weights and the valuation are those of Table~\mref{tab:errheat} of the paper. Both models answer as AI owners for all 12{,}800 firms each year. The last two columns give the comparator's absolute error less that of Qwen 4, with paired 95\% intervals from 3{,}000 replicates. Positive values favour Qwen 4. The last two rows give means per year over the years named.\end{minipage}\end{table}

@@ -1,0 +1,20 @@
+\begin{table}[htbp]\centering\footnotesize
+\caption{Claude Haiku 5.5's gain by year and the share of firms affected by the change of rules}\label{tab:when}
+\begin{tabular*}{.8\linewidth}{@{\extracolsep{\fill}}lrrrrl@{}}\toprule
+ & Firms & \multicolumn{2}{c}{Absolute error} & \multicolumn{2}{c}{Gain of Claude Haiku 5.5}\\\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Year & affected (\%) & \shortstack{Matched\\historical} & \shortstack{Claude\\Haiku 5.5} & Gain & 95\% interval\\\midrule
+2018 & 3.1 & 190.0 & 300.9 & $-$110.9 & [$-$146.0, $-$75.8]\\
+2019 & 0 & 73.8 & 22.0 & 51.8 & [$-$30.9, 96.1]\\
+2020 & 0 & 43.5 & 96.6 & $-$53.1 & [$-$134.8, 32.6]\\
+2021 & 0 & 10.0 & 12.6 & $-$2.5 & [$-$15.1, 10.5]\\
+2022 & 0 & 65.1 & 236.1 & $-$170.9 & [$-$327.0, 103.4]\\
+2023 & 46.2 & 509.3 & 80.8 & 428.6 & [282.9, 550.4]\\
+2024 & 41.2 & 253.2 & 108.8 & 144.4 & [50.9, 224.3]\\
+2025 & 6.7 & 42.4 & 15.0 & 27.4 & [$-$50.4, 70.2]\\
+2026 & 42.2 & 291.1 & 0.3 & 290.8 & [78.1, 331.0]\\
+\midrule
+\multicolumn{2}{@{}l}{No change, 2019--2022} & 48.1 & 91.8 & $-$43.7 & [$-$92.2, 28.4]\\
+\multicolumn{2}{@{}l}{Change, 2018 and 2023--2026} & 257.2 & 101.1 & 156.1 & [95.4, 182.5]\\
+\multicolumn{2}{@{}l}{All years, 2018--2026} & 164.3 & 97.0 & 67.3 & [26.0, 98.7]\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{.8\linewidth}\footnotesize Million lei. Claude Haiku 5.5 and the matched historical forecast use the accounts of $t-2$ for year $t$. The gain is the absolute error of the historical forecast in combined tax liability less that of Claude Haiku 5.5, so positive values favour Claude Haiku 5.5. Brackets give paired 95\% intervals from 3{,}000 replicates, which reflect the sampling of firms with the answers of the model held fixed. A firm is affected when its eligibility, its rate of microenterprise tax or the amount of that tax differs between the rules of year $t$ and those of $t-1$. Both sets of rules are applied to the accounts shown in the prompt. Eligibility refers to the revenue ceiling and the employment condition, and a firm with no reported number of employees is counted as having none. The share leaves out the option to pay profit tax of 2018 and the choice of regime opened in 2023. It also leaves out the limits on ownership and on consulting revenue of 2023, and the tighter ownership limit and the joint test on linked firms of 2024. It counts a firm that fails the ceiling or the employment condition under both sets of rules when its rate or the test it fails changes. Shares use the survey weights and refer to firms of any prior regime whose prompt reports revenue and activity, between 81\% and 92\% of the weighted panel (Appendix~\ref{app:exposure}). The last three rows give means per year.\end{minipage}\end{table}

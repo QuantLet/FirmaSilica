@@ -1,0 +1,21 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Combined tax liability forecasts for Nemotron 3.5 and Claude Haiku 5.5}\label{tab:nemotron}
+\smallskip
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+ & \multicolumn{3}{c}{Absolute error} & \multicolumn{2}{c}{Reduction in error from using Nemotron 3.5}\\\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Period & \shortstack{Matched\\historical} & \shortstack{Claude\\Haiku 5.5} & Nemotron 3.5 & \shortstack{Relative to\\the matched\\historical} & \shortstack{Relative to\\Claude\\Haiku 5.5}\\\midrule
+2018 & 190.0 & 300.9 & 70.1 & 119.9 [79.2, 155.5] & 230.8 [206.2, 251.3]\\
+2019 & 73.8 & 22.0 & 4.1 & 69.7 [$-$4.3, 86.0] & 17.9 [$-$36.5, 40.3]\\
+2020 & 43.5 & 96.6 & 27.2 & 16.3 [$-$67.6, 72.1] & 69.4 [29.6, 91.7]\\
+2021 & 10.0 & 12.6 & 4.1 & 6.0 [$-$6.8, 14.3] & 8.5 [1.6, 11.8]\\
+2022 & 65.1 & 236.1 & 174.6 & $-$109.5 [$-$211.1, 64.4] & 61.5 [$-$190.6, 311.3]\\
+2023 & 509.3 & 80.8 & 1,316.8 & $-$807.5 [$-$1,068.7, $-$552.0] & $-$1,236.1 [$-$1,411.6, $-$981.2]\\
+2024 & 253.2 & 108.8 & 576.0 & $-$322.8 [$-$390.6, $-$254.6] & $-$467.2 [$-$539.4, $-$380.6]\\
+2025 & 42.4 & 15.0 & 191.5 & $-$149.1 [$-$266.0, 57.7] & $-$176.5 [$-$247.0, 27.2]\\
+2026 & 291.1 & 0.3 & 335.7 & $-$44.6 [$-$100.6, 14.2] & $-$335.4 [$-$378.0, $-$122.7]\\
+\midrule
+Mean, 2018--2026 & 164.3 & 97.0 & 300.0 & $-$135.7 [$-$173.4, $-$93.5] & $-$203.0 [$-$238.3, $-$150.3]\\
+Mean, 2023--2026 & 274.0 & 51.2 & 605.0 & $-$331.0 [$-$405.5, $-$244.5] & $-$553.8 [$-$602.7, $-$448.8]\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Million lei. The firms, the weights and the valuation are those of Table~\mref{tab:errheat} of the paper. Nemotron 3.5 Decision 8B answers as the AI owner for all 12{,}800 firms each year. It receives the prompt given to Claude Haiku 5.5 without the sentence on the calculator, answers a yes-or-no question and returns the probability of a positive answer. The last two columns give the comparator's absolute error less that of Nemotron 3.5, with paired 95\% intervals from 3{,}000 replicates. Positive values favour Nemotron 3.5. The last two rows give means per year over the years named.\end{minipage}\end{table}

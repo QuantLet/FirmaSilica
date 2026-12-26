@@ -1,0 +1,5 @@
+year,err_haiku,signed_haiku,err_mech_t2_m,signed_mech_t2_m,err_mech_t2_p,signed_mech_t2_p,err_mech_t2_m_k,signed_mech_t2_m_k,err_mech_t2_p_k,signed_mech_t2_p_k,mech_t2_m_less_haiku,mech_t2_m_less_haiku_lo,mech_t2_m_less_haiku_hi,mech_t2_p_less_haiku,mech_t2_p_less_haiku_lo,mech_t2_p_less_haiku_hi,mech_t2_m_k_less_haiku,mech_t2_m_k_less_haiku_lo,mech_t2_m_k_less_haiku_hi,mech_t2_p_k_less_haiku,mech_t2_p_k_less_haiku_lo,mech_t2_p_k_less_haiku_hi
+2018-2026,96.989,,369.209,,1052.709,,290.713,,937.993,,272.22,218.534,305.726,955.721,905.426,985.369,193.724,135.001,239.513,841.004,789.1,875.882
+without 2022,79.602,,382.438,,377.204,,294.129,,248.149,,302.834,253.356,327.112,297.601,250.729,321.316,214.526,159.341,257.062,168.545,115.668,198.792
+2023-2026,51.21,,635.78,,635.78,,459.165,,377.668,,584.57,496.8,626.015,584.57,496.8,626.015,407.955,303.09,487.775,326.46,224.34,383.47
+2024-2026,41.36,,414.557,,414.557,,155.717,,98.343,,373.193,270.28,410.697,373.193,270.28,410.697,114.357,15.153,194.287,56.983,-34.597,96.617

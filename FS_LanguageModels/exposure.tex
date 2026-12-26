@@ -1,0 +1,18 @@
+\begin{table}[htbp]\centering\footnotesize
+\caption{Exposure to a change of rules and the exposure rule}\label{tab:exposure}
+\setlength{\tabcolsep}{3.5pt}\begin{tabular}{lrrrlrrrrr}\toprule
+ & \multicolumn{3}{c}{Exposed firms (\%)} & & & \multicolumn{2}{c}{Claude Haiku 5.5} & \multicolumn{2}{c}{GPT-6 Sol}\\\cmidrule(lr){2-4}\cmidrule(lr){7-8}\cmidrule(l){9-10}
+Year & Micro tax & \shortstack{Of which\\admitted} & \shortstack{With dividend\\tax} & Forecast used & \shortstack{Matched\\historical} & Model & Rule & Model & Rule\\\midrule
+2018 & 3.1 & 3.1 & 3.1 & Language model & 190.0 & 300.9 & 300.9 & 43.0 & 43.0\\
+2019 & 0 & 0 & 0 & Historical & 73.8 & 22.0 & 73.8 & 59.3 & 73.8\\
+2020 & 0 & 0 & 0 & Historical & 43.5 & 96.6 & 43.5 & 25.1 & 43.5\\
+2021 & 0 & 0 & 0 & Historical & 10.0 & 12.6 & 10.0 & 10.8 & 10.0\\
+2022 & 0 & 0 & 0 & Historical & 65.1 & 236.1 & 65.1 & 31.4 & 65.1\\
+2023 & 46.2 & 46.0 & 84.7 & Language model & 509.3 & 80.8 & 80.8 & 35.9 & 35.9\\
+2024 & 41.2 & 26.2 & 41.2 & Language model & 253.2 & 108.8 & 108.8 & 121.1 & 121.1\\
+2025 & 6.7 & 6.5 & 56.4 & Language model & 42.4 & 15.0 & 15.0 & 86.8 & 86.8\\
+2026 & 42.2 & 21.0 & 66.8 & Language model & 291.1 & 0.3 & 0.3 & 134.7 & 134.7\\
+\midrule
+Mean & & & & & 164.3 & 97.0 & 77.6 & 60.9 & 68.2\\
+\bottomrule\end{tabular}\par\smallskip
+\begin{minipage}{.95\linewidth}\footnotesize Absolute errors in combined tax, million lei. A firm is exposed, and counted as affected in Table~\ref{tab:when}, when its microenterprise tax, its rate or its eligibility differs between the rules of year $t$ and those of $t-1$. The tax calculator returns the three on the accounts shown in the prompt. Eligibility refers to the revenue ceiling and the employment condition, and a firm with no reported number of employees is counted as having none. The calculator returns a rate for every firm, so the first share also counts a firm that fails either test under both sets of rules when its rate or the test it fails changes. The second share leaves these firms out. The third share also counts a change in the tax on dividends. The rule uses the language model in the years marked and the matched historical forecast in the others.\end{minipage}\end{table}

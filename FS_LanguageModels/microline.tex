@@ -1,0 +1,17 @@
+\begin{table}[H]\centering\footnotesize
+\caption{Microenterprise tax alone}\label{tab:microline}
+\setlength{\tabcolsep}{3pt}\begin{tabular}{lrrrrrrr}\toprule
+Year & \shortstack{Matched\\historical} & \shortstack{Claude\\Haiku 5.5} & \shortstack{GPT-6\\Sol} & Qwen 4 & \shortstack{gpt-oss-\\120b} & \shortstack{Nemotron\\3.5} & \shortstack{Matched historical\\less Claude\\Haiku 5.5}\\\midrule
+2018 & 240.3 & 52.0 & 666.7 & 40.2 & 101.9 & 363.6 & 188.4 [168.2, 208.9]\\
+2019 & 98.6 & 166.6 & 207.9 & 243.4 & 166.2 & 355.0 & $-$68.0 [$-$92.6, $-$43.1]\\
+2020 & 92.7 & 76.2 & 204.6 & 284.8 & 86.4 & 332.3 & 16.4 [$-$5.6, 38.7]\\
+2021 & 6.5 & 4.4 & 33.6 & 41.2 & 4.9 & 42.9 & 2.1 [$-$0.9, 4.8]\\
+2022 & 795.3 & 94.7 & 275.6 & 382.1 & 156.1 & 409.4 & 700.6 [630.3, 769.1]\\
+2023 & 34.4 & 133.8 & 95.9 & 159.6 & 296.8 & 503.9 & $-$99.4 [$-$170.3, $-$13.9]\\
+2024 & 1,521.7 & 179.5 & 569.5 & 2,137.1 & 349.8 & 545.5 & 1,342.2 [1,076.5, 1,615.7]\\
+2025 & 583.4 & 124.2 & 106.4 & 480.0 & 434.6 & 1,051.0 & 459.2 [423.0, 494.0]\\
+2026 & 86.0 & 11.5 & 50.0 & 47.1 & 68.2 & 125.0 & 74.6 [63.2, 81.8]\\
+\midrule
+Mean, 2018--2026 & 384.3 & 93.7 & 245.6 & 423.9 & 185.0 & 414.3 & 290.7 [257.3, 322.8]\\
+\bottomrule\end{tabular}\par\smallskip
+\begin{minipage}{.97\linewidth}\footnotesize Absolute error in microenterprise tax, million lei, calculated on the same accounts as combined tax and excluding the profit tax of firms that leave the regime. The last column gives paired 95\% intervals from 3{,}000 replicates. Means use unrounded errors.\end{minipage}\end{table}

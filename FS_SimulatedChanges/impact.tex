@@ -1,0 +1,22 @@
+\begin{table}[!tb]\centering\footnotesize
+\caption{Simulated changes in combined tax liability on the panel}\label{tab:ownerchanges}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlrlrl@{}}\toprule
+ & \multicolumn{2}{c}{Enacted rules,} & \multicolumn{2}{c}{Change in} & \multicolumn{2}{c}{Total change}\\
+Model & \multicolumn{2}{c}{probabilities fixed} & \multicolumn{2}{c}{probabilities} & \multicolumn{2}{c}{}\\\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+\multicolumn{7}{@{}l}{\emph{2024, introduction of the higher rate}}\\
+Claude Haiku 5.5 & $+$2,943.4 & [2,839.9, 3,049.5] & $-$220.1 & [$-$288.4, $-$150.9] & $+$2,723.3 & [2,613.7, 2,833.4]\\
+GPT-6 Sol & $+$2,829.4 & [2,730.9, 2,927.5] & $-$185.8 & [$-$252.5, $-$118.5] & $+$2,643.6 & [2,540.3, 2,750.0]\\
+Qwen 4 & $+$2,319.9 & [2,231.3, 2,408.4] & $+$761.7 & [641.3, 887.9] & $+$3,081.5 & [2,934.9, 3,228.2]\\
+gpt-oss-120b & $+$2,159.3 & [2,081.0, 2,238.7] & $-$73.9 & [$-$142.2, $-$0.8] & $+$2,085.5 & [1,981.3, 2,194.9]\\
+Nemotron 3.5 & $+$3,347.4 & [3,233.0, 3,462.5] & $+$475.4 & [425.8, 523.8] & $+$3,822.8 & [3,707.3, 3,941.8]\\
+Average of the first two & $+$2,886.4 & [2,786.3, 2,986.9] & $-$202.9 & [$-$261.3, $-$144.0] & $+$2,683.4 & [2,582.4, 2,785.8]\\
+\midrule \multicolumn{7}{@{}l}{\emph{2025, reduction in the eligibility ceiling}}\\
+Claude Haiku 5.5 & $+$266.7 & [166.2, 377.7] & $-$41.0 & [$-$116.4, 35.7] & $+$225.7 & [73.6, 391.8]\\
+GPT-6 Sol & $+$336.1 & [236.3, 445.6] & $+$89.6 & [15.9, 166.2] & $+$425.7 & [276.1, 590.4]\\
+Qwen 4 & $+$253.3 & [154.0, 362.8] & $+$67.2 & [$-$38.7, 177.5] & $+$320.5 & [147.8, 511.5]\\
+gpt-oss-120b & $+$197.9 & [80.1, 322.8] & $-$68.0 & [$-$161.0, 25.3] & $+$129.9 & [$-$56.8, 325.0]\\
+Nemotron 3.5 & $+$198.1 & [64.4, 347.7] & $+$41.3 & [$-$45.5, 131.0] & $+$239.4 & [41.1, 452.3]\\
+Average of the first two & $+$301.4 & [202.5, 413.5] & $+$24.3 & [$-$44.5, 98.1] & $+$325.7 & [178.7, 481.4]\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Million lei, with 95\% intervals in brackets. We use survey weights and value liabilities on the accounts of the preceding year for the 12{,}240 firms with both tax bills in 2024 and 12{,}268 in 2025. The first pair of columns gives the change in liability when the enacted rates and ceiling replace the preceding ones and each firm keeps the probability given under the preceding rules. The second pair gives the further change when the probability given under the enacted rules replaces it, and the third is their sum. The intervals use 3{,}000 paired replicates and hold the answers fixed. Totals use unrounded amounts. The last row of each panel averages the probabilities of Claude Haiku 5.5 and GPT-6 Sol. Under the preceding rules GPT-6 Sol and gpt-oss-120b are asked only about the firms whose two tax bills differ under either set of rules, 10{,}079 in 2024 and 10{,}275 in 2025. The answers of the other firms cannot change combined tax liability. The tax calculation varies only the rates in 2024 and the ceiling in 2025. The probabilities can also reflect other changes in the prompts, including the linked-enterprise test in 2024 and the removal of the limit on consulting revenue in 2025. Online Appendix Table~\sref{tab:ownerchangestax} gives each tax.\end{minipage}\end{table}

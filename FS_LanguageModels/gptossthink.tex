@@ -1,0 +1,21 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{gpt-oss-120b with high and low reasoning on a subsample of 1{,}280 firms a year}\label{tab:gptossthink}
+\smallskip
+\setlength{\tabcolsep}{1.4pt}
+\scriptsize\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}\toprule
+ & \multicolumn{4}{c}{Absolute error} & \multicolumn{2}{c}{Reduction from gpt-oss-120b with high reasoning}\\\cmidrule(lr){2-5}\cmidrule(l){6-7}
+Period & \shortstack{Matched\\historical} & \shortstack{Claude\\Haiku 5.5} & \shortstack{gpt-oss-120b,\\high reasoning} & \shortstack{gpt-oss-120b,\\low reasoning} & \shortstack{Relative to\\the matched\\historical} & \shortstack{Relative to\\Claude\\Haiku 5.5}\\\midrule
+2018 & 297.8 & 290.3 & 152.6 & 350.1 & 145.2 [9.7, 269.6] & 137.7 [65.3, 199.7]\\
+2019 & 101.5 & 49.7 & 47.7 & 54.4 & 53.8 [$-$85.9, 134.4] & 2.0 [$-$129.7, 123.6]\\
+2020 & 8.4 & 72.8 & 9.8 & 75.0 & $-$1.4 [$-$67.4, 45.9] & 63.0 [$-$99.6, 114.2]\\
+2021 & 29.3 & 5.3 & 27.1 & 10.6 & 2.2 [$-$9.0, 13.0] & $-$21.8 [$-$30.1, 21.1]\\
+2022 & 165.4 & 341.8 & 356.1 & 365.8 & $-$190.8 [$-$497.7, 205.2] & $-$14.3 [$-$220.9, 205.6]\\
+2023 & 479.3 & 68.4 & 568.3 & 1,142.9 & $-$89.0 [$-$542.6, 408.7] & $-$499.8 [$-$862.7, 302.5]\\
+2024 & 149.9 & 83.1 & 58.4 & 675.0 & 91.5 [$-$414.1, 387.5] & 24.7 [$-$271.8, 275.9]\\
+2025 & 216.9 & 180.8 & 61.7 & 293.7 & 155.2 [$-$133.6, 290.6] & 119.1 [$-$143.1, 221.4]\\
+2026 & 578.3 & 219.8 & 277.4 & 362.8 & 301.0 [59.3, 504.3] & $-$57.6 [$-$221.4, 102.7]\\
+\midrule
+Mean, 2018--2026 & 225.2 & 145.8 & 173.2 & 370.1 & 52.0 [$-$51.0, 123.4] & $-$27.5 [$-$107.4, 69.5]\\
+Mean, 2023--2026 & 356.1 & 138.0 & 241.4 & 618.6 & 114.7 [$-$102.4, 255.1] & $-$103.4 [$-$254.6, 106.1]\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Million lei. The subsample and the weights are those of Table~\ref{tab:qwenthink}. All four forecasts are evaluated on the firms with a valid answer from gpt-oss-120b with high reasoning (11{,}520 of 11{,}520). The last two columns give the comparator's absolute error less that of gpt-oss-120b with high reasoning, with paired 95\% intervals from 3{,}000 replicates. Means use unrounded errors.\end{minipage}\end{table}

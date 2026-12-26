@@ -1,0 +1,2 @@
+years,seed,draws,valued,cells,active,movable,baseline_signed,observed_signed,expected_signed,exact_sd,sim_signed,sim_sd,mean_abs,median_abs,lo_abs,hi_abs,at_least_as_close,within_cell_covariance_term,baseline_signed_abs,observed_signed_abs,expected_signed_abs,sim_signed_abs
+mean of the nine years,20263238.0,10000.0,12024.111,300.667,278.222,11995.222,142.855,96.918,248.345,24.438,248.264,24.463,249.623,250.178,204.455,291.749,62.889,-151.427,157.851,96.988,248.345,248.264

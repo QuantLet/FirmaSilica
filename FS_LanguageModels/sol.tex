@@ -1,0 +1,21 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Combined tax liability forecasts for GPT-6 Sol and Claude Haiku 5.5}\label{tab:sol}
+\smallskip
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+ & \multicolumn{3}{c}{Absolute error} & \multicolumn{2}{c}{Reduction in error from using GPT-6 Sol}\\\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Period & \shortstack{Matched\\historical} & \shortstack{Claude\\Haiku 5.5} & GPT-6 Sol & \shortstack{Relative to\\the matched\\historical} & \shortstack{Relative to\\Claude\\Haiku 5.5}\\\midrule
+2018 & 190.0 & 300.9 & 43.0 & 147.0 [$-$15.7, 216.9] & 257.9 [76.8, 341.1]\\
+2019 & 73.8 & 22.0 & 59.3 & 14.5 [$-$13.8, 40.5] & $-$37.3 [$-$87.7, 56.6]\\
+2020 & 43.5 & 96.6 & 25.1 & 18.4 [$-$15.4, 37.6] & 71.5 [$-$21.9, 131.0]\\
+2021 & 10.0 & 12.6 & 10.8 & $-$0.7 [$-$4.2, 2.8] & 1.8 [$-$12.5, 15.2]\\
+2022 & 65.1 & 236.1 & 31.4 & 33.7 [$-$80.3, 170.2] & 204.6 [$-$54.0, 301.7]\\
+2023 & 509.3 & 80.8 & 35.9 & 473.4 [278.4, 576.6] & 44.8 [$-$60.1, 106.5]\\
+2024 & 253.2 & 108.8 & 121.1 & 132.0 [$-$140.8, 374.2] & $-$12.3 [$-$239.2, 228.8]\\
+2025 & 42.4 & 15.0 & 86.8 & $-$44.4 [$-$151.9, 122.5] & $-$71.8 [$-$128.0, 95.5]\\
+2026 & 291.1 & 0.3 & 134.7 & 156.4 [$-$54.0, 355.9] & $-$134.4 [$-$154.8, 63.1]\\
+\midrule
+Mean, 2018--2026 & 164.3 & 97.0 & 60.9 & 103.4 [50.9, 144.4] & 36.1 [$-$10.4, 82.0]\\
+Mean, 2023--2026 & 274.0 & 51.2 & 94.6 & 179.4 [73.1, 272.4] & $-$43.4 [$-$105.2, 49.7]\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Million lei. The firms, the weights and the valuation are those of Table~\mref{tab:errheat} of the paper. Both models answer as AI owners for all 12{,}800 firms each year. The last two columns give the comparator's absolute error less that of GPT-6 Sol, with paired 95\% intervals from 3{,}000 replicates. Positive values favour GPT-6 Sol. The last two rows give means per year over the years named.\end{minipage}\end{table}

@@ -1,0 +1,3 @@
+year,err_regression_t2,signed_regression_t2,gain_vs_regression_t2,lo_regression_t2,hi_regression_t2,err_boosting_t2,signed_boosting_t2,gain_vs_boosting_t2,lo_boosting_t2,hi_boosting_t2,err_haiku,signed_haiku
+2018-2026,491.429,,394.44,350.211,420.206,339.948,,242.96,196.824,280.561,96.989,
+without 2024-2025,418.797,,311.777,266.131,344.534,331.639,,224.62,179.133,269.363,107.019,
