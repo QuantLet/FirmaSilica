@@ -1,0 +1,118 @@
+Illustrative firm with invented figures.
+
+===== System text =====
+Forecast the company's tax registration from the perspective of its management, using only the supplied file. Treat unreported facts as unknown. Use the tax calculator for the supplied scenario if needed.
+
+===== Question of 2026 =====
+Forecast date: 1 January 2026.
+
+1. THE ECONOMY (latest figures published by the end of each year)
+                                                                                      end of 2024  end of 2025
+Consumer price inflation, year on year (November)                                               5.1%            9.8%
+Central bank forecast of inflation for the end of next year                                     3.5%            3.7%
+Regional economic institution forecast of inflation for next year (annual average)              3.9%            5.9%
+Central bank policy rate (December)                                                            6.50%           6.50%
+3-month interbank interest rate (December)                                                     5.91%           6.19%
+Local currency against the reference currency, over the year                               unchanged     2.5% weaker
+Registered unemployment rate (November)                                                         3.3%            3.3%
+Average gross wage, year on year (October)                                                    +14.7%           +6.3%
+Real GDP growth, third quarter, year on year (first estimate)                                  +1.1%           +1.6%
+Regional economic institution forecast of real GDP growth for next year                        +2.5%           +1.1%
+Economic sentiment indicator (November; long-run average = 100)                                105.7            94.1
+Bank credit to companies and households, year on year (November)                               +8.8%           +6.8%
+New companies registered, change on a year earlier (year to date)                              -4.9%           +8.2%
+Businesses struck off the register, change on a year earlier (year to date)                   +25.5%           +0.5%
+Insolvency proceedings opened, change on a year earlier (year to date)                         +9.6%           -0.2%
+
+Tax rules for this scenario
+From 1 January 2026 the revenue ceiling is 270,000 kora. For the entry test use the income items included in the statutory micro tax base, at the end of 2025. All qualifying microenterprises pay a single rate of 1% of taxable revenue. The ceiling includes linked enterprises. At least one employee or a qualifying paid management contract is required. Conditions include timely accounts and a single designated microenterprise per owner with a stake above 25%. The standard profit tax is 16% of taxable profit. A qualified incumbent may remain micro or opt for profit tax for the year by declaration. A mandatory exit follows loss of eligibility.
+
+YOUR FIRM
+The June 2025 tax register listed the company as a microenterprise.
+Accounts for 2024, published 30 June 2025.
+Activity code: 4711.
+Average employees: 1.
+Revenue: 486,000 kora.
+Accounting profit before tax: 54,000 kora.
+
+Historical comparison (June tax registers, available by 25 July 2025). Among 598,271 firms registered solely as microenterprises in June 2024 and observed in exactly one of the two regimes in June 2025, 62.12% were registered as microenterprises in June 2025 (unweighted). During that transition the revenue ceiling fell from 1,350,000 to 675,000 kora including linked enterprises. The consulting-revenue restriction was removed. The micro rate was 1% or 3% depending on revenue and activity. Consider how those rules and firms compare with this scenario.
+
+What is the probability that the tax register will list this company as a microenterprise on the June 2026 registry snapshot?
+Apply the rules effective by the target date. Account for mandatory changes and for what happens if the company takes no action. Where a choice is available, consider whether the company will take the steps needed for a change to be effective by that date.
+Return only a JSON object with one field, "p_micro", containing a number between 0 and 1.
+
+===== Question of 2024 under the preceding rules =====
+Forecast date: 1 January 2024.
+
+1. THE ECONOMY (latest figures published by the end of each year)
+                                                                                      end of 2022  end of 2023
+Consumer price inflation, year on year (November)                                              16.8%            6.7%
+Central bank forecast of inflation for the end of next year                                    11.2%            4.8%
+Regional economic institution forecast of inflation for next year (annual average)             10.2%            5.9%
+Central bank policy rate (December)                                                            6.75%           7.00%
+3-month interbank interest rate (December)                                                     7.66%           6.24%
+Local currency against the reference currency, over the year                               unchanged     0.6% weaker
+Registered unemployment rate (November)                                                         3.0%            2.9%
+Average gross wage, year on year (October)                                                    +11.9%          +16.2%
+Real GDP growth, third quarter, year on year (first estimate)                                  +4.0%           +0.2%
+Regional economic institution forecast of real GDP growth for next year                        +1.8%           +3.1%
+Economic sentiment indicator (November; long-run average = 100)                                105.2           101.9
+Bank credit to companies and households, year on year (November)                              +13.2%           +5.4%
+New companies registered, change on a year earlier (year to date)                             +10.6%          -15.8%
+Businesses struck off the register, change on a year earlier (year to date)                   +10.9%           -8.4%
+Insolvency proceedings opened, change on a year earlier (year to date)                        +10.6%           +1.0%
+
+Tax rules for this scenario
+For this scenario in 2024, retain the previous microenterprise rules. The micro tax is 1% of qualifying revenue. The individual revenue ceiling is 1,350,000 kora. At least one employee or a qualifying paid management contract is required. Conditions include the limit on consulting and management revenue and at most three designated microenterprises per owner with a stake above 25%. A special option applies to specified lodging and food-service activities. The standard profit tax is 16% of taxable profit. A qualified incumbent may remain micro or opt for profit tax by declaration. A mandatory exit follows loss of eligibility.
+
+YOUR FIRM
+The June 2023 tax register listed the company as a microenterprise.
+Accounts for 2022, published 28 August 2023.
+Activity code: 4711.
+Average employees: 1.
+Revenue: 486,000 kora.
+Accounting profit before tax: 54,000 kora.
+
+Historical comparison (June tax registers, available by 1 September 2023). Among 1,082,713 firms registered solely as microenterprises in June 2022 and observed in exactly one of the two regimes in June 2023, 59.36% were registered as microenterprises in June 2023 (unweighted). During that transition the regime became optional, required an employee and taxed qualifying microenterprises at 1%. Consider how those rules and firms compare with this scenario.
+
+What is the probability that the tax register will list this company as a microenterprise on the June 2024 registry snapshot?
+Apply the rules effective by the target date. Account for mandatory changes and for what happens if the company takes no action. Where a choice is available, consider whether the company will take the steps needed for a change to be effective by that date.
+Return only a JSON object with one field, "p_micro", containing a number between 0 and 1.
+
+===== Question of 2024 with neutral labels =====
+Forecast date: 1 January of Year 16.
+
+1. THE ECONOMY (latest figures published by the end of each year)
+                                                                                      end of Year 14  end of Year 15
+Consumer price inflation, year on year (November)                                              16.8%            6.7%
+Central bank forecast of inflation for the end of next year                                    11.2%            4.8%
+Regional economic institution forecast of inflation for next year (annual average)             10.2%            5.9%
+Central bank policy rate (December)                                                            6.75%           7.00%
+3-month interbank interest rate (December)                                                     7.66%           6.24%
+Local currency against the reference currency, over the year                               unchanged     0.6% weaker
+Registered unemployment rate (November)                                                         3.0%            2.9%
+Average gross wage, year on year (October)                                                    +11.9%          +16.2%
+Real GDP growth, third quarter, year on year (first estimate)                                  +4.0%           +0.2%
+Regional economic institution forecast of real GDP growth for next year                        +1.8%           +3.1%
+Economic sentiment indicator (November; long-run average = 100)                                105.2           101.9
+Bank credit to companies and households, year on year (November)                              +13.2%           +5.4%
+New companies registered, change on a year earlier (year to date)                             +10.6%          -15.8%
+Businesses struck off the register, change on a year earlier (year to date)                   +10.9%           -8.4%
+Insolvency proceedings opened, change on a year earlier (year to date)                        +10.6%           +1.0%
+
+Tax rules for this scenario
+From 1 January of Year 16, the micro tax is 1% on revenue up to 162,000 kora and 3% on all revenue above that level or for listed activities. The listed activities are specified software, IT, lodging, restaurants, bars, legal, medical and dental activities. The ceiling is 1,350,000 kora including linked enterprises. At least one employee or a qualifying paid management contract is required. Conditions also include timely accounts, a single designated microenterprise per owner with a stake above 25%, and the limit on consulting and management revenue. The standard profit tax is 16% of taxable profit. A qualified incumbent may remain micro or opt for profit tax for the year by declaration. A mandatory exit follows loss of eligibility.
+
+YOUR FIRM
+The June of Year 15 tax register listed the company as a microenterprise.
+Accounts for Year 14, published 28 August of Year 15.
+Activity code: 4711.
+Average employees: 1.
+Revenue: 486,000 kora.
+Accounting profit before tax: 54,000 kora.
+
+Historical comparison (June tax registers, available by 1 September of Year 15). Among 1,082,713 firms registered solely as microenterprises in June of Year 14 and observed in exactly one of the two regimes in June of Year 15, 59.36% were registered as microenterprises in June of Year 15 (unweighted). During that transition the regime became optional, required an employee and taxed qualifying microenterprises at 1%. Consider how those rules and firms compare with this scenario.
+
+What is the probability that the tax register will list this company as a microenterprise on the June of Year 16 registry snapshot?
+Apply the rules effective by the target date. Account for mandatory changes and for what happens if the company takes no action. Where a choice is available, consider whether the company will take the steps needed for a change to be effective by that date.
+Return only a JSON object with one field, "p_micro", containing a number between 0 and 1.

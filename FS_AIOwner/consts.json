@@ -1,0 +1,129 @@
+{
+ "TOOL": {
+  "type": "function",
+  "function": {
+   "name": "tax_calculator",
+   "description": "Illustrative fiscal calculator in kora. Defaults use only the displayed accounts as an unchanged illustrative scenario. Supply any missing inputs yourself. Calculations do not establish eligibility.",
+   "parameters": {
+    "type": "object",
+    "required": [
+     "regime"
+    ],
+    "properties": {
+     "revenue": {
+      "type": "number",
+      "description": "annual revenue"
+     },
+     "profit": {
+      "type": "number",
+      "description": "annual profit before tax"
+     },
+     "employees": {
+      "type": "integer"
+     },
+     "regime": {
+      "type": "string",
+      "enum": [
+       "micro",
+       "profit_tax"
+      ]
+     },
+     "year": {
+      "type": "string",
+      "enum": [
+       "this_year",
+       "next_year"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "FX": {
+  "2013": 4.4847,
+  "2014": 4.4821,
+  "2015": 4.5245,
+  "2016": 4.5411,
+  "2017": 4.6597,
+  "2018": 4.6639,
+  "2019": 4.7793,
+  "2020": 4.8694,
+  "2021": 4.9481,
+  "2022": 4.9474,
+  "2023": 4.9746,
+  "2024": 4.9741,
+  "2025": 5.0985
+ },
+ "CEILING": {
+  "2014": 65000,
+  "2015": 65000,
+  "2016": 100000,
+  "2017": 500000,
+  "2018": 1000000,
+  "2019": 1000000,
+  "2020": 1000000,
+  "2021": 1000000,
+  "2022": 1000000,
+  "2023": 500000,
+  "2024": 500000,
+  "2025": 250000,
+  "2026": 100000
+ },
+ "MIN_WAGE_LEI": {
+  "2014": 875,
+  "2015": 1013,
+  "2016": 1183,
+  "2017": 1450,
+  "2018": 1900,
+  "2019": 2080,
+  "2020": 2230,
+  "2021": 2300,
+  "2022": 2550,
+  "2023": 3000,
+  "2024": 3500,
+  "2025": 4050,
+  "2026": 4188
+ },
+ "DIVIDEND_TAX": {
+  "2014": 0.16,
+  "2015": 0.16,
+  "2016": 0.05,
+  "2017": 0.05,
+  "2018": 0.05,
+  "2019": 0.05,
+  "2020": 0.05,
+  "2021": 0.05,
+  "2022": 0.05,
+  "2023": 0.08,
+  "2024": 0.08,
+  "2025": 0.1,
+  "2026": 0.16
+ },
+ "RATE_THRESHOLD": {
+  "2024": 60000,
+  "2025": 60000
+ },
+ "CAEN_3PCT": [
+  "5510",
+  "5520",
+  "5530",
+  "5590",
+  "5610",
+  "5621",
+  "5629",
+  "5630",
+  "5821",
+  "5829",
+  "6201",
+  "6209",
+  "6910",
+  "8621",
+  "8622",
+  "8623",
+  "8690"
+ ],
+ "EMPLOYER_COST": 1.0225,
+ "NET_WAGE": 0.5850000000000001,
+ "EMPLOYEE_RULE_FROM": 2023,
+ "FACTOR": 2.7
+}
