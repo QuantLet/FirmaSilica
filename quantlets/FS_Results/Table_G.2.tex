@@ -1,0 +1,13 @@
+\begin{table}[H]\centering\footnotesize
+\caption{Gain in the years with a change of rules less gain in the years without}\label{tab:inferencecontrast}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlrl@{}}\toprule
+ & \multicolumn{2}{c}{2018 and 2023--2026 less 2019--2022} & \multicolumn{2}{c}{2018 and 2024--2026 less 2019--2022}\\\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Model & Difference & 95\% interval & Difference & 95\% interval\\\midrule
+Claude Haiku 5.5 & 199.7 & [13.1, 367.8] & 131.6 & [$-$55.7, 298.4]\\
+GPT-6 Sol & 156.4 & [$-$45.6, 352.5] & 81.3 & [$-$125.1, 280.4]\\
+Average of the two models & 189.2 & [$-$4.8, 379.1] & 125.9 & [$-$71.1, 317.6]\\
+Qwen 4 & $-$234.0 & [$-$415.5, $-$68.0] & $-$382.2 & [$-$560.7, $-$227.8]\\
+gpt-oss-120b & $-$252.9 & [$-$418.9, $-$93.1] & $-$201.0 & [$-$365.2, $-$46.6]\\
+Nemotron 3.5 & $-$236.4 & [$-$401.8, $-$86.3] & $-$94.7 & [$-$260.3, 46.4]\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Million lei a year. The average is that of Claude Haiku 5.5 and GPT-6 Sol. Each entry is the mean annual gain over the matched historical forecast in the years with a change of rules less the mean annual gain in the four years without one, as a single statistic over all the years involved. Brackets give two-step 95\% intervals. The second pair of columns leaves out 2023.\end{minipage}\end{table}

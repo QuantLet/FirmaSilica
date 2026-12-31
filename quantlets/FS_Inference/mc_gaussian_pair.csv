@@ -1,0 +1,1226 @@
+part,rho,case,theta_model,theta_reference,method,true,coverage,mc_se,mean_length,miss_below,miss_above,excludes_zero
+difference of two absolute errors,-0.9,both zero,0.0,0.0,percentile,0.0,0.9986,0.0003739037309254826,1.930470460043748,0.0007,0.0007,0.0014
+difference of two absolute errors,-0.9,both zero,0.0,0.0,derivative,0.0,0.9457,0.0022660871563115136,1.5863230745206733,0.0281,0.0262,0.0543
+difference of two absolute errors,-0.9,both zero,0.0,0.0,numerical,0.0,0.9207,0.0027020642109320796,1.6140772816716469,0.0402,0.0391,0.0793
+difference of two absolute errors,-0.9,both zero,0.0,0.0,two_step,0.0,0.999,0.0003160696125855823,10.94763507383588,0.0007,0.0003,0.001
+difference of two absolute errors,-0.9,both zero,0.0,0.0,two_step_bound,0.0,1.0,0.0,8.969150626949197,0.0,0.0,0.0
+difference of two absolute errors,-0.9,both zero,0.0,0.0,two_step_sup,0.0,1.0,0.0,8.41118011863023,0.0,0.0,0.0
+difference of two absolute errors,-0.9,both zero,0.0,0.0,projection,0.0,1.0,0.0,5.755392363730242,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.1,percentile,0.1,0.9975,0.0004993746088859492,1.945696727644336,0.0021,0.0004,0.0021
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.1,derivative,0.1,0.9364,0.0024403901327451722,1.5957119418515389,0.0461,0.0175,0.0568
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.1,numerical,0.1,0.9097,0.0028661107794361344,1.61723295557405,0.0652,0.0251,0.0848
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.1,two_step,0.1,0.9988,0.0003462022530255947,11.053393795059941,0.001,0.0002,0.0015
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.1,two_step_bound,0.1,1.0,0.0,9.092054111087103,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.1,two_step_sup,0.1,1.0,0.0,8.529702311874212,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.1,projection,0.1,1.0,0.0,5.779998564203841,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"reference zero, model away",0.1,0.0,percentile,-0.1,0.9982,0.00042388205906832433,1.9547939091822835,0.0003,0.0015,0.0014
+difference of two absolute errors,-0.9,"reference zero, model away",0.1,0.0,derivative,-0.1,0.9391,0.002391467959225044,1.6077927637996585,0.015,0.0459,0.0547
+difference of two absolute errors,-0.9,"reference zero, model away",0.1,0.0,numerical,-0.1,0.9091,0.0028746685026277375,1.6314612316240256,0.025,0.0659,0.0835
+difference of two absolute errors,-0.9,"reference zero, model away",0.1,0.0,two_step,-0.1,0.9987,0.00036032069049666963,10.944725280235193,0.0004,0.0009,0.0009
+difference of two absolute errors,-0.9,"reference zero, model away",0.1,0.0,two_step_bound,-0.1,0.9999,9.999499987498824e-05,8.951551070042637,0.0001,0.0,0.0001
+difference of two absolute errors,-0.9,"reference zero, model away",0.1,0.0,two_step_sup,-0.1,0.9999,9.999499987498824e-05,8.430276513937876,0.0001,0.0,0.0001
+difference of two absolute errors,-0.9,"reference zero, model away",0.1,0.0,projection,-0.1,1.0,0.0,5.787591643994079,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, same sign",0.1,0.1,percentile,0.0,0.9981,0.00043547560207203486,1.9954779157821518,0.0007,0.0012,0.0019
+difference of two absolute errors,-0.9,"equal, same sign",0.1,0.1,derivative,0.0,0.9314,0.002527727042225881,1.6128037973624445,0.0313,0.0373,0.0686
+difference of two absolute errors,-0.9,"equal, same sign",0.1,0.1,numerical,0.0,0.9017,0.0029771985153832126,1.6440271838061515,0.044,0.0543,0.0983
+difference of two absolute errors,-0.9,"equal, same sign",0.1,0.1,two_step,0.0,0.9986,0.0003739037309254826,11.036144853007858,0.0006,0.0008,0.0014
+difference of two absolute errors,-0.9,"equal, same sign",0.1,0.1,two_step_bound,0.0,0.9999,9.999499987498824e-05,9.037546263949203,0.0,0.0001,0.0001
+difference of two absolute errors,-0.9,"equal, same sign",0.1,0.1,two_step_sup,0.0,1.0,0.0,8.455955099404179,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, same sign",0.1,0.1,projection,0.0,1.0,0.0,5.832790856075498,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.1,0.1,percentile,0.0,0.9984,0.0003996798718975032,1.9445259691412295,0.0006,0.001,0.0016
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.1,0.1,derivative,0.0,0.9459,0.0022621491993235114,1.6060315914247139,0.0256,0.0285,0.0541
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.1,0.1,numerical,0.0,0.9188,0.00273142014344187,1.6338272956342605,0.0404,0.0408,0.0812
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.1,0.1,two_step,0.0,0.9986,0.0003739037309254826,10.922670161778166,0.0006,0.0008,0.0014
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.1,0.1,two_step_bound,0.0,1.0,0.0,8.83585683631353,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.1,0.1,two_step_sup,0.0,1.0,0.0,8.312949576672006,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.1,0.1,projection,0.0,1.0,0.0,5.793981225678842,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.25,percentile,0.25,0.9955,0.0006693093455196893,2.0098631137097107,0.0043,0.0002,0.002
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.25,derivative,0.25,0.8875,0.003159806164941135,1.5976767710537507,0.0991,0.0134,0.0839
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.25,numerical,0.25,0.852,0.0035509998591945905,1.6299335888395152,0.1267,0.0213,0.1108
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.25,two_step,0.25,0.9977,0.00047903131421651017,10.9557074889318,0.0021,0.0002,0.0021
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.25,two_step_bound,0.25,0.9998,0.0001414072133945005,8.950461475294716,0.0002,0.0,0.0
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.25,two_step_sup,0.25,1.0,0.0,8.388000205714253,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.25,projection,0.25,1.0,0.0,5.7861180065713125,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"reference zero, model away",0.25,0.0,percentile,-0.25,0.9948,0.0007192329247191053,2.011901098356171,0.0005,0.0047,0.0021
+difference of two absolute errors,-0.9,"reference zero, model away",0.25,0.0,derivative,-0.25,0.8851,0.0031890122295155907,1.6264945538607913,0.0125,0.1024,0.0808
+difference of two absolute errors,-0.9,"reference zero, model away",0.25,0.0,numerical,-0.25,0.8508,0.0035628550349403776,1.6495240822437218,0.0198,0.1294,0.1152
+difference of two absolute errors,-0.9,"reference zero, model away",0.25,0.0,two_step,-0.25,0.9984,0.0003996798718975032,10.995266394835735,0.0008,0.0008,0.0019
+difference of two absolute errors,-0.9,"reference zero, model away",0.25,0.0,two_step_bound,-0.25,0.9999,9.999499987498824e-05,9.049988121576135,0.0001,0.0,0.0002
+difference of two absolute errors,-0.9,"reference zero, model away",0.25,0.0,two_step_sup,-0.25,0.9999,9.999499987498824e-05,8.423022202956677,0.0001,0.0,0.0001
+difference of two absolute errors,-0.9,"reference zero, model away",0.25,0.0,projection,-0.25,1.0,0.0,5.788251393166007,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, same sign",0.25,0.25,percentile,0.0,0.9936,0.0007974358908401328,2.204371264323539,0.0031,0.0033,0.0064
+difference of two absolute errors,-0.9,"equal, same sign",0.25,0.25,derivative,0.0,0.8227,0.0038192238740351425,1.6267156142255916,0.0904,0.0869,0.1773
+difference of two absolute errors,-0.9,"equal, same sign",0.25,0.25,numerical,0.0,0.7684,0.004218547617367854,1.6586795409473547,0.1179,0.1137,0.2316
+difference of two absolute errors,-0.9,"equal, same sign",0.25,0.25,two_step,0.0,0.9941,0.0007658452846365261,10.888130584409323,0.0028,0.0031,0.0059
+difference of two absolute errors,-0.9,"equal, same sign",0.25,0.25,two_step_bound,0.0,0.9997,0.00017317909804591517,8.98312576821009,0.0001,0.0002,0.0003
+difference of two absolute errors,-0.9,"equal, same sign",0.25,0.25,two_step_sup,0.0,0.9999,9.999499987498824e-05,8.441342021320617,0.0,0.0001,0.0001
+difference of two absolute errors,-0.9,"equal, same sign",0.25,0.25,projection,0.0,1.0,0.0,5.794888505127936,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.25,0.25,percentile,0.0,0.9975,0.0004993746088859492,1.942838756457011,0.0009,0.0016,0.0025
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.25,0.25,derivative,0.0,0.9441,0.002297285136851757,1.621344337726979,0.0297,0.0262,0.0559
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.25,0.25,numerical,0.0,0.9167,0.002763351407258947,1.6315323240866477,0.0432,0.0401,0.0833
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.25,0.25,two_step,0.0,0.9984,0.0003996798718975032,11.055010601467183,0.0008,0.0008,0.0016
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.25,0.25,two_step_bound,0.0,0.9999,9.999499987498824e-05,8.93281800097109,0.0001,0.0,0.0001
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.25,0.25,two_step_sup,0.0,1.0,0.0,8.39259525292518,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.25,0.25,projection,0.0,1.0,0.0,5.859239904717162,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.5,percentile,0.5,0.9812,0.0013581811366677142,2.2079545910117564,0.0184,0.0004,0.0079
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.5,derivative,0.5,0.7294,0.004442697829022361,1.612142690998806,0.2562,0.0144,0.178
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.5,numerical,0.5,0.7066,0.004553201511024963,1.6637816771199825,0.2727,0.0207,0.2218
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.5,two_step,0.5,0.9966,0.0005821030836544296,10.976389010207056,0.003,0.0004,0.0056
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.5,two_step_bound,0.5,0.9998,0.0001414072133945005,9.07379998093376,0.0002,0.0,0.0003
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.5,two_step_sup,0.5,1.0,0.0,8.407005609553462,0.0,0.0,0.0001
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,0.5,projection,0.5,1.0,0.0,5.839743816650455,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"reference zero, model away",0.5,0.0,percentile,-0.5,0.9794,0.001420409800022513,2.2140865957439493,0.0004,0.0202,0.0072
+difference of two absolute errors,-0.9,"reference zero, model away",0.5,0.0,derivative,-0.5,0.7359,0.004408527985620597,1.6282207885628956,0.0141,0.25,0.1767
+difference of two absolute errors,-0.9,"reference zero, model away",0.5,0.0,numerical,-0.5,0.7079,0.004547280396016942,1.6676035036161623,0.0233,0.2688,0.2271
+difference of two absolute errors,-0.9,"reference zero, model away",0.5,0.0,two_step,-0.5,0.9967,0.0005735076285455992,11.005462919151551,0.0004,0.0029,0.0059
+difference of two absolute errors,-0.9,"reference zero, model away",0.5,0.0,two_step_bound,-0.5,0.9999,9.999499987498824e-05,9.028434426775025,0.0,0.0001,0.0002
+difference of two absolute errors,-0.9,"reference zero, model away",0.5,0.0,two_step_sup,-0.5,1.0,0.0,8.458012675874599,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"reference zero, model away",0.5,0.0,projection,-0.5,1.0,0.0,5.871754822679638,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, same sign",0.5,0.5,percentile,0.0,0.9778,0.0014733349924575874,2.830549772869657,0.0111,0.0111,0.0222
+difference of two absolute errors,-0.9,"equal, same sign",0.5,0.5,derivative,0.0,0.5497,0.004975237783262223,1.6362873572543977,0.2195,0.2308,0.4503
+difference of two absolute errors,-0.9,"equal, same sign",0.5,0.5,numerical,0.0,0.4966,0.004999884398663633,1.7687357518348676,0.2457,0.2577,0.5034
+difference of two absolute errors,-0.9,"equal, same sign",0.5,0.5,two_step,0.0,0.9823,0.0013185867434492146,10.878241586538413,0.0093,0.0084,0.0177
+difference of two absolute errors,-0.9,"equal, same sign",0.5,0.5,two_step_bound,0.0,0.9998,0.0001414072133945005,9.056038506727882,0.0002,0.0,0.0002
+difference of two absolute errors,-0.9,"equal, same sign",0.5,0.5,two_step_sup,0.0,0.9996,0.0001999599959991888,8.420511281702979,0.0003,0.0001,0.0004
+difference of two absolute errors,-0.9,"equal, same sign",0.5,0.5,projection,0.0,1.0,0.0,5.955942658202273,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.5,0.5,percentile,0.0,0.9975,0.0004993746088859492,1.9409239890492052,0.0015,0.001,0.0025
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.5,0.5,derivative,0.0,0.9496,0.0021876891918186183,1.6405724744065429,0.0258,0.0246,0.0504
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.5,0.5,numerical,0.0,0.9181,0.00274212308257671,1.6423649914852512,0.0409,0.041,0.0819
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.5,0.5,two_step,0.0,0.9978,0.0004685253461660297,11.227894278458113,0.0011,0.0011,0.0022
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.5,0.5,two_step_bound,0.0,0.9999,9.999499987498824e-05,8.877814870599625,0.0,0.0001,0.0001
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.5,0.5,two_step_sup,0.0,0.9999,9.999499987498824e-05,8.317508457230726,0.0001,0.0,0.0001
+difference of two absolute errors,-0.9,"equal, opposite signs",-0.5,0.5,projection,0.0,1.0,0.0,5.900693336101171,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,1.0,percentile,1.0,0.8816,0.003230811662725018,2.77102200650992,0.1179,0.0005,0.0449
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,1.0,derivative,1.0,0.6132,0.004870172070882095,1.6612041319047,0.3724,0.0144,0.4885
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,1.0,numerical,1.0,0.6211,0.004851131723629034,1.7419010621314714,0.356,0.0229,0.5408
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,1.0,two_step,1.0,0.9943,0.0007528286657666562,10.956376400804823,0.005,0.0007,0.0361
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,1.0,two_step_bound,1.0,0.9994,0.0002448754785600316,8.933341088409268,0.0006,0.0,0.0019
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,1.0,two_step_sup,1.0,0.9995,0.00022355088906106927,8.297319692530898,0.0005,0.0,0.0017
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,1.0,projection,1.0,1.0,0.0,6.084280537749972,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"reference zero, model away",1.0,0.0,percentile,-1.0,0.8751,0.0033060548997256535,2.7672221237405616,0.0003,0.1246,0.0414
+difference of two absolute errors,-0.9,"reference zero, model away",1.0,0.0,derivative,-1.0,0.6149,0.004866189371571969,1.6450800497654603,0.0141,0.371,0.4941
+difference of two absolute errors,-0.9,"reference zero, model away",1.0,0.0,numerical,-1.0,0.6295,0.004829386607013359,1.7350836358721364,0.0236,0.3469,0.5446
+difference of two absolute errors,-0.9,"reference zero, model away",1.0,0.0,two_step,-1.0,0.996,0.0006311893535223803,11.09354449338693,0.0003,0.0037,0.0315
+difference of two absolute errors,-0.9,"reference zero, model away",1.0,0.0,two_step_bound,-1.0,0.9997,0.00017317909804591517,8.999871216208712,0.0,0.0003,0.0013
+difference of two absolute errors,-0.9,"reference zero, model away",1.0,0.0,two_step_sup,-1.0,0.9997,0.00017317909804591517,8.363907191572611,0.0,0.0003,0.0011
+difference of two absolute errors,-0.9,"reference zero, model away",1.0,0.0,projection,-1.0,1.0,0.0,6.146999329018824,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, same sign",1.0,1.0,percentile,0.0,0.9525,0.002127057827140578,4.2379812712996845,0.0236,0.0239,0.0475
+difference of two absolute errors,-0.9,"equal, same sign",1.0,1.0,derivative,0.0,0.323,0.004676227111678816,1.7174258378095313,0.3306,0.3464,0.677
+difference of two absolute errors,-0.9,"equal, same sign",1.0,1.0,numerical,0.0,0.3471,0.004760478862467514,2.0377732914573166,0.3194,0.3335,0.6529
+difference of two absolute errors,-0.9,"equal, same sign",1.0,1.0,two_step,0.0,0.9608,0.0019407050265303075,10.346324272059713,0.0198,0.0194,0.0392
+difference of two absolute errors,-0.9,"equal, same sign",1.0,1.0,two_step_bound,0.0,1.0,0.0,8.958547257543065,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, same sign",1.0,1.0,two_step_sup,0.0,0.9984,0.0003996798718975032,8.289089598080382,0.001,0.0006,0.0016
+difference of two absolute errors,-0.9,"equal, same sign",1.0,1.0,projection,0.0,1.0,0.0,6.449773868567354,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"equal, opposite signs",-1.0,1.0,percentile,0.0,0.9938,0.0007849560497250775,1.889741583750344,0.003,0.0032,0.0062
+difference of two absolute errors,-0.9,"equal, opposite signs",-1.0,1.0,derivative,0.0,0.9295,0.0025598779267769784,1.6333564278579924,0.034,0.0365,0.0705
+difference of two absolute errors,-0.9,"equal, opposite signs",-1.0,1.0,numerical,0.0,0.9042,0.0029431676812577295,1.6136736504879188,0.0439,0.0519,0.0958
+difference of two absolute errors,-0.9,"equal, opposite signs",-1.0,1.0,two_step,0.0,0.9943,0.0007528286657666562,11.803183702988685,0.0023,0.0034,0.0057
+difference of two absolute errors,-0.9,"equal, opposite signs",-1.0,1.0,two_step_bound,0.0,0.9993,0.00026448251359967713,8.933185871040685,0.0005,0.0002,0.0007
+difference of two absolute errors,-0.9,"equal, opposite signs",-1.0,1.0,two_step_sup,0.0,0.9999,9.999499987498824e-05,8.304550826778149,0.0001,0.0,0.0001
+difference of two absolute errors,-0.9,"equal, opposite signs",-1.0,1.0,projection,0.0,1.0,0.0,6.443510090150198,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,2.0,percentile,2.0,0.8769,0.003285519593610727,3.808018973041042,0.1227,0.0004,0.1764
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,2.0,derivative,2.0,0.6279,0.004833648621900438,2.070689264212631,0.352,0.0201,0.8072
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,2.0,numerical,2.0,0.7051,0.004559977960473055,2.0449877382706276,0.2732,0.0217,0.7908
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,2.0,two_step,2.0,0.9954,0.0006766712643522,10.478338718515216,0.0044,0.0002,0.1538
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,2.0,two_step_bound,2.0,0.9963,0.0006071498991188285,8.789913937522284,0.0037,0.0,0.0034
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,2.0,two_step_sup,2.0,0.9964,0.0005989190262464574,8.125317883535999,0.0036,0.0,0.0191
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,2.0,projection,2.0,0.9942,0.0007593655246322437,6.657970298469357,0.0058,0.0,0.0
+difference of two absolute errors,-0.9,"reference zero, model away",2.0,0.0,percentile,-2.0,0.8812,0.0032355302502062935,3.7895210151267804,0.0002,0.1186,0.1895
+difference of two absolute errors,-0.9,"reference zero, model away",2.0,0.0,derivative,-2.0,0.6205,0.004852625577973228,2.0608977227949414,0.0202,0.3593,0.808
+difference of two absolute errors,-0.9,"reference zero, model away",2.0,0.0,numerical,-2.0,0.6976,0.004592975506139784,2.0292696712514386,0.0228,0.2796,0.7898
+difference of two absolute errors,-0.9,"reference zero, model away",2.0,0.0,two_step,-2.0,0.9953,0.000683952483729684,10.273337173818364,0.0005,0.0042,0.1572
+difference of two absolute errors,-0.9,"reference zero, model away",2.0,0.0,two_step_bound,-2.0,0.9962,0.000615269046840488,8.595461315399902,0.0,0.0038,0.0039
+difference of two absolute errors,-0.9,"reference zero, model away",2.0,0.0,two_step_sup,-2.0,0.9963,0.0006071498991188285,7.949614579476629,0.0,0.0037,0.0245
+difference of two absolute errors,-0.9,"reference zero, model away",2.0,0.0,projection,-2.0,0.9944,0.0007462332075162596,6.6381684928950735,0.0,0.0056,0.0
+difference of two absolute errors,-0.9,"equal, same sign",2.0,2.0,percentile,0.0,0.9483,0.0022142066299241352,6.3268358374229186,0.0277,0.024,0.0517
+difference of two absolute errors,-0.9,"equal, same sign",2.0,2.0,derivative,0.0,0.3242,0.004680751649040996,2.5074430266877616,0.3341,0.3417,0.6758
+difference of two absolute errors,-0.9,"equal, same sign",2.0,2.0,numerical,0.0,0.448,0.004972886485734417,2.758092163417775,0.2675,0.2845,0.552
+difference of two absolute errors,-0.9,"equal, same sign",2.0,2.0,two_step,0.0,0.9622,0.00190712243969809,9.160433954058565,0.0189,0.0189,0.0378
+difference of two absolute errors,-0.9,"equal, same sign",2.0,2.0,two_step_bound,0.0,0.9772,0.0014926540121541912,8.486174664426684,0.0086,0.0142,0.0228
+difference of two absolute errors,-0.9,"equal, same sign",2.0,2.0,two_step_sup,0.0,0.973,0.0016208331191088126,7.937673319796482,0.0114,0.0156,0.027
+difference of two absolute errors,-0.9,"equal, same sign",2.0,2.0,projection,0.0,0.9899,0.0009998994949493674,7.509431162255656,0.0049,0.0052,0.0101
+difference of two absolute errors,-0.9,"equal, opposite signs",-2.0,2.0,percentile,0.0,0.9782,0.0014602999691844152,1.81419536492646,0.0093,0.0125,0.0218
+difference of two absolute errors,-0.9,"equal, opposite signs",-2.0,2.0,derivative,0.0,0.9167,0.002763351407258947,1.8553329358061135,0.0432,0.0401,0.0833
+difference of two absolute errors,-0.9,"equal, opposite signs",-2.0,2.0,numerical,0.0,0.9065,0.002911318429852702,1.6393656835521535,0.0476,0.0459,0.0935
+difference of two absolute errors,-0.9,"equal, opposite signs",-2.0,2.0,two_step,0.0,0.9831,0.0012889681920047532,11.227907851242083,0.0077,0.0092,0.0169
+difference of two absolute errors,-0.9,"equal, opposite signs",-2.0,2.0,two_step_bound,0.0,0.9953,0.000683952483729684,7.468141419026622,0.0026,0.0021,0.0047
+difference of two absolute errors,-0.9,"equal, opposite signs",-2.0,2.0,two_step_sup,0.0,0.9984,0.0003996798718975032,7.421820965181714,0.0008,0.0008,0.0016
+difference of two absolute errors,-0.9,"equal, opposite signs",-2.0,2.0,projection,0.0,1.0,0.0,7.492428518481775,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,3.0,percentile,3.0,0.8807,0.0032414118837321487,4.278736821312306,0.1189,0.0004,0.3494
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,3.0,derivative,3.0,0.6258,0.004839156538075618,3.01866104488264,0.3488,0.0254,0.898
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,3.0,numerical,3.0,0.7501,0.004329549514672399,2.379193500752571,0.226,0.0239,0.8681
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,3.0,two_step,3.0,0.9959,0.0006389984350528562,9.209622916243154,0.0034,0.0007,0.3035
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,3.0,two_step_bound,3.0,0.9918,0.0009018181634897351,8.475577644135196,0.0082,0.0,0.0091
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,3.0,two_step_sup,3.0,0.9854,0.001199451541330451,7.9308557543661165,0.0146,0.0,0.0932
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,3.0,projection,3.0,0.9809,0.0013687655021953178,6.996869393604051,0.0191,0.0,0.0017
+difference of two absolute errors,-0.9,"reference zero, model away",3.0,0.0,percentile,-3.0,0.8829,0.0032153940660516246,4.280428464385995,0.0007,0.1164,0.3461
+difference of two absolute errors,-0.9,"reference zero, model away",3.0,0.0,derivative,-3.0,0.6187,0.004857059913157341,3.0326015193047233,0.0236,0.3577,0.8926
+difference of two absolute errors,-0.9,"reference zero, model away",3.0,0.0,numerical,-3.0,0.7537,0.004308553237456861,2.3874281627355196,0.0203,0.226,0.8665
+difference of two absolute errors,-0.9,"reference zero, model away",3.0,0.0,two_step,-3.0,0.9956,0.0006618640343756382,9.132325708360133,0.0011,0.0033,0.3107
+difference of two absolute errors,-0.9,"reference zero, model away",3.0,0.0,two_step_bound,-3.0,0.9884,0.0010707679487171836,8.353108386436816,0.0001,0.0115,0.0111
+difference of two absolute errors,-0.9,"reference zero, model away",3.0,0.0,two_step_sup,-3.0,0.9818,0.0013367408125736265,7.8709371734378335,0.0001,0.0181,0.1046
+difference of two absolute errors,-0.9,"reference zero, model away",3.0,0.0,projection,-3.0,0.978,0.001466833323864713,6.925193201244452,0.0,0.022,0.0014
+difference of two absolute errors,-0.9,"equal, same sign",3.0,3.0,percentile,0.0,0.9512,0.002154496692965667,7.375942047808289,0.0254,0.0234,0.0488
+difference of two absolute errors,-0.9,"equal, same sign",3.0,3.0,derivative,0.0,0.2888,0.004532047660826175,4.455148628463129,0.3552,0.356,0.7112
+difference of two absolute errors,-0.9,"equal, same sign",3.0,3.0,numerical,0.0,0.5586,0.0049655416622962694,3.4356984113922278,0.2209,0.2205,0.4414
+difference of two absolute errors,-0.9,"equal, same sign",3.0,3.0,two_step,0.0,0.9623,0.0019046970887781594,8.903498930847613,0.0188,0.0189,0.0377
+difference of two absolute errors,-0.9,"equal, same sign",3.0,3.0,two_step_bound,0.0,0.9612,0.0019311799501858947,8.004204330284468,0.0189,0.0199,0.0388
+difference of two absolute errors,-0.9,"equal, same sign",3.0,3.0,two_step_sup,0.0,0.9612,0.0019311799501858947,7.992938859080542,0.0189,0.0199,0.0388
+difference of two absolute errors,-0.9,"equal, same sign",3.0,3.0,projection,0.0,0.9699,0.0017086248856902446,8.214280828671471,0.0153,0.0148,0.0301
+difference of two absolute errors,-0.9,"equal, opposite signs",-3.0,3.0,percentile,0.0,0.9621,0.0019095441864486937,1.7540251120446462,0.0198,0.0181,0.0379
+difference of two absolute errors,-0.9,"equal, opposite signs",-3.0,3.0,derivative,0.0,0.9178,0.0027466918283637143,2.0411094144226634,0.0395,0.0427,0.0822
+difference of two absolute errors,-0.9,"equal, opposite signs",-3.0,3.0,numerical,0.0,0.9186,0.002734484229246898,1.6464051922729626,0.0398,0.0416,0.0814
+difference of two absolute errors,-0.9,"equal, opposite signs",-3.0,3.0,two_step,0.0,0.967,0.00178636502428815,7.4259491660545285,0.0168,0.0162,0.033
+difference of two absolute errors,-0.9,"equal, opposite signs",-3.0,3.0,two_step_bound,0.0,0.9833,0.0012814487894566855,5.017199566804345,0.0084,0.0083,0.0167
+difference of two absolute errors,-0.9,"equal, opposite signs",-3.0,3.0,two_step_sup,0.0,0.9926,0.0008570437561758421,5.964551125961682,0.003,0.0044,0.0074
+difference of two absolute errors,-0.9,"equal, opposite signs",-3.0,3.0,projection,0.0,1.0,0.0,8.210012379949001,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,5.0,percentile,5.0,0.8692,0.003371814941541128,4.397069278686746,0.1304,0.0004,0.732
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,5.0,derivative,5.0,0.9372,0.0024260288539092022,4.324618218207576,0.0315,0.0313,0.9866
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,5.0,numerical,5.0,0.8261,0.0037902346893035534,3.018955492863111,0.1466,0.0273,0.9711
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,5.0,two_step,5.0,0.9948,0.0007192329247191053,8.015883218129462,0.0049,0.0003,0.6979
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,5.0,two_step_bound,5.0,0.9773,0.0014894532553927314,7.859290373300607,0.0227,0.0,0.6885
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,5.0,two_step_sup,5.0,0.9759,0.0015335967527352165,7.615355674153538,0.0241,0.0,0.6963
+difference of two absolute errors,-0.9,"model zero, reference away",0.0,5.0,projection,5.0,0.9771,0.0014958472515601328,6.998797886405217,0.0229,0.0,0.644
+difference of two absolute errors,-0.9,"reference zero, model away",5.0,0.0,percentile,-5.0,0.8863,0.0031744654668148468,4.472506340923483,0.0001,0.1136,0.7253
+difference of two absolute errors,-0.9,"reference zero, model away",5.0,0.0,derivative,-5.0,0.9419,0.002339324475142344,4.414080737310335,0.0253,0.0328,0.985
+difference of two absolute errors,-0.9,"reference zero, model away",5.0,0.0,numerical,-5.0,0.8339,0.003721703776498071,3.056979481605535,0.0216,0.1445,0.9699
+difference of two absolute errors,-0.9,"reference zero, model away",5.0,0.0,two_step,-5.0,0.9952,0.0006911555541265676,8.164791826971236,0.0,0.0048,0.6859
+difference of two absolute errors,-0.9,"reference zero, model away",5.0,0.0,two_step_bound,-5.0,0.9801,0.0013965668619869236,8.02606144151535,0.0,0.0199,0.678
+difference of two absolute errors,-0.9,"reference zero, model away",5.0,0.0,two_step_sup,-5.0,0.9781,0.0014635706337584131,7.767447964345,0.0,0.0219,0.6879
+difference of two absolute errors,-0.9,"reference zero, model away",5.0,0.0,projection,-5.0,0.9793,0.0014237805308403414,7.178093347663761,0.0,0.0207,0.6101
+difference of two absolute errors,-0.9,"equal, same sign",5.0,5.0,percentile,0.0,0.9504,0.0021711711125565387,7.556383270592394,0.0222,0.0274,0.0496
+difference of two absolute errors,-0.9,"equal, same sign",5.0,5.0,derivative,0.0,0.9425,0.002327955111251074,7.425731813135548,0.0287,0.0288,0.0575
+difference of two absolute errors,-0.9,"equal, same sign",5.0,5.0,numerical,0.0,0.7091,0.004541774873328708,4.740804690186437,0.1509,0.14,0.2909
+difference of two absolute errors,-0.9,"equal, same sign",5.0,5.0,two_step,0.0,0.9616,0.0019215993338883106,8.017396146258568,0.0178,0.0206,0.0384
+difference of two absolute errors,-0.9,"equal, same sign",5.0,5.0,two_step_bound,0.0,0.9599,0.0019619375627170205,7.919252042076597,0.02,0.0201,0.0401
+difference of two absolute errors,-0.9,"equal, same sign",5.0,5.0,two_step_sup,0.0,0.9599,0.0019619375627170205,7.919252042076597,0.02,0.0201,0.0401
+difference of two absolute errors,-0.9,"equal, same sign",5.0,5.0,projection,0.0,0.9705,0.0016920328011004978,8.390772769259748,0.0148,0.0147,0.0295
+difference of two absolute errors,-0.9,"equal, opposite signs",-5.0,5.0,percentile,0.0,0.9492,0.0021958907076628374,1.7512153273927529,0.0225,0.0283,0.0508
+difference of two absolute errors,-0.9,"equal, opposite signs",-5.0,5.0,derivative,0.0,0.9441,0.002297285136851757,1.8029583340771649,0.0251,0.0308,0.0559
+difference of two absolute errors,-0.9,"equal, opposite signs",-5.0,5.0,numerical,0.0,0.9259,0.002619335602781744,1.657711315499367,0.0352,0.0389,0.0741
+difference of two absolute errors,-0.9,"equal, opposite signs",-5.0,5.0,two_step,0.0,0.9586,0.001992135537557623,1.977710619191382,0.018,0.0234,0.0414
+difference of two absolute errors,-0.9,"equal, opposite signs",-5.0,5.0,two_step_bound,0.0,0.96,0.001959591794226543,1.9295193625068234,0.0177,0.0223,0.04
+difference of two absolute errors,-0.9,"equal, opposite signs",-5.0,5.0,two_step_sup,0.0,0.965,0.0018377975949489113,2.3538657440720563,0.0152,0.0198,0.035
+difference of two absolute errors,-0.9,"equal, opposite signs",-5.0,5.0,projection,0.0,1.0,0.0,8.415960393777041,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"both near zero, unequal",0.25,0.5,percentile,0.25,0.9817,0.0013403398822686723,2.4911414428760255,0.0145,0.0038,0.0148
+difference of two absolute errors,-0.9,"both near zero, unequal",0.25,0.5,derivative,0.25,0.6849,0.004645556909564234,1.6159312446938638,0.2297,0.0854,0.3164
+difference of two absolute errors,-0.9,"both near zero, unequal",0.25,0.5,numerical,0.25,0.6357,0.004812333217889218,1.7019086413265445,0.2538,0.1105,0.3693
+difference of two absolute errors,-0.9,"both near zero, unequal",0.25,0.5,two_step,0.25,0.9906,0.0009649683932647724,10.889147392198002,0.006,0.0034,0.0116
+difference of two absolute errors,-0.9,"both near zero, unequal",0.25,0.5,two_step_bound,0.25,0.9998,0.0001414072133945005,9.117642233428997,0.0002,0.0,0.0001
+difference of two absolute errors,-0.9,"both near zero, unequal",0.25,0.5,two_step_sup,0.25,0.9997,0.00017317909804591517,8.43293064653872,0.0002,0.0001,0.0001
+difference of two absolute errors,-0.9,"both near zero, unequal",0.25,0.5,projection,0.25,1.0,0.0,5.845397427478603,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"both near zero, unequal",-0.5,0.25,percentile,-0.25,0.9971,0.0005377350648786086,1.9915199598971682,0.0006,0.0023,0.004
+difference of two absolute errors,-0.9,"both near zero, unequal",-0.5,0.25,derivative,-0.25,0.8879,0.003154894451483282,1.584415673009261,0.0164,0.0957,0.0956
+difference of two absolute errors,-0.9,"both near zero, unequal",-0.5,0.25,numerical,-0.25,0.8546,0.0035250367373972145,1.6112336910867813,0.0291,0.1163,0.1357
+difference of two absolute errors,-0.9,"both near zero, unequal",-0.5,0.25,two_step,-0.25,0.9986,0.0003739037309254826,11.074734255982607,0.0007,0.0007,0.003
+difference of two absolute errors,-0.9,"both near zero, unequal",-0.5,0.25,two_step_bound,-0.25,0.9998,0.0001414072133945005,8.863212847280451,0.0,0.0002,0.0001
+difference of two absolute errors,-0.9,"both near zero, unequal",-0.5,0.25,two_step_sup,-0.25,1.0,0.0,8.34044463721237,0.0,0.0,0.0002
+difference of two absolute errors,-0.9,"both near zero, unequal",-0.5,0.25,projection,-0.25,1.0,0.0,5.856639569171183,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"both far, unequal",3.0,5.0,percentile,2.0,0.9545,0.0020839805661281964,7.559275624407611,0.0245,0.021,0.1663
+difference of two absolute errors,-0.9,"both far, unequal",3.0,5.0,derivative,2.0,0.6144,0.004867367255508875,6.017381473129459,0.0278,0.3578,0.5318
+difference of two absolute errors,-0.9,"both far, unequal",3.0,5.0,numerical,2.0,0.6357,0.004812333217889218,4.128803312833594,0.1453,0.219,0.5706
+difference of two absolute errors,-0.9,"both far, unequal",3.0,5.0,two_step,2.0,0.9651,0.0018352653759061669,8.512685012096076,0.0178,0.0171,0.1472
+difference of two absolute errors,-0.9,"both far, unequal",3.0,5.0,two_step_bound,2.0,0.9621,0.0019095441864486937,7.994326476026699,0.0185,0.0194,0.1551
+difference of two absolute errors,-0.9,"both far, unequal",3.0,5.0,two_step_sup,2.0,0.9621,0.0019095441864486937,7.9942169837000865,0.0185,0.0194,0.1551
+difference of two absolute errors,-0.9,"both far, unequal",3.0,5.0,projection,2.0,0.9716,0.0016611273280516452,8.352815849066767,0.0143,0.0141,0.1266
+difference of two absolute errors,-0.9,"both far, unequal",-3.0,5.0,percentile,2.0,0.9548,0.0020774253295846763,1.8126288704356786,0.0257,0.0195,0.978
+difference of two absolute errors,-0.9,"both far, unequal",-3.0,5.0,derivative,2.0,0.9311,0.002532840105494225,3.0055562873235466,0.0206,0.0483,0.9953
+difference of two absolute errors,-0.9,"both far, unequal",-3.0,5.0,numerical,2.0,0.9403,0.0023693017958884,1.968304620355965,0.0173,0.0424,0.9959
+difference of two absolute errors,-0.9,"both far, unequal",-3.0,5.0,two_step,2.0,0.968,0.0017600000000000007,4.56013933468145,0.0154,0.0166,0.972
+difference of two absolute errors,-0.9,"both far, unequal",-3.0,5.0,two_step_bound,2.0,0.9748,0.001567321281677755,4.103349717417397,0.0146,0.0106,0.6264
+difference of two absolute errors,-0.9,"both far, unequal",-3.0,5.0,two_step_sup,2.0,0.9851,0.0012115275481803963,4.301746112924734,0.0034,0.0115,0.8208
+difference of two absolute errors,-0.9,"both far, unequal",-3.0,5.0,projection,2.0,1.0,0.0,8.308236897604235,0.0,0.0,0.0
+difference of two absolute errors,-0.9,"model near zero, reference far",0.25,3.0,percentile,2.75,0.9537,0.0021013402865790206,4.6838366883176805,0.0418,0.0045,0.2986
+difference of two absolute errors,-0.9,"model near zero, reference far",0.25,3.0,derivative,2.75,0.5222,0.00499506916869026,3.0697455606193746,0.3432,0.1346,0.8752
+difference of two absolute errors,-0.9,"model near zero, reference far",0.25,3.0,numerical,2.75,0.6517,0.004764316425259767,2.46163750561246,0.2241,0.1242,0.8327
+difference of two absolute errors,-0.9,"model near zero, reference far",0.25,3.0,two_step,2.75,0.9885,0.00106619651096784,8.896465478191734,0.0069,0.0046,0.2685
+difference of two absolute errors,-0.9,"model near zero, reference far",0.25,3.0,two_step_bound,2.75,0.9893,0.0010288590768419183,8.280769682293114,0.0107,0.0,0.0308
+difference of two absolute errors,-0.9,"model near zero, reference far",0.25,3.0,two_step_sup,2.75,0.9824,0.0013149235719234769,7.829275952903529,0.0174,0.0002,0.1035
+difference of two absolute errors,-0.9,"model near zero, reference far",0.25,3.0,projection,2.75,0.9832,0.0012852143790045316,6.9486515029668485,0.0168,0.0,0.0061
+difference of two absolute errors,-0.9,"model near zero, reference far",0.5,5.0,percentile,4.5,0.9607,0.0019430777133197736,5.183210796459487,0.0277,0.0116,0.6441
+difference of two absolute errors,-0.9,"model near zero, reference far",0.5,5.0,derivative,4.5,0.6856,0.004642764693585062,4.393058464112196,0.0312,0.2832,0.9785
+difference of two absolute errors,-0.9,"model near zero, reference far",0.5,5.0,numerical,4.5,0.5908,0.004916862414182443,3.2241104382368855,0.1445,0.2647,0.9455
+difference of two absolute errors,-0.9,"model near zero, reference far",0.5,5.0,two_step,4.5,0.9758,0.0015366964566888284,8.146976527304162,0.0134,0.0108,0.6013
+difference of two absolute errors,-0.9,"model near zero, reference far",0.5,5.0,two_step_bound,4.5,0.9815,0.0013475069573104237,8.036570173008933,0.0183,0.0002,0.5994
+difference of two absolute errors,-0.9,"model near zero, reference far",0.5,5.0,two_step_sup,4.5,0.9786,0.0014471364828515648,7.919141823504702,0.0209,0.0005,0.5996
+difference of two absolute errors,-0.9,"model near zero, reference far",0.5,5.0,projection,4.5,0.9837,0.0012662665596153118,7.172405426588595,0.0163,0.0,0.5626
+difference of two absolute errors,-0.5,both zero,0.0,0.0,percentile,0.0,0.9982,0.00042388205906832433,3.666722110235401,0.0009,0.0009,0.0018
+difference of two absolute errors,-0.5,both zero,0.0,0.0,derivative,0.0,0.9449,0.0022817534923825584,3.0344467592963587,0.0254,0.0297,0.0551
+difference of two absolute errors,-0.5,both zero,0.0,0.0,numerical,0.0,0.9185,0.002736014437096413,3.0903192125405514,0.0387,0.0428,0.0815
+difference of two absolute errors,-0.5,both zero,0.0,0.0,two_step,0.0,0.998,0.0004467661580737737,9.843695752550703,0.0009,0.0011,0.002
+difference of two absolute errors,-0.5,both zero,0.0,0.0,two_step_bound,0.0,1.0,0.0,8.15827367085316,0.0,0.0,0.0
+difference of two absolute errors,-0.5,both zero,0.0,0.0,two_step_sup,0.0,0.9999,9.999499987498824e-05,7.768724402457745,0.0001,0.0,0.0001
+difference of two absolute errors,-0.5,both zero,0.0,0.0,projection,0.0,1.0,0.0,6.028464309596755,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.1,percentile,0.1,0.9984,0.0003996798718975032,3.6491180467760445,0.0009,0.0007,0.0014
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.1,derivative,0.1,0.9446,0.002287593495357075,2.9752909194645176,0.0308,0.0246,0.054
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.1,numerical,0.1,0.9203,0.002708281927717275,3.041274594695487,0.0457,0.034,0.0803
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.1,two_step,0.1,0.9982,0.00042388205906832433,9.798627742534773,0.001,0.0008,0.0018
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.1,two_step_bound,0.1,1.0,0.0,8.08500333091993,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.1,two_step_sup,0.1,1.0,0.0,7.7056797561658135,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.1,projection,0.1,1.0,0.0,6.011800712539658,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"reference zero, model away",0.1,0.0,percentile,-0.1,0.9982,0.00042388205906832433,3.6291053156592783,0.0008,0.001,0.0018
+difference of two absolute errors,-0.5,"reference zero, model away",0.1,0.0,derivative,-0.1,0.9446,0.002287593495357075,2.9921645251426745,0.0199,0.0355,0.0547
+difference of two absolute errors,-0.5,"reference zero, model away",0.1,0.0,numerical,-0.1,0.9172,0.002755796799475607,3.050089917841084,0.0326,0.0502,0.0794
+difference of two absolute errors,-0.5,"reference zero, model away",0.1,0.0,two_step,-0.1,0.998,0.0004467661580737737,9.726287797718854,0.0009,0.0011,0.0021
+difference of two absolute errors,-0.5,"reference zero, model away",0.1,0.0,two_step_bound,-0.1,0.9998,0.0001414072133945005,7.860030443831853,0.0001,0.0001,0.0002
+difference of two absolute errors,-0.5,"reference zero, model away",0.1,0.0,two_step_sup,-0.1,0.9998,0.0001414072133945005,7.5159829210187254,0.0001,0.0001,0.0002
+difference of two absolute errors,-0.5,"reference zero, model away",0.1,0.0,projection,-0.1,1.0,0.0,5.9643216419628455,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, same sign",0.1,0.1,percentile,0.0,0.9971,0.0005377350648786086,3.652991133879267,0.0016,0.0013,0.0029
+difference of two absolute errors,-0.5,"equal, same sign",0.1,0.1,derivative,0.0,0.9388,0.002396968084893915,3.018477369921672,0.0309,0.0303,0.0612
+difference of two absolute errors,-0.5,"equal, same sign",0.1,0.1,numerical,0.0,0.9129,0.0028198154194911404,3.060348899613901,0.0424,0.0447,0.0871
+difference of two absolute errors,-0.5,"equal, same sign",0.1,0.1,two_step,0.0,0.9972,0.0005284089325512983,9.760340913837329,0.0013,0.0015,0.0028
+difference of two absolute errors,-0.5,"equal, same sign",0.1,0.1,two_step_bound,0.0,1.0,0.0,7.875563949623311,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, same sign",0.1,0.1,two_step_sup,0.0,1.0,0.0,7.555310454260424,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, same sign",0.1,0.1,projection,0.0,1.0,0.0,5.963817319877859,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.1,0.1,percentile,0.0,0.9987,0.00036032069049666963,3.6449009548595916,0.0005,0.0008,0.0013
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.1,0.1,derivative,0.0,0.9463,0.002254247324496582,3.0134589174058783,0.0252,0.0285,0.0537
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.1,0.1,numerical,0.0,0.9215,0.0026895678091470388,3.0646890239159514,0.0395,0.039,0.0785
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.1,0.1,two_step,0.0,0.9983,0.00041195994950966224,9.781007513849286,0.0008,0.0009,0.0017
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.1,0.1,two_step_bound,0.0,1.0,0.0,7.934065912310485,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.1,0.1,two_step_sup,0.0,1.0,0.0,7.581555167256868,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.1,0.1,projection,0.0,1.0,0.0,5.978119376131507,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.25,percentile,0.25,0.9972,0.0005284089325512983,3.7290011800187117,0.0016,0.0012,0.002
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.25,derivative,0.25,0.9465,0.0022502833154960733,3.110561150439377,0.0385,0.015,0.0469
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.25,numerical,0.25,0.9207,0.0027020642109320796,3.1570973284178945,0.0563,0.023,0.0729
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.25,two_step,0.25,0.9974,0.0005092386473943279,9.865218141001144,0.0015,0.0011,0.0025
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.25,two_step_bound,0.25,0.9999,9.999499987498824e-05,8.05142243773066,0.0,0.0001,0.0001
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.25,two_step_sup,0.25,0.9999,9.999499987498824e-05,7.686644248002983,0.0,0.0001,0.0001
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.25,projection,0.25,1.0,0.0,6.054461608816802,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"reference zero, model away",0.25,0.0,percentile,-0.25,0.9973,0.0005189132875539068,3.6794039153502207,0.0004,0.0023,0.002
+difference of two absolute errors,-0.5,"reference zero, model away",0.25,0.0,derivative,-0.25,0.9367,0.002435017659073544,3.0503770778078803,0.0179,0.0454,0.0564
+difference of two absolute errors,-0.5,"reference zero, model away",0.25,0.0,numerical,-0.25,0.9117,0.0028373069978414396,3.0880198324728187,0.0263,0.062,0.0857
+difference of two absolute errors,-0.5,"reference zero, model away",0.25,0.0,two_step,-0.25,0.9973,0.0005189132875539068,9.740757847057472,0.0006,0.0021,0.0017
+difference of two absolute errors,-0.5,"reference zero, model away",0.25,0.0,two_step_bound,-0.25,1.0,0.0,7.943171142902949,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"reference zero, model away",0.25,0.0,two_step_sup,-0.25,0.9999,9.999499987498824e-05,7.563614282626549,0.0,0.0001,0.0
+difference of two absolute errors,-0.5,"reference zero, model away",0.25,0.0,projection,-0.25,1.0,0.0,5.988806856731557,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, same sign",0.25,0.25,percentile,0.0,0.997,0.000546900356555013,3.7243306503548985,0.0011,0.0019,0.003
+difference of two absolute errors,-0.5,"equal, same sign",0.25,0.25,derivative,0.0,0.9251,0.0026322991851231493,3.008131366025675,0.0364,0.0385,0.0749
+difference of two absolute errors,-0.5,"equal, same sign",0.25,0.25,numerical,0.0,0.8977,0.00303042422772786,3.0731787584086803,0.0503,0.052,0.1023
+difference of two absolute errors,-0.5,"equal, same sign",0.25,0.25,two_step,0.0,0.9973,0.0005189132875539068,9.859342737471847,0.001,0.0017,0.0027
+difference of two absolute errors,-0.5,"equal, same sign",0.25,0.25,two_step_bound,0.0,0.9997,0.00017317909804591517,8.058951761602938,0.0,0.0003,0.0003
+difference of two absolute errors,-0.5,"equal, same sign",0.25,0.25,two_step_sup,0.0,0.9997,0.00017317909804591517,7.673996814563836,0.0,0.0003,0.0003
+difference of two absolute errors,-0.5,"equal, same sign",0.25,0.25,projection,0.0,1.0,0.0,6.077279632258785,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.25,0.25,percentile,0.0,0.9976,0.0004893097178679326,3.640388539087159,0.0016,0.0008,0.0024
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.25,0.25,derivative,0.0,0.9463,0.002254247324496582,3.031620795660845,0.0297,0.024,0.0537
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.25,0.25,numerical,0.0,0.9204,0.00270672939171983,3.0609651244759966,0.0403,0.0393,0.0796
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.25,0.25,two_step,0.0,0.9977,0.00047903131421651017,9.874002890682354,0.0014,0.0009,0.0023
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.25,0.25,two_step_bound,0.0,1.0,0.0,7.9909454983136445,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.25,0.25,two_step_sup,0.0,0.9999,9.999499987498824e-05,7.6192451551667935,0.0001,0.0,0.0001
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.25,0.25,projection,0.0,1.0,0.0,6.0239669065600365,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.5,percentile,0.5,0.9952,0.0006911555541265676,3.727294547614551,0.0047,0.0001,0.0031
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.5,derivative,0.5,0.899,0.003013287241535396,3.007694712947552,0.0837,0.0173,0.0776
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.5,numerical,0.5,0.8727,0.003333087307587366,3.071968602775143,0.1024,0.0249,0.107
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.5,two_step,0.5,0.9972,0.0005284089325512983,9.890940652204531,0.0025,0.0003,0.0032
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.5,two_step_bound,0.5,0.9997,0.00017317909804591517,7.953249241387684,0.0003,0.0,0.0
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.5,two_step_sup,0.5,0.9996,0.0001999599959991888,7.571964665667208,0.0004,0.0,0.0
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,0.5,projection,0.5,1.0,0.0,6.102142399480928,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"reference zero, model away",0.5,0.0,percentile,-0.5,0.9944,0.0007462332075162596,3.744079267774619,0.0005,0.0051,0.0032
+difference of two absolute errors,-0.5,"reference zero, model away",0.5,0.0,derivative,-0.5,0.8974,0.003034357263078954,3.03702047795205,0.0133,0.0893,0.0736
+difference of two absolute errors,-0.5,"reference zero, model away",0.5,0.0,numerical,-0.5,0.8732,0.003327487941375596,3.1080313941951605,0.0187,0.1081,0.099
+difference of two absolute errors,-0.5,"reference zero, model away",0.5,0.0,two_step,-0.5,0.9959,0.0006389984350528562,9.887213715336806,0.0006,0.0035,0.0031
+difference of two absolute errors,-0.5,"reference zero, model away",0.5,0.0,two_step_bound,-0.5,0.9998,0.0001414072133945005,7.87472761050519,0.0,0.0002,0.0
+difference of two absolute errors,-0.5,"reference zero, model away",0.5,0.0,two_step_sup,-0.5,0.9998,0.0001414072133945005,7.563893365988162,0.0,0.0002,0.0
+difference of two absolute errors,-0.5,"reference zero, model away",0.5,0.0,projection,-0.5,1.0,0.0,6.101116414638409,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, same sign",0.5,0.5,percentile,0.0,0.9942,0.0007593655246322437,3.931234983748135,0.0024,0.0034,0.0058
+difference of two absolute errors,-0.5,"equal, same sign",0.5,0.5,derivative,0.0,0.8688,0.003376189568137429,2.979492834436132,0.0685,0.0627,0.1312
+difference of two absolute errors,-0.5,"equal, same sign",0.5,0.5,numerical,0.0,0.8385,0.0036799150805419405,3.0870015175484524,0.0845,0.077,0.1615
+difference of two absolute errors,-0.5,"equal, same sign",0.5,0.5,two_step,0.0,0.9934,0.0008097184695929845,9.760272446972294,0.0027,0.0039,0.0066
+difference of two absolute errors,-0.5,"equal, same sign",0.5,0.5,two_step_bound,0.0,0.9997,0.00017317909804591517,7.9385609406349396,0.0002,0.0001,0.0003
+difference of two absolute errors,-0.5,"equal, same sign",0.5,0.5,two_step_sup,0.0,0.9996,0.0001999599959991888,7.578473848999587,0.0002,0.0002,0.0004
+difference of two absolute errors,-0.5,"equal, same sign",0.5,0.5,projection,0.0,1.0,0.0,6.153931047741292,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.5,0.5,percentile,0.0,0.9972,0.0005284089325512983,3.6488803880689114,0.001,0.0018,0.0028
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.5,0.5,derivative,0.0,0.9405,0.0023655813239032808,2.995774771627048,0.029,0.0305,0.0595
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.5,0.5,numerical,0.0,0.9162,0.002770876395655353,3.042673753650561,0.0392,0.0446,0.0838
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.5,0.5,two_step,0.0,0.9965,0.0005905717568593971,10.135815132391896,0.0014,0.0021,0.0035
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.5,0.5,two_step_bound,0.0,1.0,0.0,7.9678162321229085,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.5,0.5,two_step_sup,0.0,1.0,0.0,7.594081230412236,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, opposite signs",-0.5,0.5,projection,0.0,1.0,0.0,6.14353789065438,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,1.0,percentile,1.0,0.978,0.001466833323864713,3.9354994722687247,0.0216,0.0004,0.0115
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,1.0,derivative,1.0,0.8128,0.0039007199335507284,3.077573732024341,0.1734,0.0138,0.1381
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,1.0,numerical,1.0,0.8007,0.003994740417098463,3.162581048945358,0.1825,0.0168,0.1709
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,1.0,two_step,1.0,0.9968,0.0005647796030311276,10.134088686116963,0.0027,0.0005,0.0111
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,1.0,two_step_bound,1.0,0.9991,0.00029986496961132553,7.96678508760314,0.0009,0.0,0.0006
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,1.0,two_step_sup,1.0,0.9993,0.00026448251359967713,7.5667429955484575,0.0007,0.0,0.001
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,1.0,projection,1.0,1.0,0.0,6.356628747513059,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"reference zero, model away",1.0,0.0,percentile,-1.0,0.9803,0.001389672983115094,3.9178790597426416,0.0004,0.0193,0.0124
+difference of two absolute errors,-0.5,"reference zero, model away",1.0,0.0,derivative,-1.0,0.7972,0.004020847671822448,2.993219443059566,0.0152,0.1876,0.1566
+difference of two absolute errors,-0.5,"reference zero, model away",1.0,0.0,numerical,-1.0,0.7819,0.004129556755875865,3.094056727250637,0.0221,0.196,0.1909
+difference of two absolute errors,-0.5,"reference zero, model away",1.0,0.0,two_step,-1.0,0.9962,0.000615269046840488,10.072633374290671,0.0002,0.0036,0.0119
+difference of two absolute errors,-0.5,"reference zero, model away",1.0,0.0,two_step_bound,-1.0,0.9989,0.0003314800144805098,7.860007667439313,0.0,0.0011,0.0003
+difference of two absolute errors,-0.5,"reference zero, model away",1.0,0.0,two_step_sup,-1.0,0.9988,0.0003462022530255947,7.47249199486163,0.0001,0.0011,0.0009
+difference of two absolute errors,-0.5,"reference zero, model away",1.0,0.0,projection,-1.0,1.0,0.0,6.309832905994329,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, same sign",1.0,1.0,percentile,0.0,0.9801,0.0013965668619869236,4.576742006908179,0.0117,0.0082,0.0199
+difference of two absolute errors,-0.5,"equal, same sign",1.0,1.0,derivative,0.0,0.7299,0.0044401124985747826,3.0767524677865414,0.135,0.1351,0.2701
+difference of two absolute errors,-0.5,"equal, same sign",1.0,1.0,numerical,0.0,0.6911,0.004620398143017547,3.2306773249456264,0.1546,0.1543,0.3089
+difference of two absolute errors,-0.5,"equal, same sign",1.0,1.0,two_step,0.0,0.9796,0.0014136421046361054,9.824392754017413,0.012,0.0084,0.0204
+difference of two absolute errors,-0.5,"equal, same sign",1.0,1.0,two_step_bound,0.0,0.997,0.000546900356555013,7.784169103830183,0.0019,0.0011,0.003
+difference of two absolute errors,-0.5,"equal, same sign",1.0,1.0,two_step_sup,0.0,0.9966,0.0005821030836544296,7.4070633400715655,0.002,0.0014,0.0034
+difference of two absolute errors,-0.5,"equal, same sign",1.0,1.0,projection,0.0,1.0,0.0,6.597101131702965,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"equal, opposite signs",-1.0,1.0,percentile,0.0,0.9923,0.0008741115489455587,3.659370200730299,0.0034,0.0043,0.0077
+difference of two absolute errors,-0.5,"equal, opposite signs",-1.0,1.0,derivative,0.0,0.908,0.0028902595039200195,3.04797444844316,0.0406,0.0514,0.092
+difference of two absolute errors,-0.5,"equal, opposite signs",-1.0,1.0,numerical,0.0,0.8815,0.003231992419545566,3.039604069054277,0.053,0.0655,0.1185
+difference of two absolute errors,-0.5,"equal, opposite signs",-1.0,1.0,two_step,0.0,0.9918,0.0009018181634897351,10.890069227034445,0.0036,0.0046,0.0082
+difference of two absolute errors,-0.5,"equal, opposite signs",-1.0,1.0,two_step_bound,0.0,0.9999,9.999499987498824e-05,7.817160089636696,0.0001,0.0,0.0001
+difference of two absolute errors,-0.5,"equal, opposite signs",-1.0,1.0,two_step_sup,0.0,0.9997,0.00017317909804591517,7.39097485784286,0.0002,0.0001,0.0003
+difference of two absolute errors,-0.5,"equal, opposite signs",-1.0,1.0,projection,0.0,1.0,0.0,6.580207307015515,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,2.0,percentile,2.0,0.8852,0.0031878042599883705,4.436959456912555,0.1145,0.0003,0.0891
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,2.0,derivative,2.0,0.7287,0.004446305320150653,3.2712626128266007,0.2477,0.0236,0.4346
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,2.0,numerical,2.0,0.7658,0.0042349776858916265,3.274585382913081,0.2142,0.02,0.4647
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,2.0,two_step,2.0,0.996,0.0006311893535223803,10.107839020738377,0.0037,0.0003,0.0894
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,2.0,two_step_bound,2.0,0.9946,0.000732860150369766,7.76242599888565,0.0054,0.0,0.0139
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,2.0,two_step_sup,2.0,0.994,0.0007722693830523132,7.332817960472923,0.006,0.0,0.0192
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,2.0,projection,2.0,0.9985,0.00038700775186034013,6.9358036085794765,0.0015,0.0,0.0006
+difference of two absolute errors,-0.5,"reference zero, model away",2.0,0.0,percentile,-2.0,0.8792,0.003258947069223433,4.372022622018153,0.0005,0.1203,0.0936
+difference of two absolute errors,-0.5,"reference zero, model away",2.0,0.0,derivative,-2.0,0.7316,0.004431268892766495,3.247337834132978,0.0255,0.2429,0.4576
+difference of two absolute errors,-0.5,"reference zero, model away",2.0,0.0,numerical,-2.0,0.7702,0.004207041240587023,3.209517761757143,0.0206,0.2092,0.4992
+difference of two absolute errors,-0.5,"reference zero, model away",2.0,0.0,two_step,-2.0,0.9965,0.0005905717568593971,10.023419674513944,0.0002,0.0033,0.0917
+difference of two absolute errors,-0.5,"reference zero, model away",2.0,0.0,two_step_bound,-2.0,0.9928,0.0008454679177828089,7.756047334660462,0.0,0.0072,0.0097
+difference of two absolute errors,-0.5,"reference zero, model away",2.0,0.0,two_step_sup,-2.0,0.9924,0.0008684607072286029,7.329795498916146,0.0,0.0076,0.0149
+difference of two absolute errors,-0.5,"reference zero, model away",2.0,0.0,projection,-2.0,0.9983,0.00041195994950966224,6.880625508944551,0.0,0.0017,0.001
+difference of two absolute errors,-0.5,"equal, same sign",2.0,2.0,percentile,0.0,0.9531,0.0021142466743499927,5.9203228105953505,0.0233,0.0236,0.0469
+difference of two absolute errors,-0.5,"equal, same sign",2.0,2.0,derivative,0.0,0.5906,0.004917231334806204,3.510818375288129,0.203,0.2064,0.4094
+difference of two absolute errors,-0.5,"equal, same sign",2.0,2.0,numerical,0.0,0.6327,0.0048206919627787875,3.5432134150255776,0.1827,0.1846,0.3673
+difference of two absolute errors,-0.5,"equal, same sign",2.0,2.0,two_step,0.0,0.9603,0.001952534506737332,10.132267296021665,0.0199,0.0198,0.0397
+difference of two absolute errors,-0.5,"equal, same sign",2.0,2.0,two_step_bound,0.0,0.9736,0.001603216766379393,7.6268352110295,0.0132,0.0132,0.0264
+difference of two absolute errors,-0.5,"equal, same sign",2.0,2.0,two_step_sup,0.0,0.9722,0.0016439939172636876,7.239242018821908,0.0135,0.0143,0.0278
+difference of two absolute errors,-0.5,"equal, same sign",2.0,2.0,projection,0.0,0.9965,0.0005905717568593971,7.819819479302312,0.002,0.0015,0.0035
+difference of two absolute errors,-0.5,"equal, opposite signs",-2.0,2.0,percentile,0.0,0.9721,0.0016468633823119644,3.7741722852503155,0.0133,0.0146,0.0279
+difference of two absolute errors,-0.5,"equal, opposite signs",-2.0,2.0,derivative,0.0,0.8455,0.0036142737859769284,3.3571292364333485,0.0777,0.0768,0.1545
+difference of two absolute errors,-0.5,"equal, opposite signs",-2.0,2.0,numerical,0.0,0.8457,0.003612360862372418,3.1049135242466477,0.0773,0.077,0.1543
+difference of two absolute errors,-0.5,"equal, opposite signs",-2.0,2.0,two_step,0.0,0.9729,0.0016237484411077972,11.30449932676107,0.0135,0.0136,0.0271
+difference of two absolute errors,-0.5,"equal, opposite signs",-2.0,2.0,two_step_bound,0.0,0.9992,0.00028272955275316074,7.3359277332535395,0.0003,0.0005,0.0008
+difference of two absolute errors,-0.5,"equal, opposite signs",-2.0,2.0,two_step_sup,0.0,0.9956,0.0006618640343756382,6.911959538780599,0.0019,0.0025,0.0044
+difference of two absolute errors,-0.5,"equal, opposite signs",-2.0,2.0,projection,0.0,1.0,0.0,7.797263533204054,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,3.0,percentile,3.0,0.8887,0.0031450327502269347,4.73877580540506,0.1111,0.0002,0.3203
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,3.0,derivative,3.0,0.7547,0.004302649300140554,3.8499004459545496,0.2233,0.022,0.771
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,3.0,numerical,3.0,0.8105,0.003919052819240894,3.407397810128377,0.1696,0.0199,0.7748
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,3.0,two_step,3.0,0.9967,0.0005735076285455992,9.283782518806381,0.0033,0.0,0.3005
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,3.0,two_step_bound,3.0,0.9894,0.0010240917927607882,7.611535088086121,0.0106,0.0,0.1009
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,3.0,two_step_sup,3.0,0.9858,0.0011831466519413385,7.302257133366639,0.0142,0.0,0.1355
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,3.0,projection,3.0,0.9834,0.0012776713192366787,7.284594156060643,0.0166,0.0,0.0168
+difference of two absolute errors,-0.5,"reference zero, model away",3.0,0.0,percentile,-3.0,0.8753,0.0033037843452622634,4.6818194038253695,0.0003,0.1244,0.3322
+difference of two absolute errors,-0.5,"reference zero, model away",3.0,0.0,derivative,-3.0,0.7384,0.0043950590439719925,3.8332056150282368,0.0251,0.2365,0.7575
+difference of two absolute errors,-0.5,"reference zero, model away",3.0,0.0,numerical,-3.0,0.7972,0.004020847671822448,3.3943710007125425,0.0221,0.1807,0.7623
+difference of two absolute errors,-0.5,"reference zero, model away",3.0,0.0,two_step,-3.0,0.9964,0.0005989190262464574,9.185498078503146,0.0006,0.003,0.3004
+difference of two absolute errors,-0.5,"reference zero, model away",3.0,0.0,two_step_bound,-3.0,0.9902,0.0009850867982061293,7.505670135990053,0.0,0.0098,0.1128
+difference of two absolute errors,-0.5,"reference zero, model away",3.0,0.0,two_step_sup,-3.0,0.9859,0.0011790330784163777,7.18326108210038,0.0,0.0141,0.1444
+difference of two absolute errors,-0.5,"reference zero, model away",3.0,0.0,projection,-3.0,0.9825,0.0013112494041943343,7.34735715057877,0.0,0.0175,0.0141
+difference of two absolute errors,-0.5,"equal, same sign",3.0,3.0,percentile,0.0,0.9399,0.0023767202191255082,6.431245779620365,0.0297,0.0304,0.0601
+difference of two absolute errors,-0.5,"equal, same sign",3.0,3.0,derivative,0.0,0.5449,0.0049797990923329425,4.72602919809749,0.2307,0.2244,0.4551
+difference of two absolute errors,-0.5,"equal, same sign",3.0,3.0,numerical,0.0,0.6917,0.0046179119740419475,4.075222580976068,0.1583,0.15,0.3083
+difference of two absolute errors,-0.5,"equal, same sign",3.0,3.0,two_step,0.0,0.9509,0.0021607681504502057,9.049657752511985,0.0246,0.0245,0.0491
+difference of two absolute errors,-0.5,"equal, same sign",3.0,3.0,two_step_bound,0.0,0.9509,0.0021607681504502057,7.056421369348417,0.0245,0.0246,0.0491
+difference of two absolute errors,-0.5,"equal, same sign",3.0,3.0,two_step_sup,0.0,0.9506,0.0021670173049608992,6.988616429673232,0.0246,0.0248,0.0494
+difference of two absolute errors,-0.5,"equal, same sign",3.0,3.0,projection,0.0,0.9866,0.0011498017220373245,8.507757446141213,0.0067,0.0067,0.0134
+difference of two absolute errors,-0.5,"equal, opposite signs",-3.0,3.0,percentile,0.0,0.9597,0.0019666191802176648,3.8669575408896706,0.0177,0.0226,0.0403
+difference of two absolute errors,-0.5,"equal, opposite signs",-3.0,3.0,derivative,0.0,0.8369,0.0036945688517065157,3.830748158323676,0.0741,0.089,0.1631
+difference of two absolute errors,-0.5,"equal, opposite signs",-3.0,3.0,numerical,0.0,0.868,0.0033849076796864047,3.1986531209410023,0.0593,0.0727,0.132
+difference of two absolute errors,-0.5,"equal, opposite signs",-3.0,3.0,two_step,0.0,0.9673,0.0017785024599364478,8.618816112355207,0.0143,0.0184,0.0327
+difference of two absolute errors,-0.5,"equal, opposite signs",-3.0,3.0,two_step_bound,0.0,0.9938,0.0007849560497250775,6.019469668431021,0.0028,0.0034,0.0062
+difference of two absolute errors,-0.5,"equal, opposite signs",-3.0,3.0,two_step_sup,0.0,0.9868,0.0011413045167701734,5.940494300295728,0.0056,0.0076,0.0132
+difference of two absolute errors,-0.5,"equal, opposite signs",-3.0,3.0,projection,0.0,1.0,0.0,8.626148549905029,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,5.0,percentile,5.0,0.8804,0.0032449320485951633,4.845583547010003,0.1191,0.0005,0.8069
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,5.0,derivative,5.0,0.9409,0.002358117681541785,4.674267436284065,0.0339,0.0252,0.9845
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,5.0,numerical,5.0,0.8662,0.0034043730700380067,3.7790063668360774,0.112,0.0218,0.9725
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,5.0,two_step,5.0,0.9966,0.0005821030836544296,7.653762515526367,0.003,0.0004,0.7953
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,5.0,two_step_bound,5.0,0.9834,0.0012776713192366787,7.131026337589445,0.0166,0.0,0.7616
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,5.0,two_step_sup,5.0,0.9816,0.0013439285695303889,6.998737631090408,0.0183,0.0001,0.7865
+difference of two absolute errors,-0.5,"model zero, reference away",0.0,5.0,projection,5.0,0.9855,0.0011953974234538052,7.432367294175764,0.0145,0.0,0.44
+difference of two absolute errors,-0.5,"reference zero, model away",5.0,0.0,percentile,-5.0,0.871,0.003351999403341236,4.713733805093968,0.0002,0.1288,0.8307
+difference of two absolute errors,-0.5,"reference zero, model away",5.0,0.0,derivative,-5.0,0.9341,0.002481072147278268,4.4873449524966125,0.0282,0.0377,0.9829
+difference of two absolute errors,-0.5,"reference zero, model away",5.0,0.0,numerical,-5.0,0.8661,0.003405448428621406,3.740790142107135,0.0241,0.1098,0.9726
+difference of two absolute errors,-0.5,"reference zero, model away",5.0,0.0,two_step,-5.0,0.996,0.0006311893535223803,7.647468052436816,0.0002,0.0038,0.7967
+difference of two absolute errors,-0.5,"reference zero, model away",5.0,0.0,two_step_bound,-5.0,0.978,0.001466833323864713,7.111879847995327,0.0,0.022,0.7128
+difference of two absolute errors,-0.5,"reference zero, model away",5.0,0.0,two_step_sup,-5.0,0.9757,0.0015397892712965626,6.9341440280928905,0.0,0.0243,0.7568
+difference of two absolute errors,-0.5,"reference zero, model away",5.0,0.0,projection,-5.0,0.983,0.0012927103310486853,7.4083309153794,0.0,0.017,0.4469
+difference of two absolute errors,-0.5,"equal, same sign",5.0,5.0,percentile,0.0,0.9463,0.002254247324496582,6.695750021616838,0.0267,0.027,0.0537
+difference of two absolute errors,-0.5,"equal, same sign",5.0,5.0,derivative,0.0,0.9264,0.002611188235267615,6.601846349241093,0.0371,0.0365,0.0736
+difference of two absolute errors,-0.5,"equal, same sign",5.0,5.0,numerical,0.0,0.7951,0.00403628529715133,4.904680214595057,0.0996,0.1053,0.2049
+difference of two absolute errors,-0.5,"equal, same sign",5.0,5.0,two_step,0.0,0.9585,0.0019944360105052248,7.17981966848039,0.0206,0.0209,0.0415
+difference of two absolute errors,-0.5,"equal, same sign",5.0,5.0,two_step_bound,0.0,0.9555,0.002062031765031761,7.017084352778175,0.0244,0.0201,0.0445
+difference of two absolute errors,-0.5,"equal, same sign",5.0,5.0,two_step_sup,0.0,0.9553,0.0020664440471495947,7.016893736977535,0.0246,0.0201,0.0447
+difference of two absolute errors,-0.5,"equal, same sign",5.0,5.0,projection,0.0,0.9892,0.0010336034055671464,8.843506241459547,0.0058,0.005,0.0108
+difference of two absolute errors,-0.5,"equal, opposite signs",-5.0,5.0,percentile,0.0,0.9402,0.002371159210175478,3.8329949201518896,0.0322,0.0276,0.0598
+difference of two absolute errors,-0.5,"equal, opposite signs",-5.0,5.0,derivative,0.0,0.9276,0.0025914906907029403,3.8616945538710703,0.0368,0.0356,0.0724
+difference of two absolute errors,-0.5,"equal, opposite signs",-5.0,5.0,numerical,0.0,0.8969,0.0030408944407854734,3.413933281037136,0.053,0.0501,0.1031
+difference of two absolute errors,-0.5,"equal, opposite signs",-5.0,5.0,two_step,0.0,0.9523,0.002131307345269564,4.215612845289592,0.025,0.0227,0.0477
+difference of two absolute errors,-0.5,"equal, opposite signs",-5.0,5.0,two_step_bound,0.0,0.9581,0.0020036064982925177,4.122105452180482,0.0214,0.0205,0.0419
+difference of two absolute errors,-0.5,"equal, opposite signs",-5.0,5.0,two_step_sup,0.0,0.9537,0.0021013402865790206,4.2161572774725835,0.0239,0.0224,0.0463
+difference of two absolute errors,-0.5,"equal, opposite signs",-5.0,5.0,projection,0.0,1.0,0.0,8.877223197667186,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"both near zero, unequal",0.25,0.5,percentile,0.25,0.9966,0.0005821030836544296,3.832256603720538,0.0027,0.0007,0.0035
+difference of two absolute errors,-0.5,"both near zero, unequal",0.25,0.5,derivative,0.25,0.9023,0.0029690858862619655,3.0251943587943066,0.0674,0.0303,0.0949
+difference of two absolute errors,-0.5,"both near zero, unequal",0.25,0.5,numerical,0.25,0.8728,0.003331968787368813,3.0838202366609186,0.0844,0.0428,0.1251
+difference of two absolute errors,-0.5,"both near zero, unequal",0.25,0.5,two_step,0.25,0.9964,0.0005989190262464574,9.858955932127486,0.0024,0.0012,0.0038
+difference of two absolute errors,-0.5,"both near zero, unequal",0.25,0.5,two_step_bound,0.25,0.9996,0.0001999599959991888,8.042894466250162,0.0003,0.0001,0.0001
+difference of two absolute errors,-0.5,"both near zero, unequal",0.25,0.5,two_step_sup,0.25,0.9997,0.00017317909804591517,7.674035485001415,0.0002,0.0001,0.0001
+difference of two absolute errors,-0.5,"both near zero, unequal",0.25,0.5,projection,0.25,1.0,0.0,6.083026154851917,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"both near zero, unequal",-0.5,0.25,percentile,-0.25,0.9974,0.0005092386473943279,3.7055403884673606,0.0007,0.0019,0.0029
+difference of two absolute errors,-0.5,"both near zero, unequal",-0.5,0.25,derivative,-0.25,0.9339,0.0024845681717352826,3.038389951184921,0.0203,0.0458,0.0653
+difference of two absolute errors,-0.5,"both near zero, unequal",-0.5,0.25,numerical,-0.25,0.9071,0.0029029224929370745,3.1086472106781993,0.0295,0.0634,0.0893
+difference of two absolute errors,-0.5,"both near zero, unequal",-0.5,0.25,two_step,-0.25,0.9974,0.0005092386473943279,9.981716369635315,0.0007,0.0019,0.0031
+difference of two absolute errors,-0.5,"both near zero, unequal",-0.5,0.25,two_step_bound,-0.25,1.0,0.0,7.871064762588984,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"both near zero, unequal",-0.5,0.25,two_step_sup,-0.25,0.9999,9.999499987498824e-05,7.559759915895019,0.0,0.0001,0.0
+difference of two absolute errors,-0.5,"both near zero, unequal",-0.5,0.25,projection,-0.25,1.0,0.0,6.0527307486514985,0.0,0.0,0.0
+difference of two absolute errors,-0.5,"both far, unequal",3.0,5.0,percentile,2.0,0.9465,0.0022502833154960733,6.610033884919397,0.0271,0.0264,0.2293
+difference of two absolute errors,-0.5,"both far, unequal",3.0,5.0,derivative,2.0,0.7219,0.004480629308478888,5.623256008205225,0.0388,0.2393,0.4942
+difference of two absolute errors,-0.5,"both far, unequal",3.0,5.0,numerical,2.0,0.743,0.004369794045490016,4.523803318738526,0.1072,0.1498,0.4967
+difference of two absolute errors,-0.5,"both far, unequal",3.0,5.0,two_step,2.0,0.9572,0.0020240592876692113,8.226797135524583,0.0223,0.0205,0.1934
+difference of two absolute errors,-0.5,"both far, unequal",3.0,5.0,two_step_bound,2.0,0.9547,0.00207961318518613,7.004439384247732,0.0244,0.0209,0.197
+difference of two absolute errors,-0.5,"both far, unequal",3.0,5.0,two_step_sup,2.0,0.9546,0.0020817982611194582,7.000560172231036,0.0245,0.0209,0.1982
+difference of two absolute errors,-0.5,"both far, unequal",3.0,5.0,projection,2.0,0.9889,0.0010477017705435073,8.772071786519852,0.0062,0.0049,0.0779
+difference of two absolute errors,-0.5,"both far, unequal",-3.0,5.0,percentile,2.0,0.9519,0.002139775455509293,3.8431920260481456,0.0261,0.022,0.5291
+difference of two absolute errors,-0.5,"both far, unequal",-3.0,5.0,derivative,2.0,0.8778,0.0032751665606500073,4.260725449676416,0.027,0.0952,0.6324
+difference of two absolute errors,-0.5,"both far, unequal",-3.0,5.0,numerical,2.0,0.8824,0.0032213388520924034,3.3703961366788717,0.045,0.0726,0.6726
+difference of two absolute errors,-0.5,"both far, unequal",-3.0,5.0,two_step,2.0,0.966,0.0018122913673027311,6.463775324113139,0.0161,0.0179,0.4858
+difference of two absolute errors,-0.5,"both far, unequal",-3.0,5.0,two_step_bound,2.0,0.9794,0.001420409800022513,5.330228228899114,0.0169,0.0037,0.268
+difference of two absolute errors,-0.5,"both far, unequal",-3.0,5.0,two_step_sup,2.0,0.9788,0.001440505466841414,5.244208442208799,0.0129,0.0083,0.4222
+difference of two absolute errors,-0.5,"both far, unequal",-3.0,5.0,projection,2.0,1.0,0.0,8.728941255657992,0.0,0.0,0.0072
+difference of two absolute errors,-0.5,"model near zero, reference far",0.25,3.0,percentile,2.75,0.9288,0.0025715862808780117,4.94228113340396,0.0703,0.0009,0.2959
+difference of two absolute errors,-0.5,"model near zero, reference far",0.25,3.0,derivative,2.75,0.7398,0.0043874361533816075,3.8427267465338613,0.2011,0.0591,0.7431
+difference of two absolute errors,-0.5,"model near zero, reference far",0.25,3.0,numerical,2.75,0.7972,0.004020847671822448,3.475749563951824,0.1513,0.0515,0.7412
+difference of two absolute errors,-0.5,"model near zero, reference far",0.25,3.0,two_step,2.75,0.9953,0.000683952483729684,9.084587364874157,0.0037,0.001,0.2757
+difference of two absolute errors,-0.5,"model near zero, reference far",0.25,3.0,two_step_bound,2.75,0.9887,0.00105699148530156,7.492884491801887,0.0112,0.0001,0.1273
+difference of two absolute errors,-0.5,"model near zero, reference far",0.25,3.0,two_step_sup,2.75,0.9854,0.001199451541330451,7.223734467946373,0.0145,0.0001,0.153
+difference of two absolute errors,-0.5,"model near zero, reference far",0.25,3.0,projection,2.75,0.9913,0.0009286716319560988,7.343872029570249,0.0087,0.0,0.022
+difference of two absolute errors,-0.5,"model near zero, reference far",0.5,5.0,percentile,4.5,0.9538,0.0020991798398422184,5.361613935045639,0.0432,0.003,0.713
+difference of two absolute errors,-0.5,"model near zero, reference far",0.5,5.0,derivative,4.5,0.8709,0.0033531058736639974,4.72452326857285,0.0348,0.0943,0.9651
+difference of two absolute errors,-0.5,"model near zero, reference far",0.5,5.0,numerical,4.5,0.8261,0.0037902346893035534,3.9442468228514684,0.0922,0.0817,0.943
+difference of two absolute errors,-0.5,"model near zero, reference far",0.5,5.0,two_step,4.5,0.9917,0.0009072546500294156,7.909628132775182,0.005,0.0033,0.6908
+difference of two absolute errors,-0.5,"model near zero, reference far",0.5,5.0,two_step_bound,4.5,0.986,0.0011749042514179618,7.292730177658793,0.014,0.0,0.6741
+difference of two absolute errors,-0.5,"model near zero, reference far",0.5,5.0,two_step_sup,4.5,0.9831,0.0012889681920047532,7.225501947453092,0.0169,0.0,0.6841
+difference of two absolute errors,-0.5,"model near zero, reference far",0.5,5.0,projection,4.5,0.9943,0.0007528286657666562,7.608912988861257,0.0057,0.0,0.425
+difference of two absolute errors,0.0,both zero,0.0,0.0,percentile,0.0,0.998,0.0004467661580737737,4.151006899053877,0.0014,0.0006,0.002
+difference of two absolute errors,0.0,both zero,0.0,0.0,derivative,0.0,0.9426,0.0023260533097932217,3.379438249110763,0.0289,0.0285,0.0574
+difference of two absolute errors,0.0,both zero,0.0,0.0,numerical,0.0,0.92,0.0027129319932501068,3.475731661841042,0.0404,0.0396,0.08
+difference of two absolute errors,0.0,both zero,0.0,0.0,two_step,0.0,0.9982,0.00042388205906832433,8.92376269966526,0.0013,0.0005,0.0018
+difference of two absolute errors,0.0,both zero,0.0,0.0,two_step_bound,0.0,0.9997,0.00017317909804591517,7.244971053849468,0.0001,0.0002,0.0003
+difference of two absolute errors,0.0,both zero,0.0,0.0,two_step_sup,0.0,0.9994,0.0002448754785600316,6.990683005808174,0.0004,0.0002,0.0006
+difference of two absolute errors,0.0,both zero,0.0,0.0,projection,0.0,1.0,0.0,5.98219875923813,0.0,0.0,0.0
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.1,percentile,0.1,0.9986,0.0003739037309254826,4.165100259352836,0.0006,0.0008,0.0011
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.1,derivative,0.1,0.9458,0.0022641192548096935,3.445069239593587,0.0294,0.0248,0.0551
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.1,numerical,0.1,0.9214,0.0026911343333248902,3.496639456413113,0.042,0.0366,0.0775
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.1,two_step,0.1,0.9985,0.00038700775186034013,8.980176735632098,0.0007,0.0008,0.0014
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.1,two_step_bound,0.1,0.9997,0.00017317909804591517,7.357074156626976,0.0002,0.0001,0.0004
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.1,two_step_sup,0.1,0.9997,0.00017317909804591517,7.1003796181255865,0.0002,0.0001,0.0004
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.1,projection,0.1,1.0,0.0,6.083876854676549,0.0,0.0,0.0
+difference of two absolute errors,0.0,"reference zero, model away",0.1,0.0,percentile,-0.1,0.9984,0.0003996798718975032,4.177468723351997,0.0005,0.0011,0.0013
+difference of two absolute errors,0.0,"reference zero, model away",0.1,0.0,derivative,-0.1,0.9484,0.0022121808244354706,3.4861694712847324,0.0196,0.032,0.0511
+difference of two absolute errors,0.0,"reference zero, model away",0.1,0.0,numerical,-0.1,0.9233,0.0026611484362958782,3.5344385939632468,0.0313,0.0454,0.0758
+difference of two absolute errors,0.0,"reference zero, model away",0.1,0.0,two_step,-0.1,0.9982,0.00042388205906832433,8.942647867809985,0.0007,0.0011,0.0017
+difference of two absolute errors,0.0,"reference zero, model away",0.1,0.0,two_step_bound,-0.1,0.9993,0.00026448251359967713,7.278911870457043,0.0001,0.0006,0.0006
+difference of two absolute errors,0.0,"reference zero, model away",0.1,0.0,two_step_sup,-0.1,0.9993,0.00026448251359967713,6.989173562137227,0.0002,0.0005,0.0006
+difference of two absolute errors,0.0,"reference zero, model away",0.1,0.0,projection,-0.1,0.9999,9.999499987498824e-05,6.053681746843934,0.0,0.0001,0.0
+difference of two absolute errors,0.0,"equal, same sign",0.1,0.1,percentile,0.0,0.9975,0.0004993746088859492,4.1369512098408565,0.0018,0.0007,0.0025
+difference of two absolute errors,0.0,"equal, same sign",0.1,0.1,derivative,0.0,0.9415,0.002346864930071605,3.3793713633113143,0.0288,0.0297,0.0585
+difference of two absolute errors,0.0,"equal, same sign",0.1,0.1,numerical,0.0,0.9199,0.0027144795081193735,3.45703608344394,0.0403,0.0398,0.0801
+difference of two absolute errors,0.0,"equal, same sign",0.1,0.1,two_step,0.0,0.997,0.000546900356555013,8.89118925112671,0.002,0.001,0.003
+difference of two absolute errors,0.0,"equal, same sign",0.1,0.1,two_step_bound,0.0,0.9993,0.00026448251359967713,7.2484869326304455,0.0005,0.0002,0.0007
+difference of two absolute errors,0.0,"equal, same sign",0.1,0.1,two_step_sup,0.0,0.9992,0.00028272955275316074,7.016132344058883,0.0005,0.0003,0.0008
+difference of two absolute errors,0.0,"equal, same sign",0.1,0.1,projection,0.0,1.0,0.0,5.968729145701468,0.0,0.0,0.0
+difference of two absolute errors,0.0,"equal, opposite signs",-0.1,0.1,percentile,0.0,0.9985,0.00038700775186034013,4.1468590451730725,0.0007,0.0008,0.0015
+difference of two absolute errors,0.0,"equal, opposite signs",-0.1,0.1,derivative,0.0,0.9456,0.0022680529094357567,3.3946880481180246,0.0297,0.0247,0.0544
+difference of two absolute errors,0.0,"equal, opposite signs",-0.1,0.1,numerical,0.0,0.9226,0.002672250736738602,3.4609376346683565,0.0397,0.0377,0.0774
+difference of two absolute errors,0.0,"equal, opposite signs",-0.1,0.1,two_step,0.0,0.9982,0.00042388205906832433,8.90575017944183,0.0007,0.0011,0.0018
+difference of two absolute errors,0.0,"equal, opposite signs",-0.1,0.1,two_step_bound,0.0,0.9992,0.00028272955275316074,7.179011520231642,0.0004,0.0004,0.0008
+difference of two absolute errors,0.0,"equal, opposite signs",-0.1,0.1,two_step_sup,0.0,0.9993,0.00026448251359967713,6.98607433212517,0.0004,0.0003,0.0007
+difference of two absolute errors,0.0,"equal, opposite signs",-0.1,0.1,projection,0.0,1.0,0.0,6.000189395721783,0.0,0.0,0.0
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.25,percentile,0.25,0.9985,0.00038700775186034013,4.156225621838939,0.0012,0.0003,0.0014
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.25,derivative,0.25,0.9377,0.0024169962763728047,3.4001365990098544,0.0462,0.0161,0.0548
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.25,numerical,0.25,0.9088,0.002878933135729275,3.4672624685646456,0.067,0.0242,0.0838
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.25,two_step,0.25,0.9981,0.00043547560207203486,8.986359028649764,0.0015,0.0004,0.0016
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.25,two_step_bound,0.25,0.9996,0.0001999599959991888,7.247670441045743,0.0004,0.0,0.0002
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.25,two_step_sup,0.25,0.9996,0.0001999599959991888,7.008692114477476,0.0004,0.0,0.0002
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.25,projection,0.25,1.0,0.0,6.034317449186702,0.0,0.0,0.0
+difference of two absolute errors,0.0,"reference zero, model away",0.25,0.0,percentile,-0.25,0.9988,0.0003462022530255947,4.184417535915331,0.0003,0.0009,0.0014
+difference of two absolute errors,0.0,"reference zero, model away",0.25,0.0,derivative,-0.25,0.9393,0.00238779207637516,3.475204070609481,0.0164,0.0443,0.0532
+difference of two absolute errors,0.0,"reference zero, model away",0.25,0.0,numerical,-0.25,0.9123,0.0028285810930570826,3.5233323383939,0.0252,0.0625,0.0782
+difference of two absolute errors,0.0,"reference zero, model away",0.25,0.0,two_step,-0.25,0.999,0.0003160696125855823,8.998403645739783,0.0003,0.0007,0.0013
+difference of two absolute errors,0.0,"reference zero, model away",0.25,0.0,two_step_bound,-0.25,0.9998,0.0001414072133945005,7.384111310553094,0.0,0.0002,0.0004
+difference of two absolute errors,0.0,"reference zero, model away",0.25,0.0,two_step_sup,-0.25,0.9998,0.0001414072133945005,7.110137085225489,0.0,0.0002,0.0003
+difference of two absolute errors,0.0,"reference zero, model away",0.25,0.0,projection,-0.25,1.0,0.0,6.098699219684136,0.0,0.0,0.0
+difference of two absolute errors,0.0,"equal, same sign",0.25,0.25,percentile,0.0,0.9972,0.0005284089325512983,4.168504540834847,0.0014,0.0014,0.0028
+difference of two absolute errors,0.0,"equal, same sign",0.25,0.25,derivative,0.0,0.9382,0.0024079194338681676,3.396772160121813,0.0327,0.0291,0.0618
+difference of two absolute errors,0.0,"equal, same sign",0.25,0.25,numerical,0.0,0.9134,0.002812480044373649,3.456018897463428,0.0454,0.0412,0.0866
+difference of two absolute errors,0.0,"equal, same sign",0.25,0.25,two_step,0.0,0.9967,0.0005735076285455992,9.035317630380515,0.0018,0.0015,0.0033
+difference of two absolute errors,0.0,"equal, same sign",0.25,0.25,two_step_bound,0.0,0.9992,0.00028272955275316074,7.334690503116977,0.0003,0.0005,0.0008
+difference of two absolute errors,0.0,"equal, same sign",0.25,0.25,two_step_sup,0.0,0.9991,0.00029986496961132553,7.0664736533823485,0.0004,0.0005,0.0009
+difference of two absolute errors,0.0,"equal, same sign",0.25,0.25,projection,0.0,1.0,0.0,6.0235998184246125,0.0,0.0,0.0
+difference of two absolute errors,0.0,"equal, opposite signs",-0.25,0.25,percentile,0.0,0.9985,0.00038700775186034013,4.151386021960579,0.0007,0.0008,0.0015
+difference of two absolute errors,0.0,"equal, opposite signs",-0.25,0.25,derivative,0.0,0.9344,0.0024758158251372412,3.3761267818539955,0.0339,0.0317,0.0656
+difference of two absolute errors,0.0,"equal, opposite signs",-0.25,0.25,numerical,0.0,0.9066,0.002909921648429731,3.451733067786813,0.0477,0.0457,0.0934
+difference of two absolute errors,0.0,"equal, opposite signs",-0.25,0.25,two_step,0.0,0.9983,0.00041195994950966224,9.035172242643085,0.001,0.0007,0.0017
+difference of two absolute errors,0.0,"equal, opposite signs",-0.25,0.25,two_step_bound,0.0,0.9995,0.00022355088906106927,7.380209836707041,0.0001,0.0004,0.0005
+difference of two absolute errors,0.0,"equal, opposite signs",-0.25,0.25,two_step_sup,0.0,0.9993,0.00026448251359967713,7.083006380757819,0.0002,0.0005,0.0007
+difference of two absolute errors,0.0,"equal, opposite signs",-0.25,0.25,projection,0.0,1.0,0.0,6.054289521075784,0.0,0.0,0.0
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.5,percentile,0.5,0.9955,0.0006693093455196893,4.1796783320816715,0.0041,0.0004,0.0028
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.5,derivative,0.5,0.9129,0.0028198154194911404,3.425699604488106,0.073,0.0141,0.0667
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.5,numerical,0.5,0.8878,0.0031561235717252893,3.480540437689319,0.0905,0.0217,0.0947
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.5,two_step,0.5,0.9969,0.0005559127629403729,9.055965507599106,0.0027,0.0004,0.0029
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.5,two_step_bound,0.5,0.9984,0.0003996798718975032,7.177057371787091,0.0016,0.0,0.0011
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.5,two_step_sup,0.5,0.999,0.0003160696125855823,6.938987450873704,0.001,0.0,0.0009
+difference of two absolute errors,0.0,"model zero, reference away",0.0,0.5,projection,0.5,1.0,0.0,6.114412531752907,0.0,0.0,0.0
+difference of two absolute errors,0.0,"reference zero, model away",0.5,0.0,percentile,-0.5,0.9968,0.0005647796030311276,4.20416832584378,0.0001,0.0031,0.0026
+difference of two absolute errors,0.0,"reference zero, model away",0.5,0.0,derivative,-0.5,0.9147,0.002793276033620738,3.3984141526988387,0.0163,0.069,0.069
+difference of two absolute errors,0.0,"reference zero, model away",0.5,0.0,numerical,-0.5,0.8928,0.003093673544509827,3.490770173751563,0.0238,0.0834,0.0958
+difference of two absolute errors,0.0,"reference zero, model away",0.5,0.0,two_step,-0.5,0.9978,0.0004685253461660297,9.092820786790883,0.0004,0.0018,0.003
+difference of two absolute errors,0.0,"reference zero, model away",0.5,0.0,two_step_bound,-0.5,0.9991,0.00029986496961132553,7.130086039413008,0.0,0.0009,0.0009
+difference of two absolute errors,0.0,"reference zero, model away",0.5,0.0,two_step_sup,-0.5,0.9994,0.0002448754785600316,6.933348433056479,0.0,0.0006,0.0012
+difference of two absolute errors,0.0,"reference zero, model away",0.5,0.0,projection,-0.5,1.0,0.0,6.118487631030337,0.0,0.0,0.0
+difference of two absolute errors,0.0,"equal, same sign",0.5,0.5,percentile,0.0,0.9961,0.0006232808355789559,4.271774016306237,0.002,0.0019,0.0039
+difference of two absolute errors,0.0,"equal, same sign",0.5,0.5,derivative,0.0,0.9187,0.0027329527987142413,3.4728205911198784,0.0428,0.0385,0.0813
+difference of two absolute errors,0.0,"equal, same sign",0.5,0.5,numerical,0.0,0.8914,0.0031113669021830266,3.5380016553383875,0.0558,0.0528,0.1086
+difference of two absolute errors,0.0,"equal, same sign",0.5,0.5,two_step,0.0,0.996,0.0006311893535223803,9.296008783010448,0.0018,0.0022,0.004
+difference of two absolute errors,0.0,"equal, same sign",0.5,0.5,two_step_bound,0.0,0.9986,0.0003739037309254826,7.161580410919197,0.0005,0.0009,0.0014
+difference of two absolute errors,0.0,"equal, same sign",0.5,0.5,two_step_sup,0.0,0.9986,0.0003739037309254826,6.953801498984587,0.0006,0.0008,0.0014
+difference of two absolute errors,0.0,"equal, same sign",0.5,0.5,projection,0.0,1.0,0.0,6.234784364535409,0.0,0.0,0.0
+difference of two absolute errors,0.0,"equal, opposite signs",-0.5,0.5,percentile,0.0,0.9969,0.0005559127629403729,4.254551534170908,0.0019,0.0012,0.0031
+difference of two absolute errors,0.0,"equal, opposite signs",-0.5,0.5,derivative,0.0,0.9251,0.0026322991851231493,3.476673910132895,0.0385,0.0364,0.0749
+difference of two absolute errors,0.0,"equal, opposite signs",-0.5,0.5,numerical,0.0,0.8954,0.0030603731798589536,3.5186654521657363,0.0552,0.0494,0.1046
+difference of two absolute errors,0.0,"equal, opposite signs",-0.5,0.5,two_step,0.0,0.9963,0.0006071498991188285,9.265093783921577,0.0025,0.0012,0.0037
+difference of two absolute errors,0.0,"equal, opposite signs",-0.5,0.5,two_step_bound,0.0,0.9986,0.0003739037309254826,7.290665696210978,0.0012,0.0002,0.0014
+difference of two absolute errors,0.0,"equal, opposite signs",-0.5,0.5,two_step_sup,0.0,0.9988,0.0003462022530255947,7.017282245949673,0.0011,0.0001,0.0012
+difference of two absolute errors,0.0,"equal, opposite signs",-0.5,0.5,projection,0.0,1.0,0.0,6.233846176831106,0.0,0.0,0.0
+difference of two absolute errors,0.0,"model zero, reference away",0.0,1.0,percentile,1.0,0.9871,0.0011284320980900898,4.276909448722412,0.0125,0.0004,0.0072
+difference of two absolute errors,0.0,"model zero, reference away",0.0,1.0,derivative,1.0,0.8409,0.0036576931254548952,3.3463826496381412,0.1419,0.0172,0.1212
+difference of two absolute errors,0.0,"model zero, reference away",0.0,1.0,numerical,1.0,0.8259,0.0037919545092208054,3.45555326096783,0.1524,0.0217,0.1516
+difference of two absolute errors,0.0,"model zero, reference away",0.0,1.0,two_step,1.0,0.9971,0.0005377350648786086,9.437815943618787,0.0024,0.0005,0.0082
+difference of two absolute errors,0.0,"model zero, reference away",0.0,1.0,two_step_bound,1.0,0.9977,0.00047903131421651017,7.259791631614408,0.0022,0.0001,0.0038
+difference of two absolute errors,0.0,"model zero, reference away",0.0,1.0,two_step_sup,1.0,0.9978,0.0004685253461660297,6.96271288932784,0.002,0.0002,0.0043
+difference of two absolute errors,0.0,"model zero, reference away",0.0,1.0,projection,1.0,0.9999,9.999499987498824e-05,6.274341511596517,0.0001,0.0,0.0001
+difference of two absolute errors,0.0,"reference zero, model away",1.0,0.0,percentile,-1.0,0.9872,0.0011241067564960203,4.326794187277959,0.0001,0.0127,0.0072
+difference of two absolute errors,0.0,"reference zero, model away",1.0,0.0,derivative,-1.0,0.8539,0.003532064410511224,3.472441582923481,0.0157,0.1304,0.1122
+difference of two absolute errors,0.0,"reference zero, model away",1.0,0.0,numerical,-1.0,0.8325,0.0037342167853513806,3.5501652650942246,0.0188,0.1487,0.1389
+difference of two absolute errors,0.0,"reference zero, model away",1.0,0.0,two_step,-1.0,0.9971,0.0005377350648786086,9.438732688575111,0.0002,0.0027,0.008
+difference of two absolute errors,0.0,"reference zero, model away",1.0,0.0,two_step_bound,-1.0,0.9979,0.0004577761461675336,7.250356342301247,0.0,0.0021,0.0022
+difference of two absolute errors,0.0,"reference zero, model away",1.0,0.0,two_step_sup,-1.0,0.9984,0.0003996798718975032,7.0134415785864475,0.0,0.0016,0.0028
+difference of two absolute errors,0.0,"reference zero, model away",1.0,0.0,projection,-1.0,1.0,0.0,6.3672590446136095,0.0,0.0,0.0
+difference of two absolute errors,0.0,"equal, same sign",1.0,1.0,percentile,0.0,0.9891,0.0010383250936002665,4.49501550805648,0.0056,0.0053,0.0109
+difference of two absolute errors,0.0,"equal, same sign",1.0,1.0,derivative,0.0,0.8661,0.003405448428621406,3.473780941570251,0.0662,0.0677,0.1339
+difference of two absolute errors,0.0,"equal, same sign",1.0,1.0,numerical,0.0,0.8364,0.003699122058002412,3.5594262459240427,0.0791,0.0845,0.1636
+difference of two absolute errors,0.0,"equal, same sign",1.0,1.0,two_step,0.0,0.9895,0.0010193012312363777,10.0380062161994,0.0053,0.0052,0.0105
+difference of two absolute errors,0.0,"equal, same sign",1.0,1.0,two_step_bound,0.0,0.9968,0.0005647796030311276,7.280483006324651,0.002,0.0012,0.0032
+difference of two absolute errors,0.0,"equal, same sign",1.0,1.0,two_step_sup,0.0,0.9967,0.0005735076285455992,6.96854874170307,0.0019,0.0014,0.0033
+difference of two absolute errors,0.0,"equal, same sign",1.0,1.0,projection,0.0,1.0,0.0,6.668077369413775,0.0,0.0,0.0
+difference of two absolute errors,0.0,"equal, opposite signs",-1.0,1.0,percentile,0.0,0.9871,0.0011284320980900898,4.48681347272358,0.0065,0.0064,0.0129
+difference of two absolute errors,0.0,"equal, opposite signs",-1.0,1.0,derivative,0.0,0.8643,0.0034246972128934264,3.491458638180053,0.0696,0.0661,0.1357
+difference of two absolute errors,0.0,"equal, opposite signs",-1.0,1.0,numerical,0.0,0.8377,0.003687257924257537,3.576500836451631,0.084,0.0783,0.1623
+difference of two absolute errors,0.0,"equal, opposite signs",-1.0,1.0,two_step,0.0,0.9878,0.0010977777552856492,10.031123330956206,0.0064,0.0058,0.0122
+difference of two absolute errors,0.0,"equal, opposite signs",-1.0,1.0,two_step_bound,0.0,0.995,0.0007053367989832945,7.063585397625853,0.0025,0.0025,0.005
+difference of two absolute errors,0.0,"equal, opposite signs",-1.0,1.0,two_step_sup,0.0,0.9946,0.000732860150369766,6.761158474053316,0.0025,0.0029,0.0054
+difference of two absolute errors,0.0,"equal, opposite signs",-1.0,1.0,projection,0.0,0.9998,0.0001414072133945005,6.679942009533785,0.0001,0.0001,0.0002
+difference of two absolute errors,0.0,"model zero, reference away",0.0,2.0,percentile,2.0,0.8833,0.0032106247055674387,4.60998266832173,0.1163,0.0004,0.0671
+difference of two absolute errors,0.0,"model zero, reference away",0.0,2.0,derivative,2.0,0.7571,0.004288351548089312,3.5670907947468447,0.2171,0.0258,0.3588
+difference of two absolute errors,0.0,"model zero, reference away",0.0,2.0,numerical,2.0,0.7819,0.004129556755875865,3.566336204883371,0.1965,0.0216,0.3916
+difference of two absolute errors,0.0,"model zero, reference away",0.0,2.0,two_step,2.0,0.9959,0.0006389984350528562,10.009804773698068,0.0036,0.0005,0.0673
+difference of two absolute errors,0.0,"model zero, reference away",0.0,2.0,two_step_bound,2.0,0.991,0.0009444045743218321,7.100011144604806,0.0088,0.0002,0.0343
+difference of two absolute errors,0.0,"model zero, reference away",0.0,2.0,two_step_sup,2.0,0.9896,0.0010144870625099151,6.849003598690622,0.0102,0.0002,0.0361
+difference of two absolute errors,0.0,"model zero, reference away",0.0,2.0,projection,2.0,0.9993,0.00026448251359967713,6.9351850516043925,0.0007,0.0,0.0018
+difference of two absolute errors,0.0,"reference zero, model away",2.0,0.0,percentile,-2.0,0.8804,0.0032449320485951633,4.570419012446629,0.0001,0.1195,0.0732
+difference of two absolute errors,0.0,"reference zero, model away",2.0,0.0,derivative,-2.0,0.7607,0.004266561964861169,3.6015308727839472,0.0287,0.2106,0.351
+difference of two absolute errors,0.0,"reference zero, model away",2.0,0.0,numerical,-2.0,0.7852,0.004106835277923866,3.5859289982544853,0.025,0.1898,0.3994
+difference of two absolute errors,0.0,"reference zero, model away",2.0,0.0,two_step,-2.0,0.9968,0.0005647796030311276,9.899953669748191,0.0001,0.0031,0.0694
+difference of two absolute errors,0.0,"reference zero, model away",2.0,0.0,two_step_bound,-2.0,0.9933,0.0008157885755512907,7.111262388807247,0.0,0.0067,0.0353
+difference of two absolute errors,0.0,"reference zero, model away",2.0,0.0,two_step_sup,-2.0,0.9911,0.0009391906089820116,6.801895441169168,0.0,0.0089,0.0365
+difference of two absolute errors,0.0,"reference zero, model away",2.0,0.0,projection,-2.0,0.9995,0.00022355088906106927,6.989818359163249,0.0,0.0005,0.0013
+difference of two absolute errors,0.0,"equal, same sign",2.0,2.0,percentile,0.0,0.9648,0.001842849966763437,5.118042356639924,0.0161,0.0191,0.0352
+difference of two absolute errors,0.0,"equal, same sign",2.0,2.0,derivative,0.0,0.7563,0.004293137663760621,3.7712340087416583,0.1213,0.1224,0.2437
+difference of two absolute errors,0.0,"equal, same sign",2.0,2.0,numerical,0.0,0.7812,0.0041343265473351275,3.764449191081173,0.1085,0.1103,0.2188
+difference of two absolute errors,0.0,"equal, same sign",2.0,2.0,two_step,0.0,0.9691,0.001730467855812411,11.013130489685357,0.0135,0.0174,0.0309
+difference of two absolute errors,0.0,"equal, same sign",2.0,2.0,two_step_bound,0.0,0.9857,0.001187245130543814,6.972592294261328,0.0058,0.0085,0.0143
+difference of two absolute errors,0.0,"equal, same sign",2.0,2.0,two_step_sup,0.0,0.9823,0.0013185867434492146,6.629953185151928,0.0068,0.0109,0.0177
+difference of two absolute errors,0.0,"equal, same sign",2.0,2.0,projection,0.0,0.9992,0.00028272955275316074,7.971277787405436,0.0002,0.0006,0.0008
+difference of two absolute errors,0.0,"equal, opposite signs",-2.0,2.0,percentile,0.0,0.9626,0.001897399272688803,5.082616362658648,0.0177,0.0197,0.0374
+difference of two absolute errors,0.0,"equal, opposite signs",-2.0,2.0,derivative,0.0,0.7499,0.004330704215251833,3.7813095720114487,0.1256,0.1245,0.2501
+difference of two absolute errors,0.0,"equal, opposite signs",-2.0,2.0,numerical,0.0,0.7743,0.004180424739186199,3.7383688292911903,0.1127,0.113,0.2257
+difference of two absolute errors,0.0,"equal, opposite signs",-2.0,2.0,two_step,0.0,0.9677,0.001767956730239742,10.87606519143185,0.0169,0.0154,0.0323
+difference of two absolute errors,0.0,"equal, opposite signs",-2.0,2.0,two_step_bound,0.0,0.9831,0.0012889681920047532,6.9033652798949525,0.009,0.0079,0.0169
+difference of two absolute errors,0.0,"equal, opposite signs",-2.0,2.0,two_step_sup,0.0,0.9804,0.0013862121049824933,6.58256010872121,0.0105,0.0091,0.0196
+difference of two absolute errors,0.0,"equal, opposite signs",-2.0,2.0,projection,0.0,0.9992,0.00028272955275316074,7.9161447624049,0.0005,0.0003,0.0008
+difference of two absolute errors,0.0,"model zero, reference away",0.0,3.0,percentile,3.0,0.8825,0.003220151393956502,4.779632943558955,0.1167,0.0008,0.2983
+difference of two absolute errors,0.0,"model zero, reference away",0.0,3.0,derivative,3.0,0.7799,0.004143138785993054,4.003647034807007,0.1921,0.028,0.7006
+difference of two absolute errors,0.0,"model zero, reference away",0.0,3.0,numerical,3.0,0.822,0.0038251274488570967,3.7225140395247203,0.1546,0.0234,0.7077
+difference of two absolute errors,0.0,"model zero, reference away",0.0,3.0,two_step,3.0,0.9955,0.0006693093455196893,9.060070944107428,0.0038,0.0007,0.2864
+difference of two absolute errors,0.0,"model zero, reference away",0.0,3.0,two_step_bound,3.0,0.9887,0.00105699148530156,6.821963269636793,0.0112,0.0001,0.1835
+difference of two absolute errors,0.0,"model zero, reference away",0.0,3.0,two_step_sup,3.0,0.9847,0.0012274326865453755,6.634525737461244,0.015,0.0003,0.1975
+difference of two absolute errors,0.0,"model zero, reference away",0.0,3.0,projection,3.0,0.9867,0.001145561434406727,7.338705094125587,0.0133,0.0,0.0259
+difference of two absolute errors,0.0,"reference zero, model away",3.0,0.0,percentile,-3.0,0.8766,0.003288957889666573,4.769595085943201,0.0005,0.1229,0.3007
+difference of two absolute errors,0.0,"reference zero, model away",3.0,0.0,derivative,-3.0,0.7744,0.004179768414637347,3.975672355872526,0.0253,0.2003,0.699
+difference of two absolute errors,0.0,"reference zero, model away",3.0,0.0,numerical,-3.0,0.8082,0.003937165985832956,3.6824991562889227,0.0221,0.1697,0.6974
+difference of two absolute errors,0.0,"reference zero, model away",3.0,0.0,two_step,-3.0,0.9962,0.000615269046840488,8.974026065686305,0.0005,0.0033,0.288
+difference of two absolute errors,0.0,"reference zero, model away",3.0,0.0,two_step_bound,-3.0,0.9867,0.001145561434406727,6.754255295514595,0.0002,0.0131,0.1779
+difference of two absolute errors,0.0,"reference zero, model away",3.0,0.0,two_step_sup,-3.0,0.9831,0.0012889681920047532,6.577384306896041,0.0002,0.0167,0.1906
+difference of two absolute errors,0.0,"reference zero, model away",3.0,0.0,projection,-3.0,0.9833,0.0012814487894566855,7.316222543527783,0.0,0.0167,0.026
+difference of two absolute errors,0.0,"equal, same sign",3.0,3.0,percentile,0.0,0.9525,0.002127057827140578,5.4502633754226535,0.0219,0.0256,0.0475
+difference of two absolute errors,0.0,"equal, same sign",3.0,3.0,derivative,0.0,0.7067,0.0045527476319251435,4.53821311311191,0.1485,0.1448,0.2933
+difference of two absolute errors,0.0,"equal, same sign",3.0,3.0,numerical,0.0,0.7925,0.004055166457742518,3.978022256840618,0.1041,0.1034,0.2075
+difference of two absolute errors,0.0,"equal, same sign",3.0,3.0,two_step,0.0,0.9611,0.0019335663939984075,9.404742072960827,0.0183,0.0206,0.0389
+difference of two absolute errors,0.0,"equal, same sign",3.0,3.0,two_step_bound,0.0,0.9802,0.001393124545760358,6.502416363320866,0.0105,0.0093,0.0198
+difference of two absolute errors,0.0,"equal, same sign",3.0,3.0,two_step_sup,0.0,0.9705,0.0016920328011004978,6.3355489789656305,0.0155,0.014,0.0295
+difference of two absolute errors,0.0,"equal, same sign",3.0,3.0,projection,0.0,0.9982,0.00042388205906832433,8.758597598021504,0.0014,0.0004,0.0018
+difference of two absolute errors,0.0,"equal, opposite signs",-3.0,3.0,percentile,0.0,0.9515,0.0021482027371735653,5.4360665707873235,0.0237,0.0248,0.0485
+difference of two absolute errors,0.0,"equal, opposite signs",-3.0,3.0,derivative,0.0,0.7215,0.004482608057816342,4.5316652168438605,0.1375,0.141,0.2785
+difference of two absolute errors,0.0,"equal, opposite signs",-3.0,3.0,numerical,0.0,0.7979,0.004015664204088783,3.9565365415924143,0.1047,0.0974,0.2021
+difference of two absolute errors,0.0,"equal, opposite signs",-3.0,3.0,two_step,0.0,0.9588,0.0019875250941812036,9.128810676730991,0.0203,0.0209,0.0412
+difference of two absolute errors,0.0,"equal, opposite signs",-3.0,3.0,two_step_bound,0.0,0.9773,0.0014894532553927314,6.371789974647246,0.0119,0.0108,0.0227
+difference of two absolute errors,0.0,"equal, opposite signs",-3.0,3.0,two_step_sup,0.0,0.9689,0.0017358798921584414,6.228487103952914,0.0163,0.0148,0.0311
+difference of two absolute errors,0.0,"equal, opposite signs",-3.0,3.0,projection,0.0,0.999,0.0003160696125855823,8.59515629567399,0.0001,0.0009,0.001
+difference of two absolute errors,0.0,"model zero, reference away",0.0,5.0,percentile,5.0,0.8778,0.0032751665606500073,4.888355255921511,0.1218,0.0004,0.8763
+difference of two absolute errors,0.0,"model zero, reference away",0.0,5.0,derivative,5.0,0.9381,0.0024097383675411727,4.568849831324736,0.0403,0.0216,0.9821
+difference of two absolute errors,0.0,"model zero, reference away",0.0,5.0,numerical,5.0,0.869,0.0033740035566074914,4.035081148856323,0.112,0.019,0.9755
+difference of two absolute errors,0.0,"model zero, reference away",0.0,5.0,two_step,5.0,0.9966,0.0005821030836544296,7.479992690854179,0.0031,0.0003,0.8593
+difference of two absolute errors,0.0,"model zero, reference away",0.0,5.0,two_step_bound,5.0,0.9792,0.0014271425997425778,6.553995627800278,0.0206,0.0002,0.7912
+difference of two absolute errors,0.0,"model zero, reference away",0.0,5.0,two_step_sup,5.0,0.9764,0.0015179934123704213,6.459158766838267,0.0234,0.0002,0.8172
+difference of two absolute errors,0.0,"model zero, reference away",0.0,5.0,projection,5.0,0.986,0.0011749042514179618,7.48694923896828,0.014,0.0,0.4152
+difference of two absolute errors,0.0,"reference zero, model away",5.0,0.0,percentile,-5.0,0.8923,0.003100011451591752,4.923241002604998,0.0002,0.1075,0.8836
+difference of two absolute errors,0.0,"reference zero, model away",5.0,0.0,derivative,-5.0,0.9428,0.002322243742590343,4.615456746455298,0.0187,0.0385,0.9846
+difference of two absolute errors,0.0,"reference zero, model away",5.0,0.0,numerical,-5.0,0.8796,0.0032542870186878102,4.057105790373667,0.0152,0.1052,0.9779
+difference of two absolute errors,0.0,"reference zero, model away",5.0,0.0,two_step,-5.0,0.9964,0.0005989190262464574,7.461949895933279,0.0002,0.0034,0.8661
+difference of two absolute errors,0.0,"reference zero, model away",5.0,0.0,two_step_bound,-5.0,0.9817,0.0013403398822686723,6.540638766221991,0.0001,0.0182,0.7914
+difference of two absolute errors,0.0,"reference zero, model away",5.0,0.0,two_step_sup,-5.0,0.9796,0.0014136421046361054,6.442916844328805,0.0001,0.0203,0.8226
+difference of two absolute errors,0.0,"reference zero, model away",5.0,0.0,projection,-5.0,0.9867,0.001145561434406727,7.51767416887219,0.0,0.0133,0.4045
+difference of two absolute errors,0.0,"equal, same sign",5.0,5.0,percentile,0.0,0.9474,0.0022323359962156232,5.528104939989388,0.0272,0.0254,0.0526
+difference of two absolute errors,0.0,"equal, same sign",5.0,5.0,derivative,0.0,0.9294,0.0025615549964816296,5.48510508165574,0.0333,0.0373,0.0706
+difference of two absolute errors,0.0,"equal, same sign",5.0,5.0,numerical,0.0,0.863,0.0034384734985164565,4.433246702544776,0.0698,0.0672,0.137
+difference of two absolute errors,0.0,"equal, same sign",5.0,5.0,two_step,0.0,0.9589,0.001985215101695532,5.956571057207095,0.0203,0.0208,0.0411
+difference of two absolute errors,0.0,"equal, same sign",5.0,5.0,two_step_bound,0.0,0.9611,0.0019335663939984075,5.791880291359912,0.0178,0.0211,0.0389
+difference of two absolute errors,0.0,"equal, same sign",5.0,5.0,two_step_sup,0.0,0.9577,0.0020127272542498154,5.796670787213948,0.0194,0.0229,0.0423
+difference of two absolute errors,0.0,"equal, same sign",5.0,5.0,projection,0.0,0.9989,0.0003314800144805098,8.916293805526056,0.0005,0.0006,0.0011
+difference of two absolute errors,0.0,"equal, opposite signs",-5.0,5.0,percentile,0.0,0.9459,0.0022621491993235114,5.431123806758601,0.029,0.0251,0.0541
+difference of two absolute errors,0.0,"equal, opposite signs",-5.0,5.0,derivative,0.0,0.9269,0.002603005762575259,5.397184713268064,0.0372,0.0359,0.0731
+difference of two absolute errors,0.0,"equal, opposite signs",-5.0,5.0,numerical,0.0,0.861,0.003459465276599839,4.449668663962722,0.0698,0.0692,0.139
+difference of two absolute errors,0.0,"equal, opposite signs",-5.0,5.0,two_step,0.0,0.9575,0.002017269193736919,5.862291958910498,0.0223,0.0202,0.0425
+difference of two absolute errors,0.0,"equal, opposite signs",-5.0,5.0,two_step_bound,0.0,0.9581,0.0020036064982925177,5.73319360901694,0.0226,0.0193,0.0419
+difference of two absolute errors,0.0,"equal, opposite signs",-5.0,5.0,two_step_sup,0.0,0.9551,0.0020708449966137022,5.744417889684409,0.0238,0.0211,0.0449
+difference of two absolute errors,0.0,"equal, opposite signs",-5.0,5.0,projection,0.0,0.999,0.0003160696125855823,8.91167069470439,0.0005,0.0005,0.001
+difference of two absolute errors,0.0,"both near zero, unequal",0.25,0.5,percentile,0.25,0.997,0.000546900356555013,4.19316998883606,0.0023,0.0007,0.0023
+difference of two absolute errors,0.0,"both near zero, unequal",0.25,0.5,derivative,0.25,0.9268,0.0026046450813882504,3.4460460621457596,0.0502,0.023,0.0673
+difference of two absolute errors,0.0,"both near zero, unequal",0.25,0.5,numerical,0.25,0.9013,0.0029825879702030586,3.5123192759561817,0.0663,0.0324,0.093
+difference of two absolute errors,0.0,"both near zero, unequal",0.25,0.5,two_step,0.25,0.997,0.000546900356555013,9.087723234030753,0.0022,0.0008,0.0028
+difference of two absolute errors,0.0,"both near zero, unequal",0.25,0.5,two_step_bound,0.25,0.9988,0.0003462022530255947,7.242772613353538,0.001,0.0002,0.0011
+difference of two absolute errors,0.0,"both near zero, unequal",0.25,0.5,two_step_sup,0.25,0.999,0.0003160696125855823,6.96405381177027,0.0008,0.0002,0.0012
+difference of two absolute errors,0.0,"both near zero, unequal",0.25,0.5,projection,0.25,1.0,0.0,6.148957101644091,0.0,0.0,0.0
+difference of two absolute errors,0.0,"both near zero, unequal",-0.5,0.25,percentile,-0.25,0.9968,0.0005647796030311276,4.228679947928024,0.001,0.0022,0.0032
+difference of two absolute errors,0.0,"both near zero, unequal",-0.5,0.25,derivative,-0.25,0.9357,0.0024528658748492554,3.473619791843849,0.0249,0.0394,0.0652
+difference of two absolute errors,0.0,"both near zero, unequal",-0.5,0.25,numerical,-0.25,0.9068,0.0029071250403104433,3.5413898264303905,0.0372,0.056,0.0902
+difference of two absolute errors,0.0,"both near zero, unequal",-0.5,0.25,two_step,-0.25,0.9968,0.0005647796030311276,9.123310619077541,0.0011,0.0021,0.0039
+difference of two absolute errors,0.0,"both near zero, unequal",-0.5,0.25,two_step_bound,-0.25,0.9985,0.00038700775186034013,7.199820845547681,0.0002,0.0013,0.0011
+difference of two absolute errors,0.0,"both near zero, unequal",-0.5,0.25,two_step_sup,-0.25,0.9987,0.00036032069049666963,6.950074369612653,0.0004,0.0009,0.001
+difference of two absolute errors,0.0,"both near zero, unequal",-0.5,0.25,projection,-0.25,1.0,0.0,6.188323813981656,0.0,0.0,0.0
+difference of two absolute errors,0.0,"both far, unequal",3.0,5.0,percentile,2.0,0.9472,0.002236339866835986,5.455476683357194,0.026,0.0268,0.2923
+difference of two absolute errors,0.0,"both far, unequal",3.0,5.0,derivative,2.0,0.8244,0.0038047948696348925,5.042241072753581,0.0379,0.1377,0.4833
+difference of two absolute errors,0.0,"both far, unequal",3.0,5.0,numerical,2.0,0.839,0.0036753095107759297,4.264735004683704,0.0683,0.0927,0.4944
+difference of two absolute errors,0.0,"both far, unequal",3.0,5.0,two_step,2.0,0.9587,0.0019898319024480434,7.526688850127581,0.0203,0.021,0.2504
+difference of two absolute errors,0.0,"both far, unequal",3.0,5.0,two_step_bound,2.0,0.9671,0.0017837485809384694,6.115342358843132,0.0207,0.0122,0.2031
+difference of two absolute errors,0.0,"both far, unequal",3.0,5.0,two_step_sup,2.0,0.9603,0.001952534506737332,6.049974704243731,0.0226,0.0171,0.2443
+difference of two absolute errors,0.0,"both far, unequal",3.0,5.0,projection,2.0,0.9986,0.0003739037309254826,8.806240541017006,0.0007,0.0007,0.0407
+difference of two absolute errors,0.0,"both far, unequal",-3.0,5.0,percentile,2.0,0.9503,0.0021732443488940672,5.448941614349044,0.0245,0.0252,0.2878
+difference of two absolute errors,0.0,"both far, unequal",-3.0,5.0,derivative,2.0,0.8182,0.0038567960796495318,4.995038457775537,0.033,0.1488,0.4894
+difference of two absolute errors,0.0,"both far, unequal",-3.0,5.0,numerical,2.0,0.8298,0.0037580840863397406,4.211160357421951,0.0669,0.1033,0.5207
+difference of two absolute errors,0.0,"both far, unequal",-3.0,5.0,two_step,2.0,0.9619,0.0019143769221341973,7.564461986441631,0.0179,0.0202,0.252
+difference of two absolute errors,0.0,"both far, unequal",-3.0,5.0,two_step_bound,2.0,0.972,0.0016497272501841032,6.100363750330575,0.0178,0.0102,0.2014
+difference of two absolute errors,0.0,"both far, unequal",-3.0,5.0,two_step_sup,2.0,0.9658,0.0018174256518493407,6.0009484725335875,0.0189,0.0153,0.2477
+difference of two absolute errors,0.0,"both far, unequal",-3.0,5.0,projection,2.0,0.9983,0.00041195994950966224,8.805242223166784,0.0005,0.0012,0.0429
+difference of two absolute errors,0.0,"model near zero, reference far",0.25,3.0,percentile,2.75,0.9218,0.0026848605177923123,4.7560039544296,0.077,0.0012,0.2978
+difference of two absolute errors,0.0,"model near zero, reference far",0.25,3.0,derivative,2.75,0.8043,0.0039673859151839515,3.9419054232496418,0.1504,0.0453,0.6931
+difference of two absolute errors,0.0,"model near zero, reference far",0.25,3.0,numerical,2.75,0.8398,0.0036679143937665723,3.677119899378634,0.1215,0.0387,0.6988
+difference of two absolute errors,0.0,"model near zero, reference far",0.25,3.0,two_step,2.75,0.9952,0.0006911555541265676,8.921586259602044,0.0036,0.0012,0.2726
+difference of two absolute errors,0.0,"model near zero, reference far",0.25,3.0,two_step_bound,2.75,0.9932,0.0008218126307133535,6.763964404239343,0.0066,0.0002,0.1749
+difference of two absolute errors,0.0,"model near zero, reference far",0.25,3.0,two_step_sup,2.75,0.9903,0.0009800974441350227,6.54520587015256,0.0093,0.0004,0.1926
+difference of two absolute errors,0.0,"model near zero, reference far",0.25,3.0,projection,2.75,0.9939,0.0007786391975748456,7.276149068149924,0.0061,0.0,0.027
+difference of two absolute errors,0.0,"model near zero, reference far",0.5,5.0,percentile,4.5,0.9395,0.0023841088481862567,4.921778181291509,0.0588,0.0017,0.8556
+difference of two absolute errors,0.0,"model near zero, reference far",0.5,5.0,derivative,4.5,0.9015,0.0029798951323830175,4.566361096399432,0.0331,0.0654,0.9773
+difference of two absolute errors,0.0,"model near zero, reference far",0.5,5.0,numerical,4.5,0.8708,0.0033542116808573663,3.9908036937161144,0.0754,0.0538,0.9693
+difference of two absolute errors,0.0,"model near zero, reference far",0.5,5.0,two_step,4.5,0.994,0.0007722693830523132,7.626146204364952,0.0042,0.0018,0.8343
+difference of two absolute errors,0.0,"model near zero, reference far",0.5,5.0,two_step_bound,4.5,0.9889,0.0010477017705435073,6.5608899425354,0.0106,0.0005,0.7597
+difference of two absolute errors,0.0,"model near zero, reference far",0.5,5.0,two_step_sup,4.5,0.9882,0.001079849989581888,6.452298869955258,0.0113,0.0005,0.7936
+difference of two absolute errors,0.0,"model near zero, reference far",0.5,5.0,projection,4.5,0.9965,0.0005905717568593971,7.564120813651884,0.0035,0.0,0.3947
+difference of two absolute errors,0.5,both zero,0.0,0.0,percentile,0.0,0.9987,0.00036032069049666963,3.6585049112406525,0.0007,0.0006,0.0013
+difference of two absolute errors,0.5,both zero,0.0,0.0,derivative,0.0,0.9438,0.0023030753352854096,2.997531227001992,0.0276,0.0286,0.0562
+difference of two absolute errors,0.5,both zero,0.0,0.0,numerical,0.0,0.9199,0.0027144795081193735,3.0721466807682103,0.0408,0.0393,0.0801
+difference of two absolute errors,0.5,both zero,0.0,0.0,two_step,0.0,0.9983,0.00041195994950966224,9.777592889667405,0.0006,0.0011,0.0017
+difference of two absolute errors,0.5,both zero,0.0,0.0,two_step_bound,0.0,1.0,0.0,7.976433338246896,0.0,0.0,0.0
+difference of two absolute errors,0.5,both zero,0.0,0.0,two_step_sup,0.0,1.0,0.0,7.628174476488097,0.0,0.0,0.0
+difference of two absolute errors,0.5,both zero,0.0,0.0,projection,0.0,1.0,0.0,6.006856548225787,0.0,0.0,0.0
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.1,percentile,0.1,0.999,0.0003160696125855823,3.6244554315353232,0.0006,0.0004,0.001
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.1,derivative,0.1,0.9422,0.0023336486453620214,2.9828814733684155,0.0366,0.0212,0.0562
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.1,numerical,0.1,0.9189,0.002729886261366945,3.039502656198943,0.0496,0.0315,0.08
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.1,two_step,0.1,0.9989,0.0003314800144805098,9.781732795369605,0.0005,0.0006,0.0011
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.1,two_step_bound,0.1,1.0,0.0,7.945163053550751,0.0,0.0,0.0
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.1,two_step_sup,0.1,1.0,0.0,7.585269110026557,0.0,0.0,0.0
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.1,projection,0.1,1.0,0.0,5.958182878180171,0.0,0.0,0.0
+difference of two absolute errors,0.5,"reference zero, model away",0.1,0.0,percentile,-0.1,0.9987,0.00036032069049666963,3.65349133404351,0.0004,0.0009,0.0011
+difference of two absolute errors,0.5,"reference zero, model away",0.1,0.0,derivative,-0.1,0.94,0.0023748684174075842,2.9937065336503395,0.0229,0.0371,0.0572
+difference of two absolute errors,0.5,"reference zero, model away",0.1,0.0,numerical,-0.1,0.9165,0.0027663649433868993,3.058229208905446,0.0313,0.0522,0.0826
+difference of two absolute errors,0.5,"reference zero, model away",0.1,0.0,two_step,-0.1,0.999,0.0003160696125855823,9.751148019042288,0.0002,0.0008,0.0011
+difference of two absolute errors,0.5,"reference zero, model away",0.1,0.0,two_step_bound,-0.1,1.0,0.0,7.971840524508888,0.0,0.0,0.0
+difference of two absolute errors,0.5,"reference zero, model away",0.1,0.0,two_step_sup,-0.1,1.0,0.0,7.610823641084632,0.0,0.0,0.0
+difference of two absolute errors,0.5,"reference zero, model away",0.1,0.0,projection,-0.1,1.0,0.0,5.922488612644551,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, same sign",0.1,0.1,percentile,0.0,0.9985,0.00038700775186034013,3.6804443377571268,0.0009,0.0006,0.0015
+difference of two absolute errors,0.5,"equal, same sign",0.1,0.1,derivative,0.0,0.951,0.0021586801523152993,3.0477914065860343,0.0263,0.0227,0.049
+difference of two absolute errors,0.5,"equal, same sign",0.1,0.1,numerical,0.0,0.9251,0.0026322991851231493,3.0937837641625423,0.0388,0.0361,0.0749
+difference of two absolute errors,0.5,"equal, same sign",0.1,0.1,two_step,0.0,0.9979,0.0004577761461675336,9.895791263900826,0.0013,0.0008,0.0021
+difference of two absolute errors,0.5,"equal, same sign",0.1,0.1,two_step_bound,0.0,1.0,0.0,8.075131351366421,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, same sign",0.1,0.1,two_step_sup,0.0,1.0,0.0,7.758735160988295,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, same sign",0.1,0.1,projection,0.0,1.0,0.0,6.030244988212186,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, opposite signs",-0.1,0.1,percentile,0.0,0.9983,0.00041195994950966224,3.654059514402356,0.0005,0.0012,0.0017
+difference of two absolute errors,0.5,"equal, opposite signs",-0.1,0.1,derivative,0.0,0.9426,0.0023260533097932217,2.993927656888861,0.0284,0.029,0.0574
+difference of two absolute errors,0.5,"equal, opposite signs",-0.1,0.1,numerical,0.0,0.9171,0.002757310102255457,3.0488883425447852,0.04,0.0429,0.0829
+difference of two absolute errors,0.5,"equal, opposite signs",-0.1,0.1,two_step,0.0,0.9977,0.00047903131421651017,9.70599464633623,0.0008,0.0015,0.0023
+difference of two absolute errors,0.5,"equal, opposite signs",-0.1,0.1,two_step_bound,0.0,0.9998,0.0001414072133945005,7.854421836573732,0.0001,0.0001,0.0002
+difference of two absolute errors,0.5,"equal, opposite signs",-0.1,0.1,two_step_sup,0.0,0.9998,0.0001414072133945005,7.540130092637808,0.0001,0.0001,0.0002
+difference of two absolute errors,0.5,"equal, opposite signs",-0.1,0.1,projection,0.0,1.0,0.0,5.96894092097434,0.0,0.0,0.0
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.25,percentile,0.25,0.9976,0.0004893097178679326,3.6675956385451167,0.0021,0.0003,0.0023
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.25,derivative,0.25,0.9338,0.002486313737242346,2.9820296750549007,0.0477,0.0185,0.0607
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.25,numerical,0.25,0.9076,0.002895897788251513,3.0374927547999406,0.066,0.0264,0.0863
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.25,two_step,0.25,0.9976,0.0004893097178679326,9.811391453156697,0.002,0.0004,0.0024
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.25,two_step_bound,0.25,1.0,0.0,8.041486626906071,0.0,0.0,0.0
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.25,two_step_sup,0.25,1.0,0.0,7.679747256776789,0.0,0.0,0.0
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.25,projection,0.25,1.0,0.0,6.025831754543162,0.0,0.0,0.0
+difference of two absolute errors,0.5,"reference zero, model away",0.25,0.0,percentile,-0.25,0.9975,0.0004993746088859492,3.666044661941271,0.0001,0.0024,0.0018
+difference of two absolute errors,0.5,"reference zero, model away",0.25,0.0,derivative,-0.25,0.9373,0.0024242258558145936,3.0065973752690405,0.0136,0.0491,0.0571
+difference of two absolute errors,0.5,"reference zero, model away",0.25,0.0,numerical,-0.25,0.9076,0.002895897788251513,3.063416732283698,0.022,0.0704,0.0815
+difference of two absolute errors,0.5,"reference zero, model away",0.25,0.0,two_step,-0.25,0.9979,0.0004577761461675336,9.844618270378808,0.0002,0.0019,0.0021
+difference of two absolute errors,0.5,"reference zero, model away",0.25,0.0,two_step_bound,-0.25,0.9999,9.999499987498824e-05,8.202203612249296,0.0,0.0001,0.0
+difference of two absolute errors,0.5,"reference zero, model away",0.25,0.0,two_step_sup,-0.25,1.0,0.0,7.7863214687035525,0.0,0.0,0.0
+difference of two absolute errors,0.5,"reference zero, model away",0.25,0.0,projection,-0.25,1.0,0.0,5.990886909650547,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, same sign",0.25,0.25,percentile,0.0,0.9987,0.00036032069049666963,3.676733179210118,0.0008,0.0005,0.0013
+difference of two absolute errors,0.5,"equal, same sign",0.25,0.25,derivative,0.0,0.9493,0.002193843886879829,3.0759551456432166,0.0221,0.0286,0.0507
+difference of two absolute errors,0.5,"equal, same sign",0.25,0.25,numerical,0.0,0.9225,0.002673831520496383,3.098072430704177,0.0375,0.04,0.0775
+difference of two absolute errors,0.5,"equal, same sign",0.25,0.25,two_step,0.0,0.9983,0.00041195994950966224,10.001456025447455,0.001,0.0007,0.0017
+difference of two absolute errors,0.5,"equal, same sign",0.25,0.25,two_step_bound,0.0,1.0,0.0,8.147316837073987,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, same sign",0.25,0.25,two_step_sup,0.0,0.9999,9.999499987498824e-05,7.7487974674666384,0.0001,0.0,0.0001
+difference of two absolute errors,0.5,"equal, same sign",0.25,0.25,projection,0.0,1.0,0.0,6.0662251450582145,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, opposite signs",-0.25,0.25,percentile,0.0,0.9972,0.0005284089325512983,3.71273787849479,0.0012,0.0016,0.0028
+difference of two absolute errors,0.5,"equal, opposite signs",-0.25,0.25,derivative,0.0,0.9298,0.0025548377639294443,3.0413286471417917,0.0366,0.0336,0.0702
+difference of two absolute errors,0.5,"equal, opposite signs",-0.25,0.25,numerical,0.0,0.8947,0.0030693958688966785,3.076649926048018,0.054,0.0513,0.1053
+difference of two absolute errors,0.5,"equal, opposite signs",-0.25,0.25,two_step,0.0,0.9974,0.0005092386473943279,9.705851796143206,0.0013,0.0013,0.0026
+difference of two absolute errors,0.5,"equal, opposite signs",-0.25,0.25,two_step_bound,0.0,0.9997,0.00017317909804591517,7.858542484764276,0.0002,0.0001,0.0003
+difference of two absolute errors,0.5,"equal, opposite signs",-0.25,0.25,two_step_sup,0.0,0.9997,0.00017317909804591517,7.531143208378841,0.0002,0.0001,0.0003
+difference of two absolute errors,0.5,"equal, opposite signs",-0.25,0.25,projection,0.0,1.0,0.0,6.012124547653718,0.0,0.0,0.0
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.5,percentile,0.5,0.9948,0.0007192329247191053,3.701947709463879,0.0048,0.0004,0.0032
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.5,derivative,0.5,0.9003,0.0029959958277674553,3.0225239068190946,0.0849,0.0148,0.073
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.5,numerical,0.5,0.871,0.003351999403341236,3.063789479497789,0.1073,0.0217,0.1033
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.5,two_step,0.5,0.997,0.000546900356555013,9.851497344015478,0.0025,0.0005,0.0031
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.5,two_step_bound,0.5,1.0,0.0,8.015935976892768,0.0,0.0,0.0
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.5,two_step_sup,0.5,0.9998,0.0001414072133945005,7.65604852308413,0.0002,0.0,0.0001
+difference of two absolute errors,0.5,"model zero, reference away",0.0,0.5,projection,0.5,1.0,0.0,6.066178759326351,0.0,0.0,0.0
+difference of two absolute errors,0.5,"reference zero, model away",0.5,0.0,percentile,-0.5,0.9958,0.0006467116822819873,3.7581074269376766,0.0005,0.0037,0.0035
+difference of two absolute errors,0.5,"reference zero, model away",0.5,0.0,derivative,-0.5,0.9065,0.002911318429852702,3.0393342182438317,0.0147,0.0788,0.071
+difference of two absolute errors,0.5,"reference zero, model away",0.5,0.0,numerical,-0.5,0.8813,0.0032343517124765516,3.116055546576712,0.0204,0.0983,0.0951
+difference of two absolute errors,0.5,"reference zero, model away",0.5,0.0,two_step,-0.5,0.9972,0.0005284089325512983,9.983791863901782,0.0006,0.0022,0.0039
+difference of two absolute errors,0.5,"reference zero, model away",0.5,0.0,two_step_bound,-0.5,0.9999,9.999499987498824e-05,8.163437795259616,0.0,0.0001,0.0
+difference of two absolute errors,0.5,"reference zero, model away",0.5,0.0,two_step_sup,-0.5,0.9998,0.0001414072133945005,7.803284080221451,0.0,0.0002,0.0
+difference of two absolute errors,0.5,"reference zero, model away",0.5,0.0,projection,-0.5,1.0,0.0,6.1641976074435965,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, same sign",0.5,0.5,percentile,0.0,0.9967,0.0005735076285455992,3.6910022185613283,0.0014,0.0019,0.0033
+difference of two absolute errors,0.5,"equal, same sign",0.5,0.5,derivative,0.0,0.9398,0.0023785701587298205,3.0643725555796135,0.0304,0.0298,0.0602
+difference of two absolute errors,0.5,"equal, same sign",0.5,0.5,numerical,0.0,0.9139,0.00280511657511769,3.1192901705158356,0.043,0.0431,0.0861
+difference of two absolute errors,0.5,"equal, same sign",0.5,0.5,two_step,0.0,0.9968,0.0005647796030311276,10.181995639358826,0.0014,0.0018,0.0032
+difference of two absolute errors,0.5,"equal, same sign",0.5,0.5,two_step_bound,0.0,0.9999,9.999499987498824e-05,7.982970199786272,0.0001,0.0,0.0001
+difference of two absolute errors,0.5,"equal, same sign",0.5,0.5,two_step_sup,0.0,0.9998,0.0001414072133945005,7.6282364138256495,0.0001,0.0001,0.0002
+difference of two absolute errors,0.5,"equal, same sign",0.5,0.5,projection,0.0,1.0,0.0,6.1722310164113905,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, opposite signs",-0.5,0.5,percentile,0.0,0.9941,0.0007658452846365261,3.9555238053559085,0.0032,0.0027,0.0059
+difference of two absolute errors,0.5,"equal, opposite signs",-0.5,0.5,derivative,0.0,0.8802,0.0032472751654271615,3.087391460570605,0.0586,0.0612,0.1198
+difference of two absolute errors,0.5,"equal, opposite signs",-0.5,0.5,numerical,0.0,0.8429,0.003638950260720803,3.1440289153165466,0.0774,0.0797,0.1571
+difference of two absolute errors,0.5,"equal, opposite signs",-0.5,0.5,two_step,0.0,0.9942,0.0007593655246322437,9.725108868722828,0.003,0.0028,0.0058
+difference of two absolute errors,0.5,"equal, opposite signs",-0.5,0.5,two_step_bound,0.0,0.9997,0.00017317909804591517,7.964459272456137,0.0002,0.0001,0.0003
+difference of two absolute errors,0.5,"equal, opposite signs",-0.5,0.5,two_step_sup,0.0,0.9993,0.00026448251359967713,7.565707680425374,0.0004,0.0003,0.0007
+difference of two absolute errors,0.5,"equal, opposite signs",-0.5,0.5,projection,0.0,1.0,0.0,6.156530655432748,0.0,0.0,0.0
+difference of two absolute errors,0.5,"model zero, reference away",0.0,1.0,percentile,1.0,0.9821,0.001325880462183527,3.9235804549232007,0.0175,0.0004,0.011
+difference of two absolute errors,0.5,"model zero, reference away",0.0,1.0,derivative,1.0,0.8175,0.0038625606791350213,3.0558957207341613,0.1668,0.0157,0.1459
+difference of two absolute errors,0.5,"model zero, reference away",0.0,1.0,numerical,1.0,0.7939,0.0040450313966643075,3.112430277305872,0.1834,0.0227,0.1849
+difference of two absolute errors,0.5,"model zero, reference away",0.0,1.0,two_step,1.0,0.997,0.000546900356555013,10.014164250109229,0.0025,0.0005,0.0104
+difference of two absolute errors,0.5,"model zero, reference away",0.0,1.0,two_step_bound,1.0,0.9989,0.0003314800144805098,7.912537421515823,0.0011,0.0,0.0002
+difference of two absolute errors,0.5,"model zero, reference away",0.0,1.0,two_step_sup,1.0,0.9989,0.0003314800144805098,7.512955710158595,0.0011,0.0,0.0006
+difference of two absolute errors,0.5,"model zero, reference away",0.0,1.0,projection,1.0,0.9999,9.999499987498824e-05,6.361213081072746,0.0001,0.0,0.0
+difference of two absolute errors,0.5,"reference zero, model away",1.0,0.0,percentile,-1.0,0.9803,0.001389672983115094,3.9633876148239717,0.0005,0.0192,0.0087
+difference of two absolute errors,0.5,"reference zero, model away",1.0,0.0,derivative,-1.0,0.8135,0.0038950962760886925,3.092086071667337,0.0162,0.1703,0.1429
+difference of two absolute errors,0.5,"reference zero, model away",1.0,0.0,numerical,-1.0,0.792,0.0040587682860690625,3.1382140778149568,0.0233,0.1847,0.1812
+difference of two absolute errors,0.5,"reference zero, model away",1.0,0.0,two_step,-1.0,0.997,0.000546900356555013,10.085904161319018,0.0007,0.0023,0.0099
+difference of two absolute errors,0.5,"reference zero, model away",1.0,0.0,two_step_bound,-1.0,0.9995,0.00022355088906106927,8.044895777281566,0.0,0.0005,0.0011
+difference of two absolute errors,0.5,"reference zero, model away",1.0,0.0,two_step_sup,-1.0,0.9996,0.0001999599959991888,7.672153209038852,0.0,0.0004,0.0014
+difference of two absolute errors,0.5,"reference zero, model away",1.0,0.0,projection,-1.0,0.9999,9.999499987498824e-05,6.378591433210588,0.0,0.0001,0.0
+difference of two absolute errors,0.5,"equal, same sign",1.0,1.0,percentile,0.0,0.9919,0.000896347588829244,3.714407959301438,0.0034,0.0047,0.0081
+difference of two absolute errors,0.5,"equal, same sign",1.0,1.0,derivative,0.0,0.9155,0.0027813620763935073,3.1319650517999245,0.0412,0.0433,0.0845
+difference of two absolute errors,0.5,"equal, same sign",1.0,1.0,numerical,0.0,0.8904,0.003123905248242975,3.1488506620007835,0.0533,0.0563,0.1096
+difference of two absolute errors,0.5,"equal, same sign",1.0,1.0,two_step,0.0,0.9924,0.0008684607072286029,10.929077886412943,0.0035,0.0041,0.0076
+difference of two absolute errors,0.5,"equal, same sign",1.0,1.0,two_step_bound,0.0,0.9999,9.999499987498824e-05,7.80869513778456,0.0,0.0001,0.0001
+difference of two absolute errors,0.5,"equal, same sign",1.0,1.0,two_step_sup,0.0,0.9996,0.0001999599959991888,7.38138594579373,0.0002,0.0002,0.0004
+difference of two absolute errors,0.5,"equal, same sign",1.0,1.0,projection,0.0,1.0,0.0,6.63270291121224,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, opposite signs",-1.0,1.0,percentile,0.0,0.9802,0.001393124545760358,4.589244817904274,0.0093,0.0105,0.0198
+difference of two absolute errors,0.5,"equal, opposite signs",-1.0,1.0,derivative,0.0,0.7299,0.0044401124985747826,3.0616108194573184,0.1398,0.1303,0.2701
+difference of two absolute errors,0.5,"equal, opposite signs",-1.0,1.0,numerical,0.0,0.6898,0.004625753560232106,3.1999790378018766,0.1604,0.1498,0.3102
+difference of two absolute errors,0.5,"equal, opposite signs",-1.0,1.0,two_step,0.0,0.9797,0.0014102450141730686,9.741296756466285,0.0092,0.0111,0.0203
+difference of two absolute errors,0.5,"equal, opposite signs",-1.0,1.0,two_step_bound,0.0,0.9974,0.0005092386473943279,7.956055657548635,0.0012,0.0014,0.0026
+difference of two absolute errors,0.5,"equal, opposite signs",-1.0,1.0,two_step_sup,0.0,0.9967,0.0005735076285455992,7.49415538451398,0.0015,0.0018,0.0033
+difference of two absolute errors,0.5,"equal, opposite signs",-1.0,1.0,projection,0.0,0.9999,9.999499987498824e-05,6.61016752033841,0.0,0.0001,0.0001
+difference of two absolute errors,0.5,"model zero, reference away",0.0,2.0,percentile,2.0,0.8791,0.0032601102742085275,4.4152270948976176,0.1205,0.0004,0.0877
+difference of two absolute errors,0.5,"model zero, reference away",0.0,2.0,derivative,2.0,0.724,0.004470167782086037,3.2330323548043176,0.2504,0.0256,0.4378
+difference of two absolute errors,0.5,"model zero, reference away",0.0,2.0,numerical,2.0,0.7636,0.0042487061559962,3.2291922433945293,0.2154,0.021,0.4768
+difference of two absolute errors,0.5,"model zero, reference away",0.0,2.0,two_step,2.0,0.9959,0.0006389984350528562,10.117605455320405,0.0035,0.0006,0.0855
+difference of two absolute errors,0.5,"model zero, reference away",0.0,2.0,two_step_bound,2.0,0.9938,0.0007849560497250775,7.773472787425819,0.0062,0.0,0.0126
+difference of two absolute errors,0.5,"model zero, reference away",0.0,2.0,two_step_sup,2.0,0.9932,0.0008218126307133535,7.350082767080734,0.0068,0.0,0.0202
+difference of two absolute errors,0.5,"model zero, reference away",0.0,2.0,projection,2.0,0.9986,0.0003739037309254826,6.929846369678801,0.0014,0.0,0.0008
+difference of two absolute errors,0.5,"reference zero, model away",2.0,0.0,percentile,-2.0,0.8799,0.0032507843668874744,4.387524181453591,0.0004,0.1197,0.0987
+difference of two absolute errors,0.5,"reference zero, model away",2.0,0.0,derivative,-2.0,0.723,0.004475164801434691,3.2563627829860167,0.0248,0.2522,0.4328
+difference of two absolute errors,0.5,"reference zero, model away",2.0,0.0,numerical,-2.0,0.7562,0.004293734505066656,3.2237318042200713,0.0222,0.2216,0.4702
+difference of two absolute errors,0.5,"reference zero, model away",2.0,0.0,two_step,-2.0,0.9965,0.0005905717568593971,10.166424971979534,0.0003,0.0032,0.0857
+difference of two absolute errors,0.5,"reference zero, model away",2.0,0.0,two_step_bound,-2.0,0.994,0.0007722693830523132,7.750502178262538,0.0,0.006,0.0109
+difference of two absolute errors,0.5,"reference zero, model away",2.0,0.0,two_step_sup,-2.0,0.9929,0.0008396183656876495,7.322744146181369,0.0,0.0071,0.0189
+difference of two absolute errors,0.5,"reference zero, model away",2.0,0.0,projection,-2.0,0.9981,0.00043547560207203486,6.888832036769064,0.0,0.0019,0.0006
+difference of two absolute errors,0.5,"equal, same sign",2.0,2.0,percentile,0.0,0.9731,0.001617911925909443,3.7679456490177663,0.014,0.0129,0.0269
+difference of two absolute errors,0.5,"equal, same sign",2.0,2.0,derivative,0.0,0.8438,0.003630448457146858,3.355146831857474,0.077,0.0792,0.1562
+difference of two absolute errors,0.5,"equal, same sign",2.0,2.0,numerical,0.0,0.8509,0.0035618701548484335,3.1293517785545735,0.0755,0.0736,0.1491
+difference of two absolute errors,0.5,"equal, same sign",2.0,2.0,two_step,0.0,0.9753,0.0015520924585861518,11.34924637905441,0.012,0.0127,0.0247
+difference of two absolute errors,0.5,"equal, same sign",2.0,2.0,two_step_bound,0.0,0.999,0.0003160696125855823,7.280240878190759,0.0002,0.0008,0.001
+difference of two absolute errors,0.5,"equal, same sign",2.0,2.0,two_step_sup,0.0,0.9966,0.0005821030836544296,6.86169743864534,0.0018,0.0016,0.0034
+difference of two absolute errors,0.5,"equal, same sign",2.0,2.0,projection,0.0,1.0,0.0,7.81916101363129,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, opposite signs",-2.0,2.0,percentile,0.0,0.9506,0.0021670173049608992,5.916658822011798,0.0245,0.0249,0.0494
+difference of two absolute errors,0.5,"equal, opposite signs",-2.0,2.0,derivative,0.0,0.589,0.004920152436662913,3.5643780787908743,0.2008,0.2102,0.411
+difference of two absolute errors,0.5,"equal, opposite signs",-2.0,2.0,numerical,0.0,0.6377,0.004806648624561608,3.6196628240463347,0.176,0.1863,0.3623
+difference of two absolute errors,0.5,"equal, opposite signs",-2.0,2.0,two_step,0.0,0.9588,0.0019875250941812036,10.06347823800316,0.021,0.0202,0.0412
+difference of two absolute errors,0.5,"equal, opposite signs",-2.0,2.0,two_step_bound,0.0,0.9708,0.001683667425592121,7.648269041711092,0.0146,0.0146,0.0292
+difference of two absolute errors,0.5,"equal, opposite signs",-2.0,2.0,two_step_sup,0.0,0.9697,0.0017141152236649668,7.249195334261122,0.0151,0.0152,0.0303
+difference of two absolute errors,0.5,"equal, opposite signs",-2.0,2.0,projection,0.0,0.9958,0.0006467116822819873,7.811346877659232,0.0024,0.0018,0.0042
+difference of two absolute errors,0.5,"model zero, reference away",0.0,3.0,percentile,3.0,0.8733,0.003326366035180134,4.687160728066778,0.1264,0.0003,0.3209
+difference of two absolute errors,0.5,"model zero, reference away",0.0,3.0,derivative,3.0,0.7305,0.00443700067613247,3.7844817689382033,0.242,0.0275,0.7613
+difference of two absolute errors,0.5,"model zero, reference away",0.0,3.0,numerical,3.0,0.7924,0.004055887572406316,3.366217214397437,0.1845,0.0231,0.7679
+difference of two absolute errors,0.5,"model zero, reference away",0.0,3.0,two_step,3.0,0.9968,0.0005647796030311276,9.080113570990589,0.0029,0.0003,0.3026
+difference of two absolute errors,0.5,"model zero, reference away",0.0,3.0,two_step_bound,3.0,0.9881,0.0010843611022164168,7.525500920705733,0.0119,0.0,0.107
+difference of two absolute errors,0.5,"model zero, reference away",0.0,3.0,two_step_sup,3.0,0.9825,0.0013112494041943343,7.21278838233866,0.0175,0.0,0.1406
+difference of two absolute errors,0.5,"model zero, reference away",0.0,3.0,projection,3.0,0.9819,0.0013331312763565336,7.299835579801,0.0181,0.0,0.0162
+difference of two absolute errors,0.5,"reference zero, model away",3.0,0.0,percentile,-3.0,0.8775,0.0032786239491591597,4.6925062712102505,0.0002,0.1223,0.3346
+difference of two absolute errors,0.5,"reference zero, model away",3.0,0.0,derivative,-3.0,0.7451,0.004358049907929005,3.858328341449732,0.0256,0.2293,0.7503
+difference of two absolute errors,0.5,"reference zero, model away",3.0,0.0,numerical,-3.0,0.803,0.003977323220458704,3.4515235126288264,0.0219,0.1751,0.7568
+difference of two absolute errors,0.5,"reference zero, model away",3.0,0.0,two_step,-3.0,0.9961,0.0006232808355789559,9.088408822005245,0.0005,0.0034,0.3128
+difference of two absolute errors,0.5,"reference zero, model away",3.0,0.0,two_step_bound,-3.0,0.9887,0.00105699148530156,7.446261874260847,0.0,0.0113,0.1148
+difference of two absolute errors,0.5,"reference zero, model away",3.0,0.0,two_step_sup,-3.0,0.9831,0.0012889681920047532,7.096820585971495,0.0,0.0169,0.1566
+difference of two absolute errors,0.5,"reference zero, model away",3.0,0.0,projection,-3.0,0.9868,0.0011413045167701734,7.312943553582947,0.0,0.0132,0.0174
+difference of two absolute errors,0.5,"equal, same sign",3.0,3.0,percentile,0.0,0.956,0.002050950998927084,3.8039059794380474,0.0219,0.0221,0.044
+difference of two absolute errors,0.5,"equal, same sign",3.0,3.0,derivative,0.0,0.8312,0.0037457517269568197,3.8295739029933413,0.0828,0.086,0.1688
+difference of two absolute errors,0.5,"equal, same sign",3.0,3.0,numerical,0.0,0.8623,0.0034458483715915306,3.2105887548313765,0.0667,0.071,0.1377
+difference of two absolute errors,0.5,"equal, same sign",3.0,3.0,two_step,0.0,0.9612,0.0019311799501858947,8.519574487888027,0.0177,0.0211,0.0388
+difference of two absolute errors,0.5,"equal, same sign",3.0,3.0,two_step_bound,0.0,0.9937,0.0007912212080069626,5.936928886939649,0.0026,0.0037,0.0063
+difference of two absolute errors,0.5,"equal, same sign",3.0,3.0,two_step_sup,0.0,0.9833,0.0012814487894566855,5.884341418043423,0.0072,0.0095,0.0167
+difference of two absolute errors,0.5,"equal, same sign",3.0,3.0,projection,0.0,1.0,0.0,8.489211599040697,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, opposite signs",-3.0,3.0,percentile,0.0,0.948,0.002220270253820468,6.604440860438875,0.0274,0.0246,0.052
+difference of two absolute errors,0.5,"equal, opposite signs",-3.0,3.0,derivative,0.0,0.5574,0.004966943124296875,4.750946727610471,0.2212,0.2214,0.4426
+difference of two absolute errors,0.5,"equal, opposite signs",-3.0,3.0,numerical,0.0,0.7054,0.004558627425004153,4.081924159917168,0.1472,0.1474,0.2946
+difference of two absolute errors,0.5,"equal, opposite signs",-3.0,3.0,two_step,0.0,0.9588,0.0019875250941812036,9.22754496902188,0.0208,0.0204,0.0412
+difference of two absolute errors,0.5,"equal, opposite signs",-3.0,3.0,two_step_bound,0.0,0.9593,0.001975943065981405,7.208167271967834,0.0186,0.0221,0.0407
+difference of two absolute errors,0.5,"equal, opposite signs",-3.0,3.0,two_step_sup,0.0,0.9591,0.0019805855194865996,7.124604745362321,0.0187,0.0222,0.0409
+difference of two absolute errors,0.5,"equal, opposite signs",-3.0,3.0,projection,0.0,0.9893,0.0010288590768419183,8.616140054072332,0.0062,0.0045,0.0107
+difference of two absolute errors,0.5,"model zero, reference away",0.0,5.0,percentile,5.0,0.883,0.003214202856074893,4.741086237602902,0.1168,0.0002,0.8326
+difference of two absolute errors,0.5,"model zero, reference away",0.0,5.0,derivative,5.0,0.9364,0.0024403901327451722,4.551390290975274,0.0389,0.0247,0.9821
+difference of two absolute errors,0.5,"model zero, reference away",0.0,5.0,numerical,5.0,0.8601,0.0034688325125321346,3.7760996959477082,0.1184,0.0215,0.9694
+difference of two absolute errors,0.5,"model zero, reference away",0.0,5.0,two_step,5.0,0.995,0.0007053367989832945,7.625529849182969,0.0047,0.0003,0.7998
+difference of two absolute errors,0.5,"model zero, reference away",0.0,5.0,two_step_bound,5.0,0.9765,0.001514851477868374,7.0196252493017415,0.0234,0.0001,0.7412
+difference of two absolute errors,0.5,"model zero, reference away",0.0,5.0,two_step_sup,5.0,0.9754,0.0015490267912466834,6.843650286609153,0.0245,0.0001,0.776
+difference of two absolute errors,0.5,"model zero, reference away",0.0,5.0,projection,5.0,0.9826,0.001307564147565999,7.34641993119308,0.0174,0.0,0.4708
+difference of two absolute errors,0.5,"reference zero, model away",5.0,0.0,percentile,-5.0,0.8812,0.0032355302502062935,4.775400654413129,0.0008,0.118,0.8344
+difference of two absolute errors,0.5,"reference zero, model away",5.0,0.0,derivative,-5.0,0.9393,0.00238779207637516,4.596414071739145,0.0238,0.0369,0.9843
+difference of two absolute errors,0.5,"reference zero, model away",5.0,0.0,numerical,-5.0,0.8632,0.003436360865799749,3.7433735202404597,0.0198,0.117,0.973
+difference of two absolute errors,0.5,"reference zero, model away",5.0,0.0,two_step,-5.0,0.9962,0.000615269046840488,7.649563987397408,0.0008,0.003,0.8081
+difference of two absolute errors,0.5,"reference zero, model away",5.0,0.0,two_step_bound,-5.0,0.9826,0.001307564147565999,7.083870692233567,0.0,0.0174,0.7507
+difference of two absolute errors,0.5,"reference zero, model away",5.0,0.0,two_step_sup,-5.0,0.9813,0.001354633160674876,6.940535859116272,0.0,0.0187,0.7833
+difference of two absolute errors,0.5,"reference zero, model away",5.0,0.0,projection,-5.0,0.9876,0.0011066273085370687,7.469170127136188,0.0,0.0124,0.451
+difference of two absolute errors,0.5,"equal, same sign",5.0,5.0,percentile,0.0,0.9474,0.0022323359962156232,3.9159911215182293,0.0262,0.0264,0.0526
+difference of two absolute errors,0.5,"equal, same sign",5.0,5.0,derivative,0.0,0.936,0.002447529366524536,3.9381237608463104,0.0331,0.0309,0.064
+difference of two absolute errors,0.5,"equal, same sign",5.0,5.0,numerical,0.0,0.8959,0.0030539022577679197,3.4619513702674944,0.054,0.0501,0.1041
+difference of two absolute errors,0.5,"equal, same sign",5.0,5.0,two_step,0.0,0.9624,0.0019022681199031845,4.302298927279112,0.0191,0.0185,0.0376
+difference of two absolute errors,0.5,"equal, same sign",5.0,5.0,two_step_bound,0.0,0.9639,0.0018653897716027078,4.186679775457278,0.0197,0.0164,0.0361
+difference of two absolute errors,0.5,"equal, same sign",5.0,5.0,two_step_sup,0.0,0.9604,0.0019501753767289744,4.3004313910281144,0.0215,0.0181,0.0396
+difference of two absolute errors,0.5,"equal, same sign",5.0,5.0,projection,0.0,1.0,0.0,8.823190486526464,0.0,0.0,0.0
+difference of two absolute errors,0.5,"equal, opposite signs",-5.0,5.0,percentile,0.0,0.9458,0.0022641192548096935,6.7464707650636715,0.0274,0.0268,0.0542
+difference of two absolute errors,0.5,"equal, opposite signs",-5.0,5.0,derivative,0.0,0.926,0.0026177089219391824,6.650777220699927,0.0384,0.0356,0.074
+difference of two absolute errors,0.5,"equal, opposite signs",-5.0,5.0,numerical,0.0,0.807,0.003946530121511807,4.93326016094117,0.0973,0.0957,0.193
+difference of two absolute errors,0.5,"equal, opposite signs",-5.0,5.0,two_step,0.0,0.9565,0.002039797784095276,7.17029900626701,0.0218,0.0217,0.0435
+difference of two absolute errors,0.5,"equal, opposite signs",-5.0,5.0,two_step_bound,0.0,0.9542,0.0020905109423296486,7.028810439971842,0.0231,0.0227,0.0458
+difference of two absolute errors,0.5,"equal, opposite signs",-5.0,5.0,two_step_sup,0.0,0.9542,0.0020905109423296486,7.028772551402813,0.0231,0.0227,0.0458
+difference of two absolute errors,0.5,"equal, opposite signs",-5.0,5.0,projection,0.0,0.9896,0.0010144870625099151,8.811564219117615,0.0047,0.0057,0.0104
+difference of two absolute errors,0.5,"both near zero, unequal",0.25,0.5,percentile,0.25,0.9974,0.0005092386473943279,3.6904446004586484,0.002,0.0006,0.002
+difference of two absolute errors,0.5,"both near zero, unequal",0.25,0.5,derivative,0.25,0.9257,0.0026225847936720754,3.009562698245985,0.0489,0.0254,0.0707
+difference of two absolute errors,0.5,"both near zero, unequal",0.25,0.5,numerical,0.25,0.8987,0.003017255541050508,3.0728160895274863,0.0659,0.0354,0.0977
+difference of two absolute errors,0.5,"both near zero, unequal",0.25,0.5,two_step,0.25,0.9975,0.0004993746088859492,9.92598041784392,0.0018,0.0007,0.0025
+difference of two absolute errors,0.5,"both near zero, unequal",0.25,0.5,two_step_bound,0.25,0.9999,9.999499987498824e-05,7.913854403644321,0.0001,0.0,0.0
+difference of two absolute errors,0.5,"both near zero, unequal",0.25,0.5,two_step_sup,0.25,0.9998,0.0001414072133945005,7.520690322751246,0.0002,0.0,0.0
+difference of two absolute errors,0.5,"both near zero, unequal",0.25,0.5,projection,0.25,1.0,0.0,6.063918647384116,0.0,0.0,0.0
+difference of two absolute errors,0.5,"both near zero, unequal",-0.5,0.25,percentile,-0.25,0.9957,0.0006543324842921962,3.812218669237575,0.0011,0.0032,0.0039
+difference of two absolute errors,0.5,"both near zero, unequal",-0.5,0.25,derivative,-0.25,0.9063,0.002914108954723553,3.0710231696042927,0.0271,0.0666,0.088
+difference of two absolute errors,0.5,"both near zero, unequal",-0.5,0.25,numerical,-0.25,0.8717,0.003344235488119818,3.1129551787801453,0.0435,0.0848,0.1242
+difference of two absolute errors,0.5,"both near zero, unequal",-0.5,0.25,two_step,-0.25,0.9958,0.0006467116822819873,9.822066121975212,0.0014,0.0028,0.0036
+difference of two absolute errors,0.5,"both near zero, unequal",-0.5,0.25,two_step_bound,-0.25,0.9998,0.0001414072133945005,8.010923861554947,0.0,0.0002,0.0001
+difference of two absolute errors,0.5,"both near zero, unequal",-0.5,0.25,two_step_sup,-0.25,0.9999,9.999499987498824e-05,7.601248878750819,0.0,0.0001,0.0001
+difference of two absolute errors,0.5,"both near zero, unequal",-0.5,0.25,projection,-0.25,1.0,0.0,6.088816884506588,0.0,0.0,0.0
+difference of two absolute errors,0.5,"both far, unequal",3.0,5.0,percentile,2.0,0.9464,0.002252266414081602,3.821777060673476,0.0268,0.0268,0.532
+difference of two absolute errors,0.5,"both far, unequal",3.0,5.0,derivative,2.0,0.8675,0.0033903355291180245,4.210624907361277,0.0289,0.1036,0.6295
+difference of two absolute errors,0.5,"both far, unequal",3.0,5.0,numerical,2.0,0.8803,0.003246103972456829,3.381170197614502,0.0432,0.0765,0.6662
+difference of two absolute errors,0.5,"both far, unequal",3.0,5.0,two_step,2.0,0.9579,0.0020081730503121492,6.634694616715438,0.0201,0.022,0.4921
+difference of two absolute errors,0.5,"both far, unequal",3.0,5.0,two_step_bound,2.0,0.9773,0.0014894532553927314,5.429498729945462,0.0189,0.0038,0.2495
+difference of two absolute errors,0.5,"both far, unequal",3.0,5.0,two_step_sup,2.0,0.9766,0.0015117023516552448,5.260611223924976,0.0138,0.0096,0.421
+difference of two absolute errors,0.5,"both far, unequal",3.0,5.0,projection,2.0,0.9999,9.999499987498824e-05,8.687285833953426,0.0,0.0001,0.0095
+difference of two absolute errors,0.5,"both far, unequal",-3.0,5.0,percentile,2.0,0.9511,0.002156589668898561,6.725792649073869,0.0229,0.026,0.2062
+difference of two absolute errors,0.5,"both far, unequal",-3.0,5.0,derivative,2.0,0.7352,0.004412266537733187,5.6697275168051755,0.0346,0.2302,0.5082
+difference of two absolute errors,0.5,"both far, unequal",-3.0,5.0,numerical,2.0,0.7519,0.0043191016427030285,4.486183658295925,0.1013,0.1468,0.5034
+difference of two absolute errors,0.5,"both far, unequal",-3.0,5.0,two_step,2.0,0.9637,0.0018703558484951465,8.332220326237758,0.0166,0.0197,0.1781
+difference of two absolute errors,0.5,"both far, unequal",-3.0,5.0,two_step_bound,2.0,0.9625,0.0018998355191963325,7.1529918311355605,0.0171,0.0204,0.1783
+difference of two absolute errors,0.5,"both far, unequal",-3.0,5.0,two_step_sup,2.0,0.9623,0.0019046970887781594,7.146724746106024,0.0171,0.0206,0.1806
+difference of two absolute errors,0.5,"both far, unequal",-3.0,5.0,projection,2.0,0.9918,0.0009018181634897351,8.82493986431153,0.0042,0.004,0.0759
+difference of two absolute errors,0.5,"model near zero, reference far",0.25,3.0,percentile,2.75,0.9145,0.0027962430151902036,4.505509738419179,0.0848,0.0007,0.3512
+difference of two absolute errors,0.5,"model near zero, reference far",0.25,3.0,derivative,2.75,0.7916,0.0040616430173022345,3.843488245835361,0.1696,0.0388,0.7668
+difference of two absolute errors,0.5,"model near zero, reference far",0.25,3.0,numerical,2.75,0.84,0.0036660605559646724,3.34826929161288,0.1284,0.0316,0.7793
+difference of two absolute errors,0.5,"model near zero, reference far",0.25,3.0,two_step,2.75,0.9966,0.0005821030836544296,9.139340620216348,0.0025,0.0009,0.3358
+difference of two absolute errors,0.5,"model near zero, reference far",0.25,3.0,two_step_bound,2.75,0.9955,0.0006693093455196893,7.581646813234128,0.0045,0.0,0.0836
+difference of two absolute errors,0.5,"model near zero, reference far",0.25,3.0,two_step_sup,2.75,0.9952,0.0006911555541265676,7.1918592904425935,0.0047,0.0001,0.1369
+difference of two absolute errors,0.5,"model near zero, reference far",0.25,3.0,projection,2.75,0.9937,0.0007912212080069626,7.357275449148448,0.0063,0.0,0.0124
+difference of two absolute errors,0.5,"model near zero, reference far",0.5,5.0,percentile,4.5,0.9426,0.0023260533097932217,4.500342319331721,0.0563,0.0011,0.8795
+difference of two absolute errors,0.5,"model near zero, reference far",0.5,5.0,derivative,4.5,0.9307,0.0025396359975398053,4.683260110216208,0.0239,0.0454,0.9917
+difference of two absolute errors,0.5,"model near zero, reference far",0.5,5.0,numerical,4.5,0.9094,0.002870394397987845,3.7275109431003526,0.0509,0.0397,0.9881
+difference of two absolute errors,0.5,"model near zero, reference far",0.5,5.0,two_step,4.5,0.9966,0.0005821030836544296,7.752935320653304,0.0024,0.001,0.8653
+difference of two absolute errors,0.5,"model near zero, reference far",0.5,5.0,two_step_bound,4.5,0.9959,0.0006389984350528562,7.113721481085755,0.0041,0.0,0.7472
+difference of two absolute errors,0.5,"model near zero, reference far",0.5,5.0,two_step_sup,4.5,0.9964,0.0005989190262464574,6.8871961676617675,0.0036,0.0,0.8143
+difference of two absolute errors,0.5,"model near zero, reference far",0.5,5.0,projection,4.5,0.9976,0.0004893097178679326,7.590980772875176,0.0024,0.0,0.367
+difference of two absolute errors,0.9,both zero,0.0,0.0,percentile,0.0,0.9981,0.00043547560207203486,1.9521439047591775,0.0007,0.0012,0.0019
+difference of two absolute errors,0.9,both zero,0.0,0.0,derivative,0.0,0.9483,0.0022142066299241352,1.6160409742562245,0.0243,0.0274,0.0517
+difference of two absolute errors,0.9,both zero,0.0,0.0,numerical,0.0,0.9231,0.0026643271195557045,1.637070170785089,0.0357,0.0412,0.0769
+difference of two absolute errors,0.9,both zero,0.0,0.0,two_step,0.0,0.9986,0.0003739037309254826,11.103726519877837,0.0007,0.0007,0.0014
+difference of two absolute errors,0.9,both zero,0.0,0.0,two_step_bound,0.0,0.9999,9.999499987498824e-05,9.118231317629535,0.0001,0.0,0.0001
+difference of two absolute errors,0.9,both zero,0.0,0.0,two_step_sup,0.0,1.0,0.0,8.541094724537116,0.0,0.0,0.0
+difference of two absolute errors,0.9,both zero,0.0,0.0,projection,0.0,1.0,0.0,5.813363935657025,0.0,0.0,0.0
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.1,percentile,0.1,0.9976,0.0004893097178679326,1.9723228167830624,0.0019,0.0005,0.0021
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.1,derivative,0.1,0.9407,0.0023618532977304077,1.6271376833476945,0.0427,0.0166,0.0538
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.1,numerical,0.1,0.9117,0.0028373069978414396,1.6490697433602415,0.0617,0.0266,0.0831
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.1,two_step,0.1,0.998,0.0004467661580737737,10.92016067076771,0.0014,0.0006,0.0018
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.1,two_step_bound,0.1,1.0,0.0,8.990725680742905,0.0,0.0,0.0
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.1,two_step_sup,0.1,1.0,0.0,8.431512001998428,0.0,0.0,0.0
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.1,projection,0.1,1.0,0.0,5.719018802123735,0.0,0.0,0.0
+difference of two absolute errors,0.9,"reference zero, model away",0.1,0.0,percentile,-0.1,0.9982,0.00042388205906832433,1.9758193552451688,0.0004,0.0014,0.0011
+difference of two absolute errors,0.9,"reference zero, model away",0.1,0.0,derivative,-0.1,0.9438,0.0023030753352854096,1.6287114242789655,0.0141,0.0421,0.0502
+difference of two absolute errors,0.9,"reference zero, model away",0.1,0.0,numerical,-0.1,0.9162,0.002770876395655353,1.6559205636994652,0.0245,0.0593,0.0757
+difference of two absolute errors,0.9,"reference zero, model away",0.1,0.0,two_step,-0.1,0.9987,0.00036032069049666963,11.121424232713274,0.0004,0.0009,0.001
+difference of two absolute errors,0.9,"reference zero, model away",0.1,0.0,two_step_bound,-0.1,0.9999,9.999499987498824e-05,9.035964788570325,0.0001,0.0,0.0001
+difference of two absolute errors,0.9,"reference zero, model away",0.1,0.0,two_step_sup,-0.1,0.9999,9.999499987498824e-05,8.489294670427098,0.0001,0.0,0.0001
+difference of two absolute errors,0.9,"reference zero, model away",0.1,0.0,projection,-0.1,1.0,0.0,5.864966855286079,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, same sign",0.1,0.1,percentile,0.0,0.9978,0.0004685253461660297,1.9158166495612665,0.0013,0.0009,0.0022
+difference of two absolute errors,0.9,"equal, same sign",0.1,0.1,derivative,0.0,0.9419,0.002339324475142344,1.5799788721835855,0.0306,0.0275,0.0581
+difference of two absolute errors,0.9,"equal, same sign",0.1,0.1,numerical,0.0,0.9152,0.0027858384734223197,1.5972942563591546,0.0454,0.0394,0.0848
+difference of two absolute errors,0.9,"equal, same sign",0.1,0.1,two_step,0.0,0.9985,0.00038700775186034013,11.016291089279688,0.0009,0.0006,0.0015
+difference of two absolute errors,0.9,"equal, same sign",0.1,0.1,two_step_bound,0.0,0.9997,0.00017317909804591517,8.93773129986714,0.0002,0.0001,0.0003
+difference of two absolute errors,0.9,"equal, same sign",0.1,0.1,two_step_sup,0.0,0.9999,9.999499987498824e-05,8.411431168206128,0.0001,0.0,0.0001
+difference of two absolute errors,0.9,"equal, same sign",0.1,0.1,projection,0.0,1.0,0.0,5.767806970916745,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, opposite signs",-0.1,0.1,percentile,0.0,0.9972,0.0005284089325512983,1.967782157128636,0.0011,0.0017,0.0028
+difference of two absolute errors,0.9,"equal, opposite signs",-0.1,0.1,derivative,0.0,0.9247,0.002638747998578114,1.5930226592497336,0.0391,0.0362,0.0753
+difference of two absolute errors,0.9,"equal, opposite signs",-0.1,0.1,numerical,0.0,0.8949,0.003066822296775605,1.6203571213225851,0.0521,0.053,0.1051
+difference of two absolute errors,0.9,"equal, opposite signs",-0.1,0.1,two_step,0.0,0.998,0.0004467661580737737,11.027084300600386,0.0006,0.0014,0.002
+difference of two absolute errors,0.9,"equal, opposite signs",-0.1,0.1,two_step_bound,0.0,0.9999,9.999499987498824e-05,8.98426325442809,0.0001,0.0,0.0001
+difference of two absolute errors,0.9,"equal, opposite signs",-0.1,0.1,two_step_sup,0.0,1.0,0.0,8.41766702529683,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, opposite signs",-0.1,0.1,projection,0.0,1.0,0.0,5.78716538128393,0.0,0.0,0.0
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.25,percentile,0.25,0.9962,0.000615269046840488,2.0165605619071796,0.0036,0.0002,0.0028
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.25,derivative,0.25,0.8829,0.0032153940660516246,1.6182452190026244,0.1043,0.0128,0.0833
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.25,numerical,0.25,0.8514,0.00355693744673701,1.6456858232945117,0.1269,0.0217,0.1224
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.25,two_step,0.25,0.9984,0.0003996798718975032,10.918587222103048,0.0015,0.0001,0.0022
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.25,two_step_bound,0.25,0.9999,9.999499987498824e-05,8.911132029774658,0.0001,0.0,0.0
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.25,two_step_sup,0.25,0.9999,9.999499987498824e-05,8.419435065036378,0.0001,0.0,0.0001
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.25,projection,0.25,1.0,0.0,5.804929475104,0.0,0.0,0.0
+difference of two absolute errors,0.9,"reference zero, model away",0.25,0.0,percentile,-0.25,0.9963,0.0006071498991188285,1.9982128464623674,0.0003,0.0034,0.0018
+difference of two absolute errors,0.9,"reference zero, model away",0.25,0.0,derivative,-0.25,0.8907,0.0031201524001240703,1.620281498430495,0.0125,0.0968,0.0777
+difference of two absolute errors,0.9,"reference zero, model away",0.25,0.0,numerical,-0.25,0.8556,0.003514948648273542,1.639168600788304,0.0204,0.124,0.1147
+difference of two absolute errors,0.9,"reference zero, model away",0.25,0.0,two_step,-0.25,0.9987,0.00036032069049666963,10.920800656020365,0.0002,0.0011,0.0013
+difference of two absolute errors,0.9,"reference zero, model away",0.25,0.0,two_step_bound,-0.25,0.9998,0.0001414072133945005,9.038525711897123,0.0,0.0002,0.0001
+difference of two absolute errors,0.9,"reference zero, model away",0.25,0.0,two_step_sup,-0.25,1.0,0.0,8.39867109957301,0.0,0.0,0.0
+difference of two absolute errors,0.9,"reference zero, model away",0.25,0.0,projection,-0.25,1.0,0.0,5.741462295587652,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, same sign",0.25,0.25,percentile,0.0,0.9984,0.0003996798718975032,1.9523600958592098,0.0009,0.0007,0.0016
+difference of two absolute errors,0.9,"equal, same sign",0.25,0.25,derivative,0.0,0.9512,0.002154496692965667,1.6394956172737734,0.0231,0.0257,0.0488
+difference of two absolute errors,0.9,"equal, same sign",0.25,0.25,numerical,0.0,0.9234,0.0026595571059858823,1.6529405248834352,0.0376,0.039,0.0766
+difference of two absolute errors,0.9,"equal, same sign",0.25,0.25,two_step,0.0,0.9989,0.0003314800144805098,11.08226697897377,0.0007,0.0004,0.0011
+difference of two absolute errors,0.9,"equal, same sign",0.25,0.25,two_step_bound,0.0,1.0,0.0,8.980740724686411,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, same sign",0.25,0.25,two_step_sup,0.0,1.0,0.0,8.352232525727505,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, same sign",0.25,0.25,projection,0.0,1.0,0.0,5.811764513155264,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, opposite signs",-0.25,0.25,percentile,0.0,0.9923,0.0008741115489455587,2.2147145104694066,0.0043,0.0034,0.0077
+difference of two absolute errors,0.9,"equal, opposite signs",-0.25,0.25,derivative,0.0,0.8369,0.0036945688517065157,1.6298535981546507,0.0814,0.0817,0.1631
+difference of two absolute errors,0.9,"equal, opposite signs",-0.25,0.25,numerical,0.0,0.7805,0.004139079003836482,1.6674469574171868,0.1076,0.1119,0.2195
+difference of two absolute errors,0.9,"equal, opposite signs",-0.25,0.25,two_step,0.0,0.995,0.0007053367989832945,11.051330398951514,0.0026,0.0024,0.005
+difference of two absolute errors,0.9,"equal, opposite signs",-0.25,0.25,two_step_bound,0.0,0.9999,9.999499987498824e-05,9.106892349962017,0.0001,0.0,0.0001
+difference of two absolute errors,0.9,"equal, opposite signs",-0.25,0.25,two_step_sup,0.0,1.0,0.0,8.513403327393485,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, opposite signs",-0.25,0.25,projection,0.0,1.0,0.0,5.864010656447091,0.0,0.0,0.0
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.5,percentile,0.5,0.9797,0.0014102450141730686,2.1999145709112797,0.0198,0.0005,0.0067
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.5,derivative,0.5,0.7445,0.004361418920489065,1.6269306474633032,0.2412,0.0143,0.1722
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.5,numerical,0.5,0.7198,0.0044909682697609875,1.6702423622207803,0.259,0.0212,0.2215
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.5,two_step,0.5,0.997,0.000546900356555013,10.897542956416885,0.0027,0.0003,0.005
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.5,two_step_bound,0.5,0.9998,0.0001414072133945005,8.855435943364059,0.0001,0.0001,0.0002
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.5,two_step_sup,0.5,1.0,0.0,8.209200037878958,0.0,0.0,0.0001
+difference of two absolute errors,0.9,"model zero, reference away",0.0,0.5,projection,0.5,1.0,0.0,5.811159123168964,0.0,0.0,0.0
+difference of two absolute errors,0.9,"reference zero, model away",0.5,0.0,percentile,-0.5,0.9797,0.0014102450141730686,2.2016976111210895,0.0003,0.02,0.0079
+difference of two absolute errors,0.9,"reference zero, model away",0.5,0.0,derivative,-0.5,0.7355,0.004410666049475974,1.5989286674544247,0.0149,0.2496,0.1842
+difference of two absolute errors,0.9,"reference zero, model away",0.5,0.0,numerical,-0.5,0.7142,0.004517945993479781,1.6628692978387072,0.0209,0.2649,0.2206
+difference of two absolute errors,0.9,"reference zero, model away",0.5,0.0,two_step,-0.5,0.9972,0.0005284089325512983,11.041516883319357,0.0003,0.0025,0.0052
+difference of two absolute errors,0.9,"reference zero, model away",0.5,0.0,two_step_bound,-0.5,0.9997,0.00017317909804591517,8.850592095834347,0.0,0.0003,0.0001
+difference of two absolute errors,0.9,"reference zero, model away",0.5,0.0,two_step_sup,-0.5,0.9999,9.999499987498824e-05,8.41856812508658,0.0,0.0001,0.0002
+difference of two absolute errors,0.9,"reference zero, model away",0.5,0.0,projection,-0.5,1.0,0.0,5.856692688813384,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, same sign",0.5,0.5,percentile,0.0,0.9973,0.0005189132875539068,1.9233203965281516,0.0015,0.0012,0.0027
+difference of two absolute errors,0.9,"equal, same sign",0.5,0.5,derivative,0.0,0.9445,0.002289535979188796,1.616327752043734,0.0286,0.0269,0.0555
+difference of two absolute errors,0.9,"equal, same sign",0.5,0.5,numerical,0.0,0.9175,0.00275124971603815,1.6249354536133416,0.043,0.0395,0.0825
+difference of two absolute errors,0.9,"equal, same sign",0.5,0.5,two_step,0.0,0.9981,0.00043547560207203486,11.203096464922615,0.0007,0.0012,0.0019
+difference of two absolute errors,0.9,"equal, same sign",0.5,0.5,two_step_bound,0.0,1.0,0.0,8.91733511460769,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, same sign",0.5,0.5,two_step_sup,0.0,0.9999,9.999499987498824e-05,8.363866690733346,0.0,0.0001,0.0001
+difference of two absolute errors,0.9,"equal, same sign",0.5,0.5,projection,0.0,1.0,0.0,5.908096345483529,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, opposite signs",-0.5,0.5,percentile,0.0,0.9721,0.0016468633823119644,2.8287560025589578,0.0139,0.014,0.0279
+difference of two absolute errors,0.9,"equal, opposite signs",-0.5,0.5,derivative,0.0,0.532,0.00498974949271003,1.6315209783826041,0.2345,0.2335,0.468
+difference of two absolute errors,0.9,"equal, opposite signs",-0.5,0.5,numerical,0.0,0.4738,0.004993130881521132,1.7384677337102314,0.2624,0.2638,0.5262
+difference of two absolute errors,0.9,"equal, opposite signs",-0.5,0.5,two_step,0.0,0.9771,0.0014958472515601328,10.699697044796487,0.0113,0.0116,0.0229
+difference of two absolute errors,0.9,"equal, opposite signs",-0.5,0.5,two_step_bound,0.0,0.9994,0.0002448754785600316,8.796768041116465,0.0005,0.0001,0.0006
+difference of two absolute errors,0.9,"equal, opposite signs",-0.5,0.5,two_step_sup,0.0,0.9996,0.0001999599959991888,8.210436137163054,0.0003,0.0001,0.0004
+difference of two absolute errors,0.9,"equal, opposite signs",-0.5,0.5,projection,0.0,1.0,0.0,5.924798262502295,0.0,0.0,0.0
+difference of two absolute errors,0.9,"model zero, reference away",0.0,1.0,percentile,1.0,0.8845,0.003196243889317585,2.775796611632701,0.1151,0.0004,0.0404
+difference of two absolute errors,0.9,"model zero, reference away",0.0,1.0,derivative,1.0,0.6166,0.004862143971541773,1.6599602887512108,0.3678,0.0156,0.4847
+difference of two absolute errors,0.9,"model zero, reference away",0.0,1.0,numerical,1.0,0.6341,0.004816816272186433,1.7485610345597844,0.3433,0.0226,0.5339
+difference of two absolute errors,0.9,"model zero, reference away",0.0,1.0,two_step,1.0,0.9965,0.0005905717568593971,10.93559625894792,0.0031,0.0004,0.0318
+difference of two absolute errors,0.9,"model zero, reference away",0.0,1.0,two_step_bound,1.0,0.9995,0.00022355088906106927,8.953150717808384,0.0005,0.0,0.0012
+difference of two absolute errors,0.9,"model zero, reference away",0.0,1.0,two_step_sup,1.0,0.9997,0.00017317909804591517,8.355058410481417,0.0002,0.0001,0.0007
+difference of two absolute errors,0.9,"model zero, reference away",0.0,1.0,projection,1.0,1.0,0.0,6.061229736796675,0.0,0.0,0.0
+difference of two absolute errors,0.9,"reference zero, model away",1.0,0.0,percentile,-1.0,0.8864,0.003173248178129155,2.7783635559600057,0.0004,0.1132,0.0376
+difference of two absolute errors,0.9,"reference zero, model away",1.0,0.0,derivative,-1.0,0.6188,0.0048568154175344155,1.6410119944607453,0.0139,0.3673,0.4906
+difference of two absolute errors,0.9,"reference zero, model away",1.0,0.0,numerical,-1.0,0.634,0.00481709456000191,1.739557568917715,0.0216,0.3444,0.5403
+difference of two absolute errors,0.9,"reference zero, model away",1.0,0.0,two_step,-1.0,0.9953,0.000683952483729684,11.055565130984762,0.0004,0.0043,0.0312
+difference of two absolute errors,0.9,"reference zero, model away",1.0,0.0,two_step_bound,-1.0,0.9997,0.00017317909804591517,8.981165458403034,0.0,0.0003,0.0009
+difference of two absolute errors,0.9,"reference zero, model away",1.0,0.0,two_step_sup,-1.0,0.9997,0.00017317909804591517,8.349520517381782,0.0,0.0003,0.0011
+difference of two absolute errors,0.9,"reference zero, model away",1.0,0.0,projection,-1.0,1.0,0.0,6.089729447287964,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, same sign",1.0,1.0,percentile,0.0,0.9947,0.0007260791967822775,1.8808592186868796,0.0029,0.0024,0.0053
+difference of two absolute errors,0.9,"equal, same sign",1.0,1.0,derivative,0.0,0.9315,0.002526019596123514,1.6281219214906002,0.0341,0.0344,0.0685
+difference of two absolute errors,0.9,"equal, same sign",1.0,1.0,numerical,0.0,0.9049,0.0029335301259745053,1.6084643168834456,0.0461,0.049,0.0951
+difference of two absolute errors,0.9,"equal, same sign",1.0,1.0,two_step,0.0,0.996,0.0006311893535223803,11.711145717856358,0.0025,0.0015,0.004
+difference of two absolute errors,0.9,"equal, same sign",1.0,1.0,two_step_bound,0.0,0.999,0.0003160696125855823,8.832600037069433,0.0004,0.0006,0.001
+difference of two absolute errors,0.9,"equal, same sign",1.0,1.0,two_step_sup,0.0,1.0,0.0,8.216766648922079,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, same sign",1.0,1.0,projection,0.0,1.0,0.0,6.44561585258908,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, opposite signs",-1.0,1.0,percentile,0.0,0.9473,0.0022343390521583776,4.233669928252466,0.025,0.0277,0.0527
+difference of two absolute errors,0.9,"equal, opposite signs",-1.0,1.0,derivative,0.0,0.3272,0.004691909632548351,1.732001334911308,0.3379,0.3349,0.6728
+difference of two absolute errors,0.9,"equal, opposite signs",-1.0,1.0,numerical,0.0,0.3566,0.004789952400598569,2.0674053380676187,0.3234,0.32,0.6434
+difference of two absolute errors,0.9,"equal, opposite signs",-1.0,1.0,two_step,0.0,0.957,0.0020285709255532585,10.27317782063477,0.0205,0.0225,0.043
+difference of two absolute errors,0.9,"equal, opposite signs",-1.0,1.0,two_step_bound,0.0,0.9999,9.999499987498824e-05,8.852095553188745,0.0,0.0001,0.0001
+difference of two absolute errors,0.9,"equal, opposite signs",-1.0,1.0,two_step_sup,0.0,0.9971,0.0005377350648786086,8.166838299245365,0.0011,0.0018,0.0029
+difference of two absolute errors,0.9,"equal, opposite signs",-1.0,1.0,projection,0.0,1.0,0.0,6.38501631168166,0.0,0.0,0.0
+difference of two absolute errors,0.9,"model zero, reference away",0.0,2.0,percentile,2.0,0.8744,0.0033139800844302013,3.7797999099936814,0.1252,0.0004,0.1831
+difference of two absolute errors,0.9,"model zero, reference away",0.0,2.0,derivative,2.0,0.6163,0.004862862428652491,2.062812059294236,0.3596,0.0241,0.8064
+difference of two absolute errors,0.9,"model zero, reference away",0.0,2.0,numerical,2.0,0.6952,0.004603226694396008,2.0564363882477856,0.2828,0.022,0.7893
+difference of two absolute errors,0.9,"model zero, reference away",0.0,2.0,two_step,2.0,0.995,0.0007053367989832945,10.274236469180769,0.0045,0.0005,0.1565
+difference of two absolute errors,0.9,"model zero, reference away",0.0,2.0,two_step_bound,2.0,0.9958,0.0006467116822819873,8.57146743628709,0.0041,0.0001,0.0036
+difference of two absolute errors,0.9,"model zero, reference away",0.0,2.0,two_step_sup,2.0,0.9954,0.0006766712643522,7.900891123313748,0.0045,0.0001,0.023
+difference of two absolute errors,0.9,"model zero, reference away",0.0,2.0,projection,2.0,0.9953,0.000683952483729684,6.640905426584011,0.0047,0.0,0.0
+difference of two absolute errors,0.9,"reference zero, model away",2.0,0.0,percentile,-2.0,0.8813,0.0032343517124765516,3.8720914416012673,0.0006,0.1181,0.159
+difference of two absolute errors,0.9,"reference zero, model away",2.0,0.0,derivative,-2.0,0.613,0.004870636508712183,2.0655104188969835,0.0182,0.3688,0.7961
+difference of two absolute errors,0.9,"reference zero, model away",2.0,0.0,numerical,-2.0,0.6941,0.004607875757873686,2.0410003275967075,0.0206,0.2853,0.7839
+difference of two absolute errors,0.9,"reference zero, model away",2.0,0.0,two_step,-2.0,0.9974,0.0005092386473943279,10.45804818853172,0.0007,0.0019,0.1476
+difference of two absolute errors,0.9,"reference zero, model away",2.0,0.0,two_step_bound,-2.0,0.9981,0.00043547560207203486,8.824778558710323,0.0001,0.0018,0.0028
+difference of two absolute errors,0.9,"reference zero, model away",2.0,0.0,two_step_sup,-2.0,0.9975,0.0004993746088859492,8.182359220707628,0.0002,0.0023,0.0151
+difference of two absolute errors,0.9,"reference zero, model away",2.0,0.0,projection,-2.0,0.9962,0.000615269046840488,6.695714741141809,0.0,0.0038,0.0
+difference of two absolute errors,0.9,"equal, same sign",2.0,2.0,percentile,0.0,0.978,0.001466833323864713,1.8236454014592083,0.0117,0.0103,0.022
+difference of two absolute errors,0.9,"equal, same sign",2.0,2.0,derivative,0.0,0.9137,0.002808065348242452,1.8574712075507465,0.044,0.0423,0.0863
+difference of two absolute errors,0.9,"equal, same sign",2.0,2.0,numerical,0.0,0.8986,0.0030185764856965284,1.6447045657408934,0.0514,0.05,0.1014
+difference of two absolute errors,0.9,"equal, same sign",2.0,2.0,two_step,0.0,0.982,0.001329511188369621,11.223732551222993,0.0092,0.0088,0.018
+difference of two absolute errors,0.9,"equal, same sign",2.0,2.0,two_step_bound,0.0,0.9957,0.0006543324842921962,7.449272001190682,0.0022,0.0021,0.0043
+difference of two absolute errors,0.9,"equal, same sign",2.0,2.0,two_step_sup,0.0,0.9983,0.00041195994950966224,7.4935775876839354,0.001,0.0007,0.0017
+difference of two absolute errors,0.9,"equal, same sign",2.0,2.0,projection,0.0,1.0,0.0,7.52958342070084,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, opposite signs",-2.0,2.0,percentile,0.0,0.9513,0.00215240121724552,6.394390498153881,0.0252,0.0235,0.0487
+difference of two absolute errors,0.9,"equal, opposite signs",-2.0,2.0,derivative,0.0,0.3113,0.004630251721019064,2.4972295148402983,0.3417,0.347,0.6887
+difference of two absolute errors,0.9,"equal, opposite signs",-2.0,2.0,numerical,0.0,0.4524,0.00497729082935687,2.764705244206605,0.2715,0.2761,0.5476
+difference of two absolute errors,0.9,"equal, opposite signs",-2.0,2.0,two_step,0.0,0.9599,0.0019619375627170205,9.165653103669069,0.0207,0.0194,0.0401
+difference of two absolute errors,0.9,"equal, opposite signs",-2.0,2.0,two_step_bound,0.0,0.9793,0.0014237805308403414,8.558626799204992,0.0107,0.01,0.0207
+difference of two absolute errors,0.9,"equal, opposite signs",-2.0,2.0,two_step_sup,0.0,0.9748,0.001567321281677755,8.06042523529314,0.0132,0.012,0.0252
+difference of two absolute errors,0.9,"equal, opposite signs",-2.0,2.0,projection,0.0,0.989,0.001043024448419116,7.5936602187513955,0.0062,0.0048,0.011
+difference of two absolute errors,0.9,"model zero, reference away",0.0,3.0,percentile,3.0,0.8816,0.003230811662725018,4.267153844684551,0.118,0.0004,0.3545
+difference of two absolute errors,0.9,"model zero, reference away",0.0,3.0,derivative,3.0,0.629,0.004830724583331159,3.0583585667713287,0.3424,0.0286,0.9026
+difference of two absolute errors,0.9,"model zero, reference away",0.0,3.0,numerical,3.0,0.7528,0.0043138400526676925,2.3443469830530996,0.2219,0.0253,0.8709
+difference of two absolute errors,0.9,"model zero, reference away",0.0,3.0,two_step,3.0,0.9953,0.000683952483729684,9.012462670617277,0.0041,0.0006,0.318
+difference of two absolute errors,0.9,"model zero, reference away",0.0,3.0,two_step_bound,3.0,0.9887,0.00105699148530156,8.374642480495094,0.0113,0.0,0.0107
+difference of two absolute errors,0.9,"model zero, reference away",0.0,3.0,two_step_sup,3.0,0.9824,0.0013149235719234769,7.84803201493263,0.0176,0.0,0.105
+difference of two absolute errors,0.9,"model zero, reference away",0.0,3.0,projection,3.0,0.9807,0.001375772873696817,7.065425446219997,0.0193,0.0,0.001
+difference of two absolute errors,0.9,"reference zero, model away",3.0,0.0,percentile,-3.0,0.8802,0.0032472751654271615,4.361391973360673,0.0003,0.1195,0.3273
+difference of two absolute errors,0.9,"reference zero, model away",3.0,0.0,derivative,-3.0,0.6182,0.004858279119194368,3.0284801779409563,0.0239,0.3579,0.8993
+difference of two absolute errors,0.9,"reference zero, model away",3.0,0.0,numerical,-3.0,0.7464,0.004350713045007681,2.3854231411231943,0.0217,0.2319,0.8682
+difference of two absolute errors,0.9,"reference zero, model away",3.0,0.0,two_step,-3.0,0.9949,0.0007123194508084132,9.172136479404937,0.0004,0.0047,0.2935
+difference of two absolute errors,0.9,"reference zero, model away",3.0,0.0,two_step_bound,-3.0,0.9878,0.0010977777552856492,8.456787655492887,0.0,0.0122,0.0077
+difference of two absolute errors,0.9,"reference zero, model away",3.0,0.0,two_step_sup,-3.0,0.9805,0.0013827418414150909,7.95135513862425,0.0001,0.0194,0.0953
+difference of two absolute errors,0.9,"reference zero, model away",3.0,0.0,projection,-3.0,0.9785,0.0014504395885385909,7.049110673291843,0.0,0.0215,0.001
+difference of two absolute errors,0.9,"equal, same sign",3.0,3.0,percentile,0.0,0.9528,0.0021206640469437874,1.7393768488455017,0.0226,0.0246,0.0472
+difference of two absolute errors,0.9,"equal, same sign",3.0,3.0,derivative,0.0,0.9088,0.002878933135729275,2.0643255861031147,0.043,0.0482,0.0912
+difference of two absolute errors,0.9,"equal, same sign",3.0,3.0,numerical,0.0,0.9043,0.0029417938404993644,1.6372024127660538,0.0457,0.05,0.0957
+difference of two absolute errors,0.9,"equal, same sign",3.0,3.0,two_step,0.0,0.9627,0.001894959366318972,7.127178622898601,0.0191,0.0182,0.0373
+difference of two absolute errors,0.9,"equal, same sign",3.0,3.0,two_step_bound,0.0,0.9791,0.0014304960678030551,4.846052564281112,0.011,0.0099,0.0209
+difference of two absolute errors,0.9,"equal, same sign",3.0,3.0,two_step_sup,0.0,0.9898,0.0010047865444958938,5.789103310009008,0.0047,0.0055,0.0102
+difference of two absolute errors,0.9,"equal, same sign",3.0,3.0,projection,0.0,1.0,0.0,8.17001903925027,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, opposite signs",-3.0,3.0,percentile,0.0,0.9534,0.0021078054938727143,7.360299847688897,0.022,0.0246,0.0466
+difference of two absolute errors,0.9,"equal, opposite signs",-3.0,3.0,derivative,0.0,0.2814,0.004496821544157606,4.517183743967122,0.3685,0.3501,0.7186
+difference of two absolute errors,0.9,"equal, opposite signs",-3.0,3.0,numerical,0.0,0.5553,0.004969325004464892,3.4813039862485513,0.2284,0.2163,0.4447
+difference of two absolute errors,0.9,"equal, opposite signs",-3.0,3.0,two_step,0.0,0.9638,0.0018678747281335546,8.810959632076118,0.0172,0.019,0.0362
+difference of two absolute errors,0.9,"equal, opposite signs",-3.0,3.0,two_step_bound,0.0,0.9627,0.001894959366318972,8.02398306348434,0.0187,0.0186,0.0373
+difference of two absolute errors,0.9,"equal, opposite signs",-3.0,3.0,two_step_sup,0.0,0.9627,0.001894959366318972,8.013686139299805,0.0187,0.0186,0.0373
+difference of two absolute errors,0.9,"equal, opposite signs",-3.0,3.0,projection,0.0,0.9725,0.001635351644142628,8.21039692181634,0.0127,0.0148,0.0275
+difference of two absolute errors,0.9,"model zero, reference away",0.0,5.0,percentile,5.0,0.8651,0.00341616729684013,4.430868095328373,0.1347,0.0002,0.729
+difference of two absolute errors,0.9,"model zero, reference away",0.0,5.0,derivative,5.0,0.9406,0.0023637182573225603,4.36852875151444,0.029,0.0304,0.9883
+difference of two absolute errors,0.9,"model zero, reference away",0.0,5.0,numerical,5.0,0.829,0.0037650896403671457,3.0099135829887906,0.1448,0.0262,0.9719
+difference of two absolute errors,0.9,"model zero, reference away",0.0,5.0,two_step,5.0,0.9954,0.0006766712643522,8.063832691477236,0.0044,0.0002,0.6976
+difference of two absolute errors,0.9,"model zero, reference away",0.0,5.0,two_step_bound,5.0,0.9818,0.0013367408125736265,8.00572199134238,0.0182,0.0,0.6738
+difference of two absolute errors,0.9,"model zero, reference away",0.0,5.0,two_step_sup,5.0,0.9799,0.0014034240271564402,7.7579391567572005,0.0201,0.0,0.6857
+difference of two absolute errors,0.9,"model zero, reference away",0.0,5.0,projection,5.0,0.9809,0.0013687655021953178,7.113828330523661,0.0191,0.0,0.6139
+difference of two absolute errors,0.9,"reference zero, model away",5.0,0.0,percentile,-5.0,0.884,0.0032022492095400697,4.4153251328805885,0.0003,0.1157,0.7396
+difference of two absolute errors,0.9,"reference zero, model away",5.0,0.0,derivative,-5.0,0.9466,0.0022482980229498045,4.371705743686117,0.023,0.0304,0.9854
+difference of two absolute errors,0.9,"reference zero, model away",5.0,0.0,numerical,-5.0,0.8356,0.003706381523804585,3.032433360003877,0.0206,0.1438,0.9707
+difference of two absolute errors,0.9,"reference zero, model away",5.0,0.0,two_step,-5.0,0.995,0.0007053367989832945,8.000601073468689,0.0003,0.0047,0.704
+difference of two absolute errors,0.9,"reference zero, model away",5.0,0.0,two_step_bound,-5.0,0.9784,0.001453734501207148,7.873445150417133,0.0,0.0216,0.6926
+difference of two absolute errors,0.9,"reference zero, model away",5.0,0.0,two_step_sup,-5.0,0.9767,0.0015085459886924224,7.6291000694889055,0.0,0.0233,0.7005
+difference of two absolute errors,0.9,"reference zero, model away",5.0,0.0,projection,-5.0,0.9779,0.0014700880925985356,7.002806680467487,0.0,0.0221,0.6489
+difference of two absolute errors,0.9,"equal, same sign",5.0,5.0,percentile,0.0,0.9431,0.002316514407466527,1.7359678985226186,0.0264,0.0305,0.0569
+difference of two absolute errors,0.9,"equal, same sign",5.0,5.0,derivative,0.0,0.9398,0.0023785701587298205,1.7922620055586729,0.0285,0.0317,0.0602
+difference of two absolute errors,0.9,"equal, same sign",5.0,5.0,numerical,0.0,0.9279,0.0025865341675686414,1.6840504693974843,0.0353,0.0368,0.0721
+difference of two absolute errors,0.9,"equal, same sign",5.0,5.0,two_step,0.0,0.9554,0.002064239327209904,2.00344360566988,0.0215,0.0231,0.0446
+difference of two absolute errors,0.9,"equal, same sign",5.0,5.0,two_step_bound,0.0,0.9551,0.0020708449966137022,1.9232225270963548,0.0218,0.0231,0.0449
+difference of two absolute errors,0.9,"equal, same sign",5.0,5.0,two_step_sup,0.0,0.9604,0.0019501753767289744,2.4092610777458887,0.0189,0.0207,0.0396
+difference of two absolute errors,0.9,"equal, same sign",5.0,5.0,projection,0.0,1.0,0.0,8.436184559669725,0.0,0.0,0.0
+difference of two absolute errors,0.9,"equal, opposite signs",-5.0,5.0,percentile,0.0,0.9436,0.0023069252263565026,7.565280060686669,0.0324,0.024,0.0564
+difference of two absolute errors,0.9,"equal, opposite signs",-5.0,5.0,derivative,0.0,0.9372,0.0024260288539092022,7.426221745644842,0.0317,0.0311,0.0628
+difference of two absolute errors,0.9,"equal, opposite signs",-5.0,5.0,numerical,0.0,0.7005,0.004580390267215229,4.722687854109453,0.1524,0.1471,0.2995
+difference of two absolute errors,0.9,"equal, opposite signs",-5.0,5.0,two_step,0.0,0.9539,0.002097016690443832,7.957186526968988,0.0251,0.021,0.0461
+difference of two absolute errors,0.9,"equal, opposite signs",-5.0,5.0,two_step_bound,0.0,0.9526,0.00212492917529032,7.8624809142610665,0.0254,0.022,0.0474
+difference of two absolute errors,0.9,"equal, opposite signs",-5.0,5.0,two_step_sup,0.0,0.9526,0.00212492917529032,7.8624809142610665,0.0254,0.022,0.0474
+difference of two absolute errors,0.9,"equal, opposite signs",-5.0,5.0,projection,0.0,0.9661,0.0018097179338228385,8.374448262179781,0.0192,0.0147,0.0339
+difference of two absolute errors,0.9,"both near zero, unequal",0.25,0.5,percentile,0.25,0.9963,0.0006071498991188285,2.0095999040128287,0.0033,0.0004,0.0044
+difference of two absolute errors,0.9,"both near zero, unequal",0.25,0.5,derivative,0.25,0.8936,0.0030834889330107877,1.6101063559424642,0.0899,0.0165,0.0889
+difference of two absolute errors,0.9,"both near zero, unequal",0.25,0.5,numerical,0.25,0.861,0.003459465276599839,1.6362098925659925,0.1137,0.0253,0.1206
+difference of two absolute errors,0.9,"both near zero, unequal",0.25,0.5,two_step,0.25,0.998,0.0004467661580737737,11.010806628240033,0.0016,0.0004,0.0042
+difference of two absolute errors,0.9,"both near zero, unequal",0.25,0.5,two_step_bound,0.25,0.9999,9.999499987498824e-05,8.786012792088622,0.0001,0.0,0.0002
+difference of two absolute errors,0.9,"both near zero, unequal",0.25,0.5,two_step_sup,0.25,0.9999,9.999499987498824e-05,8.265647428595516,0.0001,0.0,0.0001
+difference of two absolute errors,0.9,"both near zero, unequal",0.25,0.5,projection,0.25,1.0,0.0,5.832013677899458,0.0,0.0,0.0
+difference of two absolute errors,0.9,"both near zero, unequal",-0.5,0.25,percentile,-0.25,0.9825,0.0013112494041943343,2.48614018694427,0.0039,0.0136,0.0152
+difference of two absolute errors,0.9,"both near zero, unequal",-0.5,0.25,derivative,-0.25,0.6787,0.0046697570600621185,1.6192393232059694,0.0825,0.2388,0.3132
+difference of two absolute errors,0.9,"both near zero, unequal",-0.5,0.25,numerical,-0.25,0.6327,0.0048206919627787875,1.7020806549364378,0.1076,0.2597,0.368
+difference of two absolute errors,0.9,"both near zero, unequal",-0.5,0.25,two_step,-0.25,0.9905,0.000970038659023441,10.93487322609584,0.0042,0.0053,0.0119
+difference of two absolute errors,0.9,"both near zero, unequal",-0.5,0.25,two_step_bound,-0.25,0.9999,9.999499987498824e-05,9.048626878926543,0.0,0.0001,0.0005
+difference of two absolute errors,0.9,"both near zero, unequal",-0.5,0.25,two_step_sup,-0.25,0.9999,9.999499987498824e-05,8.384366206814827,0.0,0.0001,0.0001
+difference of two absolute errors,0.9,"both near zero, unequal",-0.5,0.25,projection,-0.25,1.0,0.0,5.853003762163087,0.0,0.0,0.0
+difference of two absolute errors,0.9,"both far, unequal",3.0,5.0,percentile,2.0,0.9507,0.0021649367196294677,1.8002170699702975,0.0288,0.0205,0.9784
+difference of two absolute errors,0.9,"both far, unequal",3.0,5.0,derivative,2.0,0.921,0.0026973876250920995,3.0087994813445276,0.0224,0.0566,0.9951
+difference of two absolute errors,0.9,"both far, unequal",3.0,5.0,numerical,2.0,0.9319,0.002519174269477998,1.9532640564494395,0.0183,0.0498,0.9965
+difference of two absolute errors,0.9,"both far, unequal",3.0,5.0,two_step,2.0,0.9638,0.0018678747281335546,4.689304153147449,0.0177,0.0185,0.971
+difference of two absolute errors,0.9,"both far, unequal",3.0,5.0,two_step_bound,2.0,0.9726,0.001632459494137603,4.165669015792159,0.019,0.0084,0.6118
+difference of two absolute errors,0.9,"both far, unequal",3.0,5.0,two_step_sup,2.0,0.9845,0.001235303606406132,4.319059443061738,0.0055,0.01,0.8193
+difference of two absolute errors,0.9,"both far, unequal",3.0,5.0,projection,2.0,1.0,0.0,8.306678536747157,0.0,0.0,0.0
+difference of two absolute errors,0.9,"both far, unequal",-3.0,5.0,percentile,2.0,0.9476,0.002228323136351638,7.507817122707282,0.0261,0.0263,0.1756
+difference of two absolute errors,0.9,"both far, unequal",-3.0,5.0,derivative,2.0,0.6092,0.0048792966706278475,6.051512121925635,0.03,0.3608,0.5097
+difference of two absolute errors,0.9,"both far, unequal",-3.0,5.0,numerical,2.0,0.6313,0.004824523914336004,4.1220704136090625,0.1458,0.2229,0.5759
+difference of two absolute errors,0.9,"both far, unequal",-3.0,5.0,two_step,2.0,0.9566,0.002037558342722976,8.379131345368481,0.0221,0.0213,0.156
+difference of two absolute errors,0.9,"both far, unequal",-3.0,5.0,two_step_bound,2.0,0.96,0.001959591794226543,8.015186142500383,0.0214,0.0186,0.1471
+difference of two absolute errors,0.9,"both far, unequal",-3.0,5.0,two_step_sup,2.0,0.96,0.001959591794226543,8.014950454006339,0.0214,0.0186,0.1471
+difference of two absolute errors,0.9,"both far, unequal",-3.0,5.0,projection,2.0,0.9697,0.0017141152236649668,8.37703795970882,0.015,0.0153,0.1267
+difference of two absolute errors,0.9,"model near zero, reference far",0.25,3.0,percentile,2.75,0.9103,0.002857514829357846,3.958829655635346,0.0896,0.0001,0.3803
+difference of two absolute errors,0.9,"model near zero, reference far",0.25,3.0,derivative,2.75,0.6946,0.004605766385738643,3.0491352425650127,0.273,0.0324,0.9161
+difference of two absolute errors,0.9,"model near zero, reference far",0.25,3.0,numerical,2.75,0.8024,0.0039818869898579495,2.295412994870865,0.1696,0.028,0.8928
+difference of two absolute errors,0.9,"model near zero, reference far",0.25,3.0,two_step,2.75,0.9973,0.0005189132875539068,9.1601635783685,0.0025,0.0002,0.3492
+difference of two absolute errors,0.9,"model near zero, reference far",0.25,3.0,two_step_bound,2.75,0.9937,0.0007912212080069626,8.315860703103676,0.0063,0.0,0.0103
+difference of two absolute errors,0.9,"model near zero, reference far",0.25,3.0,two_step_sup,2.75,0.9927,0.0008512761009214328,7.80410781015605,0.0073,0.0,0.1051
+difference of two absolute errors,0.9,"model near zero, reference far",0.25,3.0,projection,2.75,0.9899,0.0009998994949493674,7.007458994505985,0.0101,0.0,0.0002
+difference of two absolute errors,0.9,"model near zero, reference far",0.5,5.0,percentile,4.5,0.929,0.0025682484303509263,3.6573875357192143,0.0695,0.0015,0.8115
+difference of two absolute errors,0.9,"model near zero, reference far",0.5,5.0,derivative,4.5,0.9367,0.002435017659073544,4.337947056049989,0.0248,0.0385,0.9929
+difference of two absolute errors,0.9,"model near zero, reference far",0.5,5.0,numerical,4.5,0.9001,0.002998666203497815,2.8506391326449285,0.0669,0.033,0.9852
+difference of two absolute errors,0.9,"model near zero, reference far",0.5,5.0,two_step,4.5,0.9968,0.0005647796030311276,8.040498054425855,0.0019,0.0013,0.7774
+difference of two absolute errors,0.9,"model near zero, reference far",0.5,5.0,two_step_bound,4.5,0.9959,0.0006389984350528562,7.852203712786376,0.004,0.0001,0.6782
+difference of two absolute errors,0.9,"model near zero, reference far",0.5,5.0,two_step_sup,4.5,0.9941,0.0007658452846365261,7.375143251119595,0.0058,0.0001,0.7523
+difference of two absolute errors,0.9,"model near zero, reference far",0.5,5.0,projection,4.5,0.9944,0.0007462332075162596,7.163564147405725,0.0056,0.0,0.5616

@@ -1,0 +1,35 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Simulated changes in each tax}\label{tab:ownerchangestax}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlrl@{}}\toprule
+Model & \multicolumn{2}{c}{Micro tax} & \multicolumn{2}{c}{Profit tax}\\\midrule
+\multicolumn{5}{@{}l}{\emph{2024, introduction of the higher rate, change in probabilities}}\\
+Claude Haiku 5.5 & $-$1,124.9 & [$-$1,215.1, $-$1,041.1] & $+$904.8 & [826.3, 985.9]\\
+GPT-6 Sol & $-$1,321.7 & [$-$1,403.8, $-$1,246.1] & $+$1,136.0 & [1,055.5, 1,222.5]\\
+Qwen 4 & $-$2,076.8 & [$-$2,192.8, $-$1,961.5] & $+$2,838.4 & [2,669.8, 3,006.5]\\
+gpt-oss-120b & $+$16.0 & [$-$36.3, 68.0] & $-$89.8 & [$-$174.3, 1.1]\\
+Nemotron 3.5 & $-$1,088.9 & [$-$1,131.4, $-$1,046.8] & $+$1,564.3 & [1,499.0, 1,630.0]\\
+Average of the first two & $-$1,223.3 & [$-$1,298.2, $-$1,155.4] & $+$1,020.4 & [952.8, 1,094.7]\\
+\midrule \multicolumn{5}{@{}l}{\emph{2024, introduction of the higher rate, total change}}\\
+Claude Haiku 5.5 & $+$1,818.4 & [1,729.8, 1,908.0] & $+$904.8 & [826.3, 985.9]\\
+GPT-6 Sol & $+$1,507.7 & [1,434.0, 1,589.3] & $+$1,136.0 & [1,055.5, 1,222.5]\\
+Qwen 4 & $+$243.1 & [165.5, 324.3] & $+$2,838.4 & [2,669.8, 3,006.5]\\
+gpt-oss-120b & $+$2,175.3 & [2,088.9, 2,263.5] & $-$89.8 & [$-$174.3, 1.1]\\
+Nemotron 3.5 & $+$2,258.4 & [2,174.2, 2,342.9] & $+$1,564.3 & [1,499.0, 1,630.0]\\
+Average of the first two & $+$1,663.0 & [1,587.7, 1,742.8] & $+$1,020.4 & [952.8, 1,094.7]\\
+\midrule \multicolumn{5}{@{}l}{\emph{2025, reduction in the eligibility ceiling, change in probabilities}}\\
+Claude Haiku 5.5 & $-$615.1 & [$-$669.4, $-$559.8] & $+$574.1 & [483.0, 675.1]\\
+GPT-6 Sol & $-$488.4 & [$-$529.7, $-$447.3] & $+$578.0 & [480.1, 676.7]\\
+Qwen 4 & $-$1,015.1 & [$-$1,085.1, $-$943.5] & $+$1,082.3 & [951.3, 1,219.2]\\
+gpt-oss-120b & $-$817.2 & [$-$881.3, $-$750.0] & $+$749.2 & [637.1, 863.4]\\
+Nemotron 3.5 & $-$939.1 & [$-$996.8, $-$882.8] & $+$980.4 & [881.4, 1,084.1]\\
+Average of the first two & $-$551.8 & [$-$595.0, $-$509.7] & $+$576.1 & [487.0, 669.0]\\
+\midrule \multicolumn{5}{@{}l}{\emph{2025, reduction in the eligibility ceiling, total change}}\\
+Claude Haiku 5.5 & $-$1,391.1 & [$-$1,466.3, $-$1,315.5] & $+$1,616.7 & [1,440.2, 1,803.9]\\
+GPT-6 Sol & $-$1,151.4 & [$-$1,211.8, $-$1,091.6] & $+$1,577.1 & [1,398.5, 1,773.3]\\
+Qwen 4 & $-$1,743.9 & [$-$1,823.4, $-$1,660.4] & $+$2,064.4 & [1,874.4, 2,277.5]\\
+gpt-oss-120b & $-$1,862.3 & [$-$1,958.8, $-$1,762.8] & $+$1,992.2 & [1,784.2, 2,209.6]\\
+Nemotron 3.5 & $-$2,226.7 & [$-$2,321.4, $-$2,134.0] & $+$2,466.1 & [2,256.7, 2,695.5]\\
+Average of the first two & $-$1,271.3 & [$-$1,332.3, $-$1,211.6] & $+$1,596.9 & [1,421.7, 1,779.2]\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Million lei, with 95\% intervals in brackets. The firms, the weights, the replicates and the components are those of Table~\mref{tab:ownerchanges} of the paper. The last row of each panel averages the probabilities of Claude Haiku 5.5 and GPT-6 Sol. In each year the difference between the total change and the change in probabilities is the effect of the enacted rules with the probabilities held fixed.\end{minipage}\end{table}

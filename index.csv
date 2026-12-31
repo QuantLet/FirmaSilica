@@ -1,0 +1,54 @@
+display,label,caption,related_quantlet,published_source
+Table 1,tab:tests,"Changes in the microenterprise regime, 2017–2026",FS_LegalParameters,FS_Results/Table_1.tex
+Figure 1,fig:decision,The choices of a microenterprise from 2023,FS_LegalParameters,FS_Results/Figure_1.tex
+Table 2,tab:sources,Data sources,FS_FirmPanel,FS_Results/Table_2.tex
+Table 3,tab:desc,Firms and tax status in selected reform years,FS_Descriptives,FS_Results/Table_3.tex
+Table 4,tab:valuationcoverage,Annual sampling frames and coverage of the tax liability forecasts,FS_Descriptives,FS_Results/Table_4.tex
+Table 5,tab:methods,Information used to forecast tax registration in year t,FS_DirectPipeline,FS_Results/Table_5.tex
+Table 6,tab:summary,"Mean annual error in combined tax liability, 2018–2026",FS_LanguageModels,FS_Results/Table_6.tex
+Table 7,tab:errheat,Absolute error in combined tax liability by year and forecast,FS_ErrorsByYear,FS_Results/Table_7.tex
+Table 8,tab:whenmodels,Gain of each language model over the matched historical forecast by kind of year,FS_Inference,FS_Results/Table_8.tex
+Table 9,tab:fifteen,The five language models and their ten averages of two in the years with a change of rules,FS_Inference,FS_Results/Table_9.tex
+Figure 2,fig:filinggap,Mean annual errors and the years in which Claude Haiku 5.5 gains,FS_Figures,FS_Results/Figure_2.tex
+Table 10,tab:decomposition,Number and allocation components of the error in combined tax liability,FS_Decomposition,FS_Results/Table_10.tex
+Table 11,tab:mechanism,How group errors contribute to the gain in combined tax liability,FS_Offsetting,FS_Results/Table_11.tex
+Table 12,tab:quantity,"Mean annual error by quantity forecast, 2018–2026",FS_Inference,FS_Results/Table_12.tex
+Figure 3,fig:simflow,How Firma Silica compares two sets of rules and checks the enacted forecast,FS_Simulator,FS_Results/Figure_3.tex
+Table 13,tab:two_schedules,"The 2024 rate change on the accounts of 946,303 firms",FS_TwoSchedules2024,FS_Results/Table_13.tex
+Figure 4,fig:interface,Checking the 2024 forecast in Firma Silica,FS_Simulator,FS_Results/Figure_4.tex
+Table 14,tab:ownerchanges,Simulated changes in combined tax liability on the panel,FS_Reforms,FS_Results/Table_14.tex
+Table A.1,tab:collections,"Microenterprise tax on the panel, cash receipts and the original budget",FS_Collections,FS_Results/Table_A.1.tex
+Table B.1,tab:offsetmain,Offsetting across five groups of firms and the sum of absolute group errors,FS_Offsetting,FS_Results/Table_B.1.tex
+Table B.2,tab:leaveout,Sensitivity of the gains in combined liability to the years included,FS_Sensitivity,FS_Results/Table_B.2.tex
+Table B.3,tab:microline,Microenterprise tax alone,FS_MicroLine,FS_Results/Table_B.3.tex
+Table C.1,tab:tminus2,Logistic regression and gradient boosting by year,FS_AccountsVintage,FS_Results/Table_C.1.tex
+Table E.1,tab:legal,"Microenterprise regime by year of revenue, 2014–2026",FS_LegalParameters,FS_Results/Table_E.1.tex
+Figure F.1,fig:heat,"Reported revenue around the microenterprise eligibility ceiling, 2014–2025",FS_Figures,FS_Results/Figure_F.1.tex
+Table G.1,tab:inferencecompare,Percentile and two-step intervals for gains in combined tax liability,FS_Inference,FS_Results/Table_G.1.tex
+Table G.2,tab:inferencecontrast,Gain in the years with a change of rules less gain in the years without,FS_Inference,FS_Results/Table_G.2.tex
+Table G.3,tab:inferencecoverage,Lowest simulated coverage of the 95% intervals for a gain,FS_Inference,FS_Results/Table_G.3.tex
+Table H.1,tab:timing,When the rules and the tax registrations became public,FS_Sensitivity,FS_Results/Table_H.1.tex
+Table H.2,tab:mecht2,The mechanical rule in the nine panel years,FS_MechanicalLaw,FS_Results/Table_H.2.tex
+Table H.3,tab:exposure,Exposure to a change of rules and the exposure rule,FS_ExposureRule,FS_Results/Table_H.3.tex
+Table H.4,tab:exitsallyears,Exits from the microenterprise regime and absolute forecast errors,FS_DirectAllYears,FS_Results/Table_H.4.tex
+Table H.5,tab:ownerchangestax,Simulated changes in each tax,FS_Reforms,FS_Results/Table_H.5.tex
+Table H.6,tab:sol,Combined tax liability forecasts for GPT-6 Sol and Claude Haiku 5.5,FS_LanguageModels,FS_Results/Table_H.6.tex
+Table H.7,tab:solextra,"Microenterprise tax alone and Brier scores for GPT-6 Sol, Claude Haiku 5.5 and the matched historical forecast",FS_LanguageModels,FS_Results/Table_H.7.tex
+Table H.8,tab:qwen,Combined tax liability forecasts for Qwen 4 and Claude Haiku 5.5,FS_LanguageModels,FS_Results/Table_H.8.tex
+Table H.9,tab:gptoss,Combined tax liability forecasts for gpt-oss-120b and Claude Haiku 5.5,FS_LanguageModels,FS_Results/Table_H.9.tex
+Table H.10,tab:qwenthink,"Qwen 4 with and without reasoning on a subsample of 1,280 firms a year",FS_LanguageModels,FS_Results/Table_H.10.tex
+Table H.11,tab:gptossthink,"gpt-oss-120b with high and low reasoning on a subsample of 1,280 firms a year",FS_LanguageModels,FS_Results/Table_H.11.tex
+Table H.12,tab:nemotron,Combined tax liability forecasts for Nemotron 3.5 and Claude Haiku 5.5,FS_LanguageModels,FS_Results/Table_H.12.tex
+Table H.13,tab:decompyears,Number and allocation components by year,FS_Decomposition,FS_Results/Table_H.13.tex
+Table H.14,tab:directshuffle,Absolute error in combined tax after reassigning Claude Haiku 5.5's probabilities,FS_Sensitivity,FS_Results/Table_H.14.tex
+Table H.15,tab:solshuffle,Absolute error in combined tax after reassigning GPT-6 Sol's probabilities,FS_Sensitivity,FS_Results/Table_H.15.tex
+Table H.16,tab:sixshuffle,Reassigning the probabilities of the five models and the matched historical forecast,FS_Reassignment,FS_Results/Table_H.16.tex
+Table I.1,tab:lawversions,Absolute errors of the four historical forecasts and of Claude Haiku 5.5,FS_LawVersions,FS_Results/Table_I.1.tex
+Table I.2,tab:lawgains,"Gain of Claude Haiku 5.5 over each historical forecast, by period",FS_LawVersions,FS_Results/Table_I.2.tex
+Table I.3,tab:mix,Minimum mean annual errors with weights chosen in hindsight,FS_HindsightWeights,FS_Results/Table_I.3.tex
+Table I.4,tab:combine,Choosing the models and the weights for the forecast of combined liability,FS_Sensitivity,FS_Results/Table_I.4.tex
+Table I.5,tab:selectionrules,Choosing a forecast on earlier errors and evaluating it in 2023--2026,FS_Selection,FS_Results/Table_I.5.tex
+Table J.1,tab:when,Exposure to a change of rules and gains in combined tax liability,FS_Sensitivity,FS_Results/Table_J.1.tex
+Table J.2,tab:whenmodelsannual,Annual gain of each language model over the matched historical forecast,FS_Reforms,FS_Results/Table_J.2.tex
+Figure J.1,fig:modelsgain,Gain of each language model over the matched historical forecast,FS_Figures,FS_Results/Figure_J.1.tex
+Table J.3,tab:ownerlevels,Signed errors by tax in 2024 and 2025,FS_Direct2024_2025,FS_Results/Table_J.3.tex

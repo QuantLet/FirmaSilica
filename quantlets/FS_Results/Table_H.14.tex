@@ -1,0 +1,22 @@
+\begin{table}[H]\centering\footnotesize
+\caption{Absolute error in combined tax after reassigning Claude Haiku 5.5's probabilities}\label{tab:directshuffle}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+& & & \multicolumn{3}{c}{Random reassignments}\\
+\cmidrule(l){4-6}
+Year & Firms & Original & Mean & Middle 95\% & As close or closer\\\midrule
+2018 & 12,203 & 300.87 & 392.42 & [352.47, 426.36] & 2 \\
+2019 & 12,302 & 21.98 & 68.13 & [38.19, 94.87] & 18 \\
+2020 & 12,336 & 96.57 & 154.80 & [127.23, 180.01] & 0 \\
+2021 & 12,558 & 12.57 & 25.03 & [20.48, 29.81] & 0 \\
+2022 & 12,350 & 236.07 & 585.98 & [493.71, 664.61] & 0 \\
+2023 & 12,335 & 80.76 & 110.69 & [74.34, 147.79] & 539 \\
+2024 & 12,240 & 108.80 & 583.14 & [513.84, 653.58] & 0 \\
+2025 & 12,268 & 14.97 & 252.04 & [205.43, 297.04] & 0 \\
+2026 & 9,625 & 0.32 & 74.37 & [14.40, 131.69] & 7 \\
+\midrule
+Mean & & 96.99 & 249.62 & & \\
+One year omitted &  & 71.5--109.1 & 207.6--277.7 &  & \\
+\bottomrule\end{tabular}\par\smallskip
+\begin{minipage}{.94\linewidth}\footnotesize
+Errors are in million lei. The last column counts reassignments with absolute error no greater than the original in 10{,}000 reassignments per year. The final row gives the range of the nine means obtained by omitting one year at a time. In each annual row the middle 95\% describes random reassignments conditional on the observed firms, tax bills and register.
+\end{minipage}\end{table}

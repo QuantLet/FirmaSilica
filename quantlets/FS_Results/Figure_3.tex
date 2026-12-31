@@ -1,0 +1,43 @@
+\begin{figure}[!htb]
+\centering
+\begingroup
+\definecolor{fsink}{HTML}{133678}
+\definecolor{fscobalt}{HTML}{174BE3}
+\definecolor{fsteal}{HTML}{007C67}
+\definecolor{fsgray}{HTML}{364963}
+\resizebox{.99\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small,
+ fsbox/.style={draw=fsink,line width=.6pt,rounded corners=2pt,align=center,inner sep=4pt,minimum height=1.27cm,text=fsink},
+ fsline/.style={draw=fsgray,line width=.7pt,-{Stealth[length=2mm]}},
+ fslabel/.style={font=\sffamily\footnotesize,text=fsgray,align=center}]
+\node[fslabel] at (1.45,3.8) {Common inputs};
+\node[fslabel] at (5.33,3.8) {Rules and regime forecast};
+\node[fslabel] at (9.65,3.8) {Expected liability};
+\node[fslabel] at (14.2,3.8) {Policy comparison};
+\node[fsbox,minimum width=3.0cm,fill=fscobalt!6] (data) at (1.45,1.94) {Firm accounts\\and prior regime};
+\node[fsbox,minimum width=3.56cm] (old) at (5.33,2.77) {Preceding rules\\Probability $p_i^{O}$};
+\node[fsbox,minimum width=3.56cm,draw=fscobalt,fill=fscobalt!11] (new) at (5.33,1.11) {Enacted rules\\Probability $p_i^{N}$};
+\node[fsbox,minimum width=3.75cm] (to) at (9.65,2.77) {Preceding rules\\$\widehat T^{O}(p^{O})$};
+\node[fsbox,minimum width=3.75cm,draw=fscobalt,fill=fscobalt!11] (tn) at (9.65,1.11) {Enacted rules\\$\widehat T^{N}(p^{N})$};
+\node[fsbox,minimum width=3.93cm,draw=fscobalt,fill=fscobalt,text=white] (impact) at (14.2,1.94) {Simulated change\\$\widehat T^{N}(p^{N})-\widehat T^{O}(p^{O})$};
+\draw[fsline] (data.east) -- (3.25,1.94) |- (old.west);
+\draw[fsline] (data.east) -- (3.25,1.94) |- (new.west);
+\draw[fsline] (old) -- (to);
+\draw[fsline] (new) -- (tn);
+\draw[fsline] (to.east) -- (11.85,2.77) |- ([yshift=7pt]impact.west);
+\draw[fsline] (tn.east) -- (11.85,1.11) |- ([yshift=-7pt]impact.west);
+\draw[fsgray!60,dashed] (-.05,.08)--(16.2,.08);
+\node[fslabel,align=left,anchor=west] at (-.05,-.89) {After the register\\is published};
+\node[fsbox,draw=fsteal,text=fsteal,fill=fsteal!6,minimum width=3.56cm] (reg) at (5.33,-.89) {Recorded regime\\$y_i$};
+\node[fsbox,draw=fsteal,text=fsteal,fill=fsteal!6,minimum width=3.75cm] (tr) at (9.65,-.89) {Enacted rules\\$T^{N}(y)$};
+\node[fsbox,draw=fsteal,text=white,fill=fsteal,minimum width=3.93cm] (err) at (14.2,-.89) {Forecast error\\$\widehat T^{N}(p^{N})-T^{N}(y)$};
+\draw[fsline,draw=fsteal] (reg)--(tr);
+\draw[fsline,draw=fsteal] (tr)--(err);
+\draw[fsline,draw=fsteal] ([xshift=1cm]tn.south) -- (10.65,.27) -| (err.north);
+\end{tikzpicture}}
+\endgroup
+\caption{How Firma Silica compares two sets of rules and checks the enacted forecast}\label{fig:simflow}
+\begin{minipage}{.96\linewidth}\footnotesize
+The upper calculation uses the same accounts under both sets of rules. The lower calculation replaces the forecast probabilities under the enacted rules with registered regimes. Only the enacted rules have this independent check. We used AI assistance to write the TikZ code.
+\end{minipage}
+\end{figure}

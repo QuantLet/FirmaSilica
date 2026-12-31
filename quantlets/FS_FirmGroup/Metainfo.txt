@@ -1,0 +1,23 @@
+Name of Quantlet: 'FS_FirmGroup'
+
+Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
+
+Description: 'Error of the response of the AI owner applied at the level of the firm and at the level of the group of firms, 2018 and 2024, and the gain from using each firm''s own response.'
+
+Keywords:
+- large language models
+- tax microsimulation
+- corporate tax
+- fiscal forecasting
+- microenterprise regime
+- Romania
+
+Author: 'Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata'
+
+Submitted: '27 December 2026'
+
+Input:
+- owner_groups.csv
+
+Output:
+- owner_groups_mn_lei.csv

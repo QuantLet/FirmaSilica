@@ -1,0 +1,29 @@
+\begin{table}[!htb]\centering\footnotesize
+\caption{When the rules and the tax registrations became public}\label{tab:timing}
+\setlength{\tabcolsep}{3pt}
+\textit{A. Information at the forecast date and subsequent register}\par\smallskip
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lllll@{}}
+\toprule
+Year & Publication of rules & Prompt & Register & Files posted\\\midrule
+2018 & 10 Nov 2017, 30 Mar 2018 & 1 Apr & Aug & 9 Aug and 21 Aug\\
+2023 & 15 Jul and 20 Dec 2022 & 1 Jan & Jun & 1 Sep\\
+2024 & 27 Oct and 15 Dec 2023 & 1 Jan & Jun & 12 Jul\\
+2025 & 31 Dec 2024 & 1 Jan & Jun & 25 Jul\\
+2026 & 31 Dec 2024, 24 Dec 2025 & 1 Jan & Jun & 12 Jun and 23 Jul\\
+\bottomrule\end{tabular*}\par\medskip
+\textit{B. Information publicly available by the reported cut-off}\par\smallskip
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lllllll@{}}\toprule
+Model & Cut-off & 2018 & 2023 & 2024 & 2025 & 2026\\\midrule
+Claude Haiku 5.5 & Jun 2026 & Both & Both & Both & Both & Rules$^{*}$\\
+GPT-6 Sol & 20 Apr 2026 & Both & Both & Both & Both & Rules\\
+gpt-oss-120b & 1 Jun 2024 & Both & Both & Rules & Neither & Neither\\
+Qwen 4 & -- & ? & ? & ? & ? & ?\\
+Nemotron 3.5 & -- & ? & ? & ? & ? & ?\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{.98\linewidth}\footnotesize
+Panel A reports publication dates for the principal changes in Table~\ref{tab:legal}. The last three columns refer to the year in the first column. The prompt uses accounts through $t-2$, the earlier regime where available and the rules at the forecast date (Appendix~\ref{app:prompt}). We give the month named in the register and the creation dates of the files on \url{https://data.gov.ro}. County files appeared on two dates in 2018. In 2026 the second date is the update.
+\par\smallskip
+Panel B distinguishes the publication of a rule from that of the subsequent registrations. Both means that the rule and a register file were public by the reported cut-off, Rules that only the rule was public and Neither that both appeared later. $^{*}$The first file and the cut-off fall in the same month. Their order is unknown. A question mark denotes an unverified cut-off. The model's release date does not establish its cut-off. We supplied the rules to all five models. Publication dates cannot tell us whether the rules or the registrations entered training.
+\par\smallskip
+We use the training data cut-off for \href{https://platform.claude.com/docs/en/models/haiku-5-5/overview}{Claude Haiku 5.5} and the knowledge cut-offs for \href{https://developers.openai.com/api/docs/models/gpt-6-sol}{GPT-6 Sol} and \href{https://developers.openai.com/api/docs/models/gpt-oss-120b}{gpt-oss-120b}. We also checked the model cards for \href{https://huggingface.co/Qwen/Qwen4-35B-A3B}{Qwen 4} and \href{https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16}{Nemotron 3.5} on 27 December 2026. The replication files give the links to the five registers.
+\end{minipage}\end{table}

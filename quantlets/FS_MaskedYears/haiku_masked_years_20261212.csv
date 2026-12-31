@@ -1,0 +1,12 @@
+year,item,mn_lei,low95,high95,signed_mn_lei
+2024,abs_error_haiku_original,108.8,7.54,253.9,108.8
+2024,abs_error_haiku_masked,143.01,14.33,296.07,143.01
+2024,gain_of_masked_over_haiku_original,-34.21,-89.88,30.51,
+2024,exits_register/original/masked,,143778.0,154711.0,158166.0
+2024,brier_original/masked; mean_abs_diff,,0.1494,0.149,0.0804
+2025,abs_error_haiku_original,14.97,1.62,116.48,14.97
+2025,abs_error_haiku_masked,88.38,7.25,188.54,88.38
+2025,gain_of_masked_over_haiku_original,-73.41,-101.35,68.29,
+2025,exits_register/original/masked,,109942.0,108184.0,115250.0
+2025,brier_original/masked; mean_abs_diff,,0.1069,0.1076,0.0714
+2024-2025,gain_of_masked_over_haiku_original (years drawn independently),-107.62,-164.52,49.63,

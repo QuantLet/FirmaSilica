@@ -1,0 +1,18 @@
+\begin{table}[H]\centering\footnotesize
+\caption{Logistic regression and gradient boosting by year}\label{tab:tminus2}
+\setlength{\tabcolsep}{4pt}\begin{tabular}{lrrrrr}\toprule
+ & \multicolumn{3}{c}{Absolute error} & \multicolumn{2}{c}{Reduction with Claude Haiku 5.5 against}\\\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Year & Regression & Boosting & \shortstack{Claude\\Haiku 5.5} & Regression & Boosting\\\midrule
+2018 & 223.3 & 223.4 & 300.9 & $-$77.6 [$-$135.3, $-$19.2] & $-$77.5 [$-$135.3, $-$19.1]\\
+2019 & 2.8 & 67.4 & 22.0 & $-$19.2 [$-$51.8, 19.6] & 45.4 [$-$39.7, 95.3]\\
+2020 & 0.8 & 0.3 & 96.6 & $-$95.7 [$-$121.3, $-$9.4] & $-$96.3 [$-$121.8, $-$8.8]\\
+2021 & 15.4 & 3.0 & 12.6 & 2.8 [$-$9.8, 15.8] & $-$9.6 [$-$18.2, 3.4]\\
+2022 & 553.2 & 1.5 & 236.1 & 317.1 [222.4, 407.7] & $-$234.5 [$-$303.2, 4.0]\\
+2023 & 1,625.4 & 1,499.7 & 80.8 & 1,544.7 [1,296.3, 1,718.7] & 1,418.9 [1,168.5, 1,594.5]\\
+2024 & 988.9 & 571.5 & 108.8 & 880.1 [780.4, 972.4] & 462.6 [342.8, 575.4]\\
+2025 & 502.4 & 166.6 & 15.0 & 487.4 [351.6, 532.4] & 151.7 [$-$7.3, 208.7]\\
+2026 & 510.7 & 526.2 & 0.3 & 510.4 [323.8, 550.6] & 525.9 [315.5, 593.5]\\
+\midrule
+Mean, 2018--2026 & 491.4 & 339.9 & 97.0 & 394.4 [350.2, 420.2] & 243.0 [196.8, 280.6]\\
+\bottomrule\end{tabular}\par\smallskip
+\begin{minipage}{.97\linewidth}\footnotesize Absolute error in combined tax, million lei, on the same firms and weights as Table~\mref{tab:errheat} of the paper. The last two columns give the error of the forecast less that of Claude Haiku 5.5, with paired 95\% intervals from 3{,}000 replicates. The interval for boosting in 2025 uses 20{,}000 replicates. Means use unrounded errors.\end{minipage}\end{table}

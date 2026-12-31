@@ -1,0 +1,19 @@
+\begin{table}[htbp]\centering\footnotesize
+\caption{Absolute error in combined tax liability by year and forecast}\label{tab:errheat}
+\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrrr@{}}
+\toprule
+Forecast & 2018 & 2019 & 2020 & 2021 & 2022 & 2023 & 2024 & 2025 & 2026 & Mean\\
+\midrule
+Average of Claude Haiku 5.5 and GPT-6 Sol & 129 & 19 & 36 & 1 & 102 & 58 & 6 & 36 & 67 & \textbf{50}\\
+GPT-6 Sol & 43 & 59 & 25 & 11 & 31 & 36 & 121 & 87 & 135 & \textbf{61}\\
+Claude Haiku 5.5 & 301 & 22 & 97 & 13 & 236 & 81 & 109 & 15 & 0 & \textbf{97}\\
+Matched historical forecast & 190 & 74 & 44 & 10 & 65 & 509 & 253 & 42 & 291 & \textbf{164}\\
+Qwen 4 & 286 & 111 & 54 & 3 & 2 & 145 & 1,391 & 332 & 274 & \textbf{289}\\
+Mechanical rule & 319 & 80 & 98 & 18 & 263 & 1,370 & 22 & 165 & 280 & \textbf{291}\\
+Nemotron 3.5 & 70 & 4 & 27 & 4 & 175 & 1,317 & 576 & 191 & 336 & \textbf{300}\\
+gpt-oss-120b & 348 & 13 & 75 & 8 & 128 & 978 & 926 & 168 & 171 & \textbf{313}\\
+Boosting & 223 & 67 & 0 & 3 & 2 & 1,500 & 571 & 167 & 526 & \textbf{340}\\
+Logistic regression & 223 & 3 & 1 & 15 & 553 & 1,625 & 989 & 502 & 511 & \textbf{491}\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Million lei, on the same firms and weights as Table~\ref{tab:summary}. The last column gives the mean annual error. Forecasts are ordered by the mean. The 2021 error covers only the observed part of the register. All forecasts predict registration from the accounts of $t-2$. The mechanical rule counts firms with an unknown prior regime as microenterprises and, from 2023, keeps in their regime the firms whose accounts give no number of employees (Online Appendix~\sref{app:unchanged}). Online Appendix~\sref{app:tminus2} describes the regression and the boosting.\end{minipage}\end{table}

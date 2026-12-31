@@ -1,0 +1,44 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Choosing a forecast on earlier errors and evaluating it in 2023--2026}\label{tab:selectionrules}
+\setlength{\tabcolsep}{1.2pt}
+\textit{A. Selected forecasts and mean annual absolute error}\par\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccrrr@{}}\toprule
+&\multicolumn{4}{c}{Forecast used in}& &\multicolumn{2}{c}{95\% interval for the error}\\
+\cmidrule(lr){2-5}\cmidrule(l){7-8}
+Rule & 2023 & 2024 & 2025 & 2026 & Error & Within rule & All rules\\\midrule
+\multicolumn{8}{@{}l}{\emph{Fixed choice on 2018--2022}}\\
+Best single model & S & S & S & S & 94.6 & [0.0, 193.5] & [0.0, 216.6] \\
+Two best models & N+S & N+S & N+S & N+S & 276.9 & [179.4, 371.7] & [151.6, 398.9] \\
+Best of ten pairs & N+S & N+S & N+S & N+S & 276.9 & [179.4, 371.7] & [151.6, 398.9] \\
+Best of all fifteen & N+S & N+S & N+S & N+S & 276.9 & [173.1, 377.6] & [151.6, 398.9] \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Choice updated each year}}\\
+Best single model & S & S & S & S & 94.6 & [0.0, 214.4] & [0.0, 216.6] \\
+Two best models & N+S & Q+S & H+S & H+S & 344.6 & [233.1, 454.7] & [219.3, 466.6] \\
+Best of ten pairs & N+S & Q+S & H+S & H+S & 344.6 & [233.1, 454.7] & [219.3, 466.6] \\
+Best of all fifteen & N+S & S & S & H+S & 228.9 & [103.6, 350.9] & [103.6, 350.9] \\
+\bottomrule\end{tabular*}\par\smallskip
+\medskip\textit{B. Gain over the matched historical forecast and stability of the choice}\par\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+& &\multicolumn{2}{c}{95\% interval for the gain}&\multicolumn{2}{c}{Repeating the selection}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Rule & Gain & Within rule & All rules & \shortstack[r]{Same four\\choices (\%)} & \shortstack[r]{Gain, 2.5th and\\97.5th percentiles}\\\midrule
+\multicolumn{6}{@{}l}{\emph{Fixed choice on 2018--2022}}\\
+Best single model & 179.4 & [12.0, 336.5] & [$-$9.2, 358.7] & 79.0 & [$-$376.9, 268.1] \\
+Two best models & $-$2.9 & [$-$168.1, 150.8] & [$-$191.5, 176.4] & 97.8 & [$-$91.5, 84.9] \\
+Best of ten pairs & $-$2.9 & [$-$168.1, 150.8] & [$-$191.5, 176.4] & 53.4 & [$-$72.8, 253.0] \\
+Best of all fifteen & $-$2.9 & [$-$172.6, 155.7] & [$-$191.5, 176.4] & 28.7 & [$-$75.9, 264.5] \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Choice updated each year}}\\
+Best single model & 179.4 & [$-$6.4, 356.9] & [$-$9.2, 358.7] & 77.9 & [$-$208.2, 268.1] \\
+Two best models & $-$70.6 & [$-$250.0, 97.5] & [$-$259.2, 108.7] & 82.6 & [$-$162.4, 131.3] \\
+Best of ten pairs & $-$70.6 & [$-$250.0, 97.5] & [$-$259.2, 108.7] & 45.5 & [$-$149.2, 255.0] \\
+Best of all fifteen & 45.1 & [$-$143.5, 224.4] & [$-$143.5, 224.4] & 2.8 & [$-$131.5, 265.4] \\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize
+\textit{Fixed choices.} The estimated mean annual error of the best pair exceeds that of the best single model by 182.2 million lei, with a simultaneous 95\% interval of [$-$8.5, 374.3] million over the 50 fixed comparisons. We calculate the difference before rounding.\par\smallskip
+
+Million lei a year. S denotes GPT-6 Sol, N Nemotron 3.5, Q Qwen 4 and H Claude Haiku 5.5. A plus sign denotes equal weights. We rank forecasts by mean absolute error from 2018 through 2022 or through the year preceding the forecast. The two best models are ranked separately. The best pair minimises the error of the average. The matched historical forecast has an error of 274.0 million lei. A positive gain favours the selected forecast.
+\par\smallskip
+The intervals allow for all choices within a rule or across rules, separately for error and gain. In the last two columns we repeat the selection in each of 1{,}000{,}000 draws. We report how often all four choices recur and the percentiles of the resulting gains.
+\end{minipage}\end{table}

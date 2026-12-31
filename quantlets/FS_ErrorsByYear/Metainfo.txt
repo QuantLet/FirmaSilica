@@ -1,0 +1,29 @@
+Name of Quantlet: 'FS_ErrorsByYear'
+
+Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
+
+Description: 'Table 7. Annual absolute errors of ten forecasts of combined tax liability in million lei. Registration uses accounts through t-2. The mean is calculated before rounding. Tables C.1 and H.2 report the statistical and mechanical forecasts.'
+
+Keywords:
+- large language models
+- tax microsimulation
+- corporate tax
+- fiscal forecasting
+- microenterprise regime
+- Romania
+
+Author: 'Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata'
+
+Submitted: '27 December 2026'
+
+Input:
+- law_versions.csv
+- models_by_period.csv
+- averages.csv
+- mechanical_accounts_t2.csv
+- accounts_t2.csv
+
+Output:
+- errors_by_year.csv
+- table_7.csv
+

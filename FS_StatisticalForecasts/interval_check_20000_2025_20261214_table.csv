@@ -1,6 +1,0 @@
-year,comparison,gain,replicates,seed,lo,hi,share_at_or_below_zero
-2025,boosting_t2 less haiku,151.65,20000,121212,-7.33,208.68,0.029
-2025,boosting_t2 less haiku,151.65,20000,7,-9.69,208.78,0.032
-2025,boosting_t2 less haiku,151.65,20000,2026,-8.21,206.59,0.031
-2025,boosting_t2 less haiku,151.65,20000,31415,-6.05,207.9,0.029
-2025,boosting_t2 less haiku,151.65,20000,99,-8.05,207.73,0.03

@@ -1,0 +1,28 @@
+Name of Quantlet: 'FS_Figures'
+
+Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
+
+Description: 'Figure 2 and Figures F.1 and J.1. Figure J.1 displays percentile intervals. Table 8 reports two-step intervals.'
+
+Keywords:
+- large language models
+- tax microsimulation
+- corporate tax
+- fiscal forecasting
+- microenterprise regime
+- Romania
+
+Author: 'Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata'
+
+Submitted: '27 December 2026'
+
+Input:
+- filing_gap.csv
+- models_gain.csv
+- desc_heat.csv
+
+Output:
+- filing_gap.pdf
+- models_gain.pdf
+- fig10_heat.pdf
+

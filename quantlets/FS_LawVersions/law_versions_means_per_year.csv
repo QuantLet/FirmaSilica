@@ -1,0 +1,9 @@
+year,maxdiff_stored,err_accounts_t2_stored,err_accounts_t2_pooled,err_accounts_t2_missing_rate_stored,err_accounts_t2_missing_rate_pooled,err_haiku,signed_accounts_t2_stored,signed_accounts_t2_pooled,signed_accounts_t2_missing_rate_stored,signed_accounts_t2_missing_rate_pooled,signed_haiku,gain_accounts_t2_stored,lo_accounts_t2_stored,hi_accounts_t2_stored,gain_accounts_t2_pooled,lo_accounts_t2_pooled,hi_accounts_t2_pooled,gain_accounts_t2_missing_rate_stored,lo_accounts_t2_missing_rate_stored,hi_accounts_t2_missing_rate_stored,gain_accounts_t2_missing_rate_pooled,lo_accounts_t2_missing_rate_pooled,hi_accounts_t2_missing_rate_pooled
+2018-2026,,321.5,255.6,247.2,164.3,97.0,,,,,,224.5,185.3,257.2,158.6,113.3,189.7,150.2,111.4,181.3,67.3,26.0,98.7
+without 2024-2025,,213.6,242.4,134.0,169.0,107.0,,,,,,106.6,65.9,148.6,135.4,86.1,178.1,27.0,-14.6,68.6,62.0,14.6,104.7
+2024-2026,,480.3,282.7,444.3,195.6,41.4,,,,,,438.9,365.6,461.4,241.3,143.7,270.8,402.9,328.7,423.5,154.2,68.1,182.4
+2018-2023,,242.0,242.0,148.6,148.6,124.8,,,,,,117.2,74.9,170.9,117.2,74.9,170.9,23.8,-17.2,77.6,23.8,-17.2,77.6
+without 2023,,228.0,153.9,214.4,121.1,99.0,,,,,,128.9,90.3,162.2,54.9,10.3,87.8,115.4,76.6,148.7,22.1,-18.0,55.3
+without 2024,,252.2,234.5,176.1,153.2,95.5,,,,,,156.7,114.3,192.0,139.0,90.4,173.1,80.5,37.8,114.6,57.6,13.4,93.3
+2018-2022,,76.6,76.6,76.5,76.5,133.6,,,,,,-57.0,-97.3,0.7,-57.0,-97.3,0.7,-57.1,-97.3,0.7,-57.1,-97.3,0.7
+2023-2026,,627.5,479.4,460.5,274.0,51.2,,,,,,576.3,505.9,606.5,428.1,343.3,463.8,409.3,338.9,437.7,222.8,147.5,255.8

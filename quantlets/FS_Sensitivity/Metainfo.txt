@@ -1,0 +1,44 @@
+Name of Quantlet: 'FS_Sensitivity'
+
+Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
+
+Description: 'Select the two most accurate forecasts on earlier years. Reproduce the timing, omission, reassignment and reform comparisons in B.2, H.1, H.14, H.15, I.4 and J.1. All data are aggregate.'
+
+Keywords:
+- large language models
+- tax microsimulation
+- corporate tax
+- fiscal forecasting
+- microenterprise regime
+- Romania
+
+Author: 'Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata'
+
+Submitted: '27 December 2026'
+
+Input:
+- dates.csv
+- models.csv
+- ../FS_Inference/annual_errors_intervals.csv
+- ../FS_Inference/two_step_all.csv
+- ../FS_ExposureRule/exposure_six_decimals.csv
+- ../FS_Descriptives/sampling_frames.csv
+- ../FS_Decomposition/decomposition_annual.csv
+- ../FS_Reassignment/reassign_haiku_direct.csv
+- ../FS_Reassignment/reassign_haiku_sol.csv
+
+Output:
+- calendar.tex
+- contribution.csv
+- cutoffs.tex
+- haiku.tex
+- omissions.csv
+- omissions.tex
+- ranking.csv
+- reassignment.csv
+- reforms.csv
+- reforms.tex
+- selection.csv
+- selection.tex
+- selection_means.csv
+- sol.tex
