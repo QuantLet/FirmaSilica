@@ -1,0 +1,27 @@
+\begin{table}[H]\centering\footnotesize
+	\caption{Absolute errors of the four historical forecasts and of Claude Haiku 5.5}\label{tab:lawversions}
+	\smallskip
+	\setlength{\tabcolsep}{3pt}
+	\begin{tabular*}{.85\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+		\toprule
+		& \multicolumn{2}{c}{Common rates} & \multicolumn{2}{c}{Separate rates} & \\
+		\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+		Year & Since 2023 & All years & Since 2023 & All years & \shortstack{Claude\\Haiku 5.5}\\
+		\midrule
+		2018 & 191.0 & 191.0 & 190.0 & 190.0 & 300.9\\
+		2019 & 72.9 & 72.9 & 73.8 & 73.8 & 22.0\\
+		2020 & 43.4 & 43.4 & 43.5 & 43.5 & 96.6\\
+		2021 & 10.1 & 10.1 & 10.0 & 10.0 & 12.6\\
+		2022 & 65.5 & 65.5 & 65.1 & 65.1 & 236.1\\
+		2023 & 1,069.3 & 1,069.3 & 509.3 & 509.3 & 80.8\\
+		2024 & 875.4 & 424.6 & 816.2 & 253.2 & 108.8\\
+		2025 & 522.5 & 178.8 & 470.3 & 42.4 & 15.0\\
+		2026 & 42.8 & 244.7 & 46.4 & 291.1 & 0.3\\
+		\midrule
+		Mean & 321.5 & 255.6 & 247.2 & 164.3 & 97.0\\
+		\bottomrule
+	\end{tabular*}\par\smallskip
+	\begin{minipage}{.85\linewidth}\footnotesize
+		Absolute errors in combined tax liability, million lei, on the same firms and with the same weights as in Table~\mref{tab:errheat} of the paper. The headings give the period of the transitions used to estimate the rates. The fourth column of errors gives the matched historical forecast. The two periods for estimating rates first differ in 2024. Separate rates apply to firms with missing revenue or employment in $t-2$, by prior regime. Means use unrounded errors.
+	\end{minipage}
+\end{table}

@@ -1,0 +1,5 @@
+year,ceiling_eur,firms_filing_tm1,also_filing_t_pct,median_revenue_tm1_eur,zero_employment_tm1_pct,micro_tm1_pct,micro_among_filers_t_pct,firms_025_to_4_ceiling,firms_08_to_12_ceiling,tax_expense_t_wider_band_bn_lei
+2018,1000000,732152,92.6,14878,43.6,,90.5,77764,10304,3.99
+2023,500000,913440,93.7,22694,41.1,93.2,52.2,168079,24990,5.62
+2024,500000,956865,92.2,23918,40.2,52.6,40.4,180651,29441,8.52
+2025,250000,968704,91.1,25331,40.9,41.2,32.4,258699,38146,7.47

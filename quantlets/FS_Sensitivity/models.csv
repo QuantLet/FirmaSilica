@@ -1,0 +1,6 @@
+model,cutoff_kind,cutoff,source
+Claude Haiku 5.5,training data,Jun 2026,https://platform.claude.com/docs/en/models/haiku-5-5/overview
+GPT-6 Sol,knowledge,20 Apr 2026,https://developers.openai.com/api/docs/models/gpt-6-sol
+gpt-oss-120b,knowledge,1 Jun 2024,https://developers.openai.com/api/docs/models/gpt-oss-120b
+Qwen 4,unverified,,https://huggingface.co/Qwen/Qwen4-35B-A3B
+Nemotron 3.5,unverified,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16

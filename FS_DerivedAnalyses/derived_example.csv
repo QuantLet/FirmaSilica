@@ -1,5 +1,0 @@
-forecast,net_abs_lei,sum_abs_groups_lei,offset_index,reassigned_mean_abs_lei,draws_at_least_as_close
-model a,3852794,4714966,0.183,5061350.0,235.0
-model b,8640467,8640467,0.0,,
-equal average of a and b,6246630,6264227,0.003,,
-"median of a, b and c",6094470,6185969,0.015,,

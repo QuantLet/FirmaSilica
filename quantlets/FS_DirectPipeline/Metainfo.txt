@@ -1,0 +1,17 @@
+Name of Quantlet: 'FS_DirectPipeline'
+
+Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
+
+Description: 'Code of the AI owner forecast: construction of the prompts for each panel year from the register and the public accounts, the interview loop with the fiscal calculator for Claude Haiku 5.5 and for an open model served locally, the prompts without calendar years, the scoring in lei with joint paired intervals, and the scripts of the further comparisons (versions of the historical forecast, regression and boosting on the accounts of t-2, the law applied mechanically, offsetting between groups, the other language models). The scripts need the firm-level panel, which is not distributed; their aggregate outputs are in the other Quantlets.'
+
+Keywords:
+- large language models
+- tax microsimulation
+- corporate tax
+- fiscal forecasting
+- microenterprise regime
+- Romania
+
+Author: 'Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata'
+
+Submitted: '27 December 2026'

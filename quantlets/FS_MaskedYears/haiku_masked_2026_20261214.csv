@@ -1,0 +1,7 @@
+year,item,mn_lei,low95,high95,signed_mn_lei
+2026,abs_error_haiku_original,0.32,1.37,114.04,-0.32
+2026,abs_error_haiku_masked,35.79,2.21,139.85,35.79
+2026,gain_of_masked_over_haiku_original,-35.47,-64.5,56.45,
+2026,exits_among_valued_firms_register/original/masked,,97477.0,106388.0,109610.0
+2026,valued_firms_brier_original/masked; mean_abs_diff,,0.1017,0.104,0.0654
+2026,valued_firms_weighted_mean_p_register/original/masked,,0.273,0.3061,0.308

@@ -1,0 +1,33 @@
+Name of Quantlet: 'FS_Selection'
+
+Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
+
+Description: 'Reproduce Table I.5 for four retrospective forecast selection rules with fixed and annually updated choices, two-step intervals and reselection in one million draws. A separate comparison covers all 50 fixed pair and single model combinations. The annual signed errors and their covariance are aggregate inputs.'
+
+Keywords:
+- forecast combination
+- model selection
+- forecast evaluation
+- tax microsimulation
+- large language models
+- Romania
+
+Author: 'Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata'
+
+Submitted: '31 December 2026'
+
+Input:
+- ../FS_Inference/covariance_exact.npz
+- ../FS_Inference/annual_errors_intervals.csv
+- ../FS_Inference/audit_variance.csv
+- ../FS_Sensitivity/selection.csv
+- ../FS_Sensitivity/ranking.csv
+- summary.csv
+- ranking.csv
+- annual.csv
+- critical_values.csv
+- stability.csv
+- contrast.csv
+
+Output:
+- selection_rules.tex

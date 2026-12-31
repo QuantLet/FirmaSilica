@@ -1,0 +1,11 @@
+year,comparison,gain,replicates,seed,lo,hi,share_at_or_below_zero
+2025,boosting_t2 less haiku,151.6,20000,121212,-7.3,208.7,0.0
+2025,law_t2_all_earlier_years less haiku,163.8,20000,121212,1.4,210.0,0.0
+2025,boosting_t2 less haiku,151.6,20000,7,-9.7,208.8,0.0
+2025,law_t2_all_earlier_years less haiku,163.8,20000,7,-3.3,208.7,0.0
+2025,boosting_t2 less haiku,151.6,20000,2026,-8.2,206.6,0.0
+2025,law_t2_all_earlier_years less haiku,163.8,20000,2026,-1.6,208.2,0.0
+2025,boosting_t2 less haiku,151.6,20000,31415,-6.0,207.9,0.0
+2025,law_t2_all_earlier_years less haiku,163.8,20000,31415,2.1,209.1,0.0
+2025,boosting_t2 less haiku,151.6,20000,99,-8.0,207.7,0.0
+2025,law_t2_all_earlier_years less haiku,163.8,20000,99,1.4,208.6,0.0

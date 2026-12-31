@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+	\centering\small
+	\caption{Information used to forecast tax registration in year $t$}
+	\label{tab:methods}
+	\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}p{.25\linewidth}p{.70\linewidth}@{}}
+		\toprule
+		Forecast & Information and forecasting procedure \\
+		\midrule
+		\raggedright Historical rates &
+		Entry and retention rates estimated from earlier registers, conditional on eligibility and previous tax regime. \\[3pt]
+		\raggedright Mechanical rule &
+		The previous tax regime is retained except when the new rules require an exit. \\[3pt]
+		\raggedright Logistic regression and gradient boosting &
+		Accounting histories and registration outcomes from earlier years of the panel. \\[3pt]
+		\raggedright Language models &
+		The tax rules of year $t$, firm characteristics, previous tax regime, economic indicators and a historical transition rate where available. All models except Nemotron 3.5 have access to a tax calculator. \\
+		\bottomrule
+	\end{tabular*}\par\smallskip
+	\begin{minipage}{\linewidth}\footnotesize
+		All forecasts cover 2018--2026 and use accounts available up to year $t-2$. Online Appendix~\sref{app:design} gives the specifications. Sections~\ref{sec:directmethod} and~\ref{sec:ownermethod} describe additional comparisons for selected years and subsamples.
+	\end{minipage}
+\end{table}

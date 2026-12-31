@@ -1,0 +1,39 @@
+\begin{figure}[t]
+\centering
+\begingroup
+\definecolor{navy}{HTML}{2737B6}\definecolor{microInk}{HTML}{0254DA}\definecolor{profitInk}{HTML}{C24000}
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\small,
+  stage/.style={execute at begin node={\hyphenpenalty=10000\relax},rectangle,rounded corners=3pt,fill=navy,text=white,align=center,text width=3.9cm,minimum height=1.15cm,inner sep=5pt},
+  card/.style={rectangle,rounded corners=3pt,draw=navy!56,fill=navy!3,line width=.55pt,align=left,anchor=north west,text width=7.3cm,minimum height=.78cm,execute at begin node={\hyphenpenalty=10000\relax},inner xsep=6pt,inner ysep=4pt},
+  tag/.style={rectangle,rounded corners=3pt,text=white,font=\sffamily\footnotesize\bfseries,align=center,text width=2.05cm,minimum height=.78cm,inner sep=2pt,anchor=west},
+  ar/.style={draw=navy!75!black,line width=.8pt,rounded corners=3pt,-{Stealth[length=2.2mm,width=1.8mm]}},
+  yn/.style={font=\sffamily\footnotesize\bfseries,fill=white,inner sep=2pt}]
+\def\gap{-.18}\def\grp{-.6}
+\node[card] (forced) at (5.6,0) {Leaves the regime};
+\node[card] (hire) at ($(forced.south west)+(0,\grp)$) {Hires, or uses a qualifying management contract};
+\node[card] (switch) at ($(hire.south west)+(0,\gap)$) {Moves to profit tax};
+\node[card] (close) at ($(switch.south west)+(0,\gap)$) {Stops filing or closes};
+\node[card] (bunch) at ($(close.south west)+(0,\grp)$) {Keeps reported revenue just below the ceiling};
+\node[card] (cross) at ($(bunch.south west)+(0,\gap)$) {Crosses the ceiling during the year};
+\node[card] (remain) at ($(cross.south west)+(0,\grp)$) {Stays in the regime};
+\node[card] (opt) at ($(remain.south west)+(0,\gap)$) {Opts for profit tax};
+\foreach \n/\c/\t in {forced/profitInk/Profit tax,hire/microInk/Micro tax,switch/profitInk/Profit tax,close/black/No tax,bunch/microInk/Micro tax,cross/profitInk/{Micro, then profit},remain/microInk/Micro tax,opt/profitInk/Profit tax}
+  \node[tag,fill=\c,minimum height={.78cm}] at ($(\n.east)+(.15,0)$) {\t};
+\node[stage] (q1) at (0,0 |- forced) {Revenue of last year within the ceiling?};
+\node[stage] (q2) at (0,0 |- switch) {At least one employee?};
+\node[stage] (q3) at ($(0,0 |- bunch.north)!.5!(0,0 |- cross.south)$) {Revenue of this year likely to exceed the ceiling?};
+\node[stage] (q4) at ($(0,0 |- remain.north)!.5!(0,0 |- opt.south)$) {Free choice of regime};
+\node[rectangle,rounded corners=8pt,draw=navy,line width=1pt,text=navy,font=\sffamily\small\bfseries,align=center,text width=3.6cm,inner sep=5pt] (s) at ($(q1.north)+(0,1.1)$) {Microenterprise at the end of last year};
+\draw[ar] (s)--(q1); \draw[ar] (q1)--node[yn]{Yes}(q2); \draw[ar] (q2)--node[yn]{Yes}(q3); \draw[ar] (q3)--node[yn]{No}(q4);
+\coordinate (bus) at (4.9,0);
+\draw[ar] (q1.east)--node[yn,pos=.4]{No}(forced.west);
+\foreach \q/\l/\list in {q2/No/{hire,switch,close},q3/Yes/{bunch,cross},q4//{remain,opt}}
+ {\foreach \n in \list \draw[ar] (\q.east)--(bus |- \q)--(bus |- \n.west)--(\n.west);
+  \ifx\l\empty\else\node[yn] at ($(\q.east)!.48!(bus |- \q)$) {\l};\fi}
+\end{tikzpicture}}
+\endgroup
+\caption{The choices of a microenterprise from 2023}\label{fig:decision}
+\par\vspace{0.5ex}
+\parbox{\linewidth}{\footnotesize The label at the right of each choice gives the tax that the firm pays. The eligibility ceiling determines whether a firm can stay in the micro regime. The micro rate is 1\%. In 2024--2025 it is 3\% above EUR\,60,000 or in listed activities. We used AI assistance to write the TikZ code.}
+\end{figure}

@@ -1,0 +1,27 @@
+Name of Quantlet: 'FS_Reassignment'
+
+Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
+
+Description: 'Conditional reassignment of the probabilities of five language models and the matched historical forecast within annual cells of sampling stratum, prior regime and survey weight. The annual aggregates give absolute errors in million lei for the original assignment and 10,000 random reassignments. check_six.py rebuilds H.16 and compares both earlier series. See README.md.'
+
+Keywords:
+- large language models
+- tax microsimulation
+- corporate tax
+- fiscal forecasting
+- microenterprise regime
+- Romania
+
+Author: 'Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata'
+
+Submitted: '27 December 2026'
+
+Input:
+- six_annual.csv
+- reassign_haiku_direct.csv
+- reassign_haiku_sol.csv
+
+Output:
+- six.tex
+- reassign_haiku_direct_table.csv
+- reassign_haiku_sol_table.csv

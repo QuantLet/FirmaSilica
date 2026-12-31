@@ -1,0 +1,20 @@
+Name of Quantlet: 'FS_TwoSchedules2024'
+
+Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
+
+Description: 'The simulator applied to 2024 under the enacted schedule and under the preceding one: firms with access to the regime and liabilities by forecast.'
+
+Keywords:
+- large language models
+- tax microsimulation
+- corporate tax
+- fiscal forecasting
+- microenterprise regime
+- Romania
+
+Author: 'Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata'
+
+Submitted: '27 December 2026'
+
+Input:
+- simulator_2024_two_laws.json

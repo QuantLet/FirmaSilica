@@ -1,0 +1,23 @@
+\begin{table}[H]\centering\footnotesize
+	\caption{Gain of Claude Haiku 5.5 over each historical forecast, by period}\label{tab:lawgains}
+	\smallskip
+	\setlength{\tabcolsep}{2pt}
+	\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+		\toprule
+		Missing accounts & Rates & 2018--2026 & Without 2023 & 2023--2026 & 2024--2026\\
+		\midrule
+		Common rates & Since 2023 & 224.5 & 128.9 & 576.3 & 438.9\\
+		&  & [185.3, 257.2] & [90.3, 162.3] & [505.9, 606.5] & [365.6, 461.4]\\[3pt]
+		Common rates & All years & 158.6 & 54.9 & 428.1 & 241.3\\
+		&  & [113.3, 189.7] & [10.3, 87.8] & [343.3, 463.8] & [143.7, 270.8]\\
+		\midrule
+		Separate rates & Since 2023 & 150.2 & 115.4 & 409.3 & 402.9\\
+		&  & [111.4, 181.3] & [76.6, 148.7] & [338.9, 437.7] & [328.7, 423.5]\\[3pt]
+		Separate rates & All years & 67.3 & 22.1 & 222.8 & 154.2\\
+		&  & [26.0, 98.7] & [$-$18.0, 55.3] & [147.5, 255.8] & [68.1, 182.4]\\
+		\bottomrule
+	\end{tabular*}\par\smallskip
+	\begin{minipage}{\linewidth}\footnotesize
+		Million lei. Entries give the mean annual error of each historical forecast less that of Claude Haiku 5.5. Positive values favour Claude Haiku 5.5. Brackets give paired 95\% intervals from 3{,}000 replicates. The second column of estimates omits 2023 from the nine years. Separate rates are defined in Table~\ref{tab:lawversions}.
+	\end{minipage}
+\end{table}

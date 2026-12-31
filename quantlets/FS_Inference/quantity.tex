@@ -1,0 +1,19 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Mean annual error by quantity forecast, 2018--2026}\label{tab:quantity}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+Forecast & \shortstack[r]{Combined\\liability} & \shortstack[r]{Microenterprise\\tax} & \shortstack[r]{Profit\\tax} & Exits & \shortstack[r]{Brier\\score}\\\midrule
+\multicolumn{6}{@{}l}{\emph{A. Mean annual absolute errors and Brier scores}}\\
+Claude Haiku 5.5 & 97.0 & 93.7 & 131.9 & 34{,}525 & 0.099\\
+GPT-6 Sol & 60.9 & 245.6 & 260.3 & 28{,}200 & 0.092\\
+Qwen 4 & 288.6 & 423.9 & 666.3 & 43{,}798 & 0.129\\
+gpt-oss-120b & 312.9 & 185.0 & 388.5 & 51{,}289 & 0.138\\
+Nemotron 3.5 & 300.0 & 414.3 & 570.5 & 52{,}806 & 0.124\\
+\addlinespace
+Matched historical forecast & 164.3 & 384.3 & 433.1 & 18{,}479 & 0.081\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{B. Reduction of the error in microenterprise tax}}\\
+ & \multicolumn{2}{r}{Claude Haiku 5.5} & \multicolumn{3}{r}{GPT-6 Sol}\\
+Matched historical forecast & \multicolumn{2}{r}{290.7 [251.6, 338.4]} & \multicolumn{3}{r}{138.8 [99.5, 178.9]}\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Million lei, except exits (firms) and the Brier score. Each cell of Panel A is the mean of the nine annual absolute errors; for the Brier score it is the mean of the nine annual scores. All forecasts predict registration from the accounts of $t-2$ and value both taxes on those of $t-1$, for firms with both tax bills available (Table~\ref{tab:valuationcoverage}). Exit errors are survey-weighted counts among the firms that were microenterprises in the preceding year. The Brier score covers all sampled firms, and a lower score indicates more accurate probabilities. Panel B gives the error of the matched historical forecast less that of the model on microenterprise tax alone, so positive values favour the model. Brackets give two-step 95\% intervals (Section~\ref{sec:inference}). Differences use unrounded errors.\end{minipage}\end{table}
