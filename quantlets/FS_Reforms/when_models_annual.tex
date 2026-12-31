@@ -3,7 +3,7 @@
 \setlength{\tabcolsep}{2pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlrlrl@{}}\toprule
  & \multicolumn{2}{c}{Claude Haiku 5.5} & \multicolumn{2}{c}{GPT-6 Sol} & \multicolumn{2}{c}{Qwen 4}\\\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
-Year & Gain & 95\% interval & Gain & 95\% interval & Gain & 95\% interval\\\midrule
+Year & Gain & 95\% confidence interval & Gain & 95\% confidence interval & Gain & 95\% confidence interval\\\midrule
 2018 & $-$110.9 & [$-$146.0, $-$75.8] & 147.0 & [$-$15.7, 216.9] & $-$95.7 & [$-$142.5, $-$45.9]\\
 2019 & 51.8 & [$-$30.9, 96.1] & 14.5 & [$-$13.8, 40.5] & $-$36.8 & [$-$133.1, 64.0]\\
 2020 & $-$53.1 & [$-$134.8, 32.6] & 18.4 & [$-$15.4, 37.6] & $-$10.6 & [$-$96.5, 71.7]\\
@@ -16,7 +16,7 @@ Year & Gain & 95\% interval & Gain & 95\% interval & Gain & 95\% interval\\\midr
 \end{tabular*}\par
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlrlrl@{}}\midrule
  & \multicolumn{2}{c}{gpt-oss-120b} & \multicolumn{2}{c}{Nemotron 3.5} & \multicolumn{2}{c}{}\\\cmidrule(lr){2-3}\cmidrule(lr){4-5}
-Year & Gain & 95\% interval & Gain & 95\% interval &  & \\\midrule
+Year & Gain & 95\% confidence interval & Gain & 95\% confidence interval &  & \\\midrule
 2018 & $-$157.9 & [$-$196.1, $-$118.3] & 119.9 & [79.2, 155.5] &  & \\
 2019 & 60.3 & [$-$20.1, 94.5] & 69.7 & [$-$4.3, 86.0] &  & \\
 2020 & $-$31.7 & [$-$119.3, 57.7] & 16.3 & [$-$67.6, 72.1] &  & \\
@@ -27,4 +27,4 @@ Year & Gain & 95\% interval & Gain & 95\% interval &  & \\\midrule
 2025 & $-$126.1 & [$-$185.2, $-$23.7] & $-$149.1 & [$-$266.0, 57.7] &  & \\
 2026 & 120.1 & [61.0, 181.3] & $-$44.6 & [$-$100.6, 14.2] &  & \\
 \bottomrule\end{tabular*}\par\smallskip
-\begin{minipage}{\linewidth}\footnotesize Million lei. The gain is the absolute error of the matched historical forecast in combined tax liability less that of the model, so positive values favour the model. Brackets give paired 95\% percentile intervals from 3{,}000 replicates. The firms and weights are those of Table~\mref{tab:whenmodels}. For 2024 the two-step intervals are [$-$83.5, 435.5] for Claude Haiku 5.5 and [$-$154.4, 418.8] for GPT-6 Sol. Table~\ref{tab:when} also reports the gains of Claude Haiku 5.5. Nemotron 3.5 is asked in yes-or-no form and cannot call the calculator (Table~\ref{tab:nemotron}).\end{minipage}\end{table}
+\begin{minipage}{\linewidth}\footnotesize Million lei. The gain is the absolute error of the matched historical forecast in combined tax liability less that of the model, so positive values favour the model. Brackets give paired 95\% percentile confidence intervals from 3{,}000 replicates. The firms and weights are those of Table~\mref{tab:whenmodels}. For 2024 the two-step confidence intervals are [$-$83.5, 435.5] for Claude Haiku 5.5 and [$-$154.4, 418.8] for GPT-6 Sol. Table~\ref{tab:when} also reports the gains of Claude Haiku 5.5. Nemotron 3.5 is asked in yes-or-no form and cannot call the calculator (Table~\ref{tab:nemotron}).\end{minipage}\end{table}

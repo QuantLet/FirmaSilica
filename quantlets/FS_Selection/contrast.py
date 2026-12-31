@@ -64,7 +64,7 @@ def run(out=None,strict=False):
             elif strict or k not in ('kappa','q02','q98','ci_lo','ci_hi'):
                 checkclose(v,float(archived[k]),k)
             else: print(k, 'difference from archive', v-float(archived[k]))
-    print('Pair less single MAE and 95% interval, million lei:',*(float(row[k]) for k in ('pair_minus_single','ci_lo','ci_hi')))
+    print('Pair less single MAE and 95% confidence interval, million lei:',*(float(row[k]) for k in ('pair_minus_single','ci_lo','ci_hi')))
     return row
 
 if __name__=='__main__':

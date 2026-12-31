@@ -2,7 +2,7 @@ Name of Quantlet: 'FS_OtherModels'
 
 Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
 
-Description: 'The same prompts given to two open-weights models, Qwen 4 and gpt-oss-120b, and to Qwen 4 with reasoning on 1,280 firms a year: absolute error in combined tax by year and period next to Claude Haiku 5.5, with standard errors and paired 95% intervals.'
+Description: 'The same prompts given to two open-weights models, Qwen 4 and gpt-oss-120b, and to Qwen 4 with reasoning on 1,280 firms a year: absolute error in combined tax by year and period next to Claude Haiku 5.5, with standard errors and paired 95% confidence intervals.'
 
 Keywords:
 - large language models

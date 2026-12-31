@@ -1,7 +1,7 @@
-"""Two-step intervals (PROOF.md) from the exact covariance of the totals (covariance.py). Needs only covariance_exact.npz and
-the published gains file, both aggregates, so every interval here can be recomputed without firm-level data.
+"""Two-step confidence intervals (PROOF.md) from the exact covariance of the totals (covariance.py). Needs only covariance_exact.npz and
+the published gains file, both aggregates, so every confidence interval here can be recomputed without firm-level data.
 A comparison is g = sum_k c_k |theta_k|, theta_k linear combinations of signed totals. Its deviations are drawn from the
-normal law with the exact covariance. Intervals whose limit is close to zero are repeated with five seeds of one million draws.
+normal law with the exact covariance. Confidence intervals whose limit is close to zero are repeated with five seeds of one million draws.
 usage: exact.py COVARIANCE.npz PUBLISHED_GAINS.csv OUT_FOLDER [processes]"""
 import itertools, sys
 from multiprocessing import Pool

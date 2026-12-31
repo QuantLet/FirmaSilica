@@ -70,7 +70,7 @@ def sensitivity():
     for r in gains:
         band = '[{:.1f}, {:.1f}]'.format(float(r['two_step_lo']),float(r['two_step_hi']))
         require(band + ' in ' + r['period'] in target('H.9').replace('$-$','-'), 'Table H.9 limit')
-    print("B.2, H.1, H.9, H.14, H.15, I.4 and J.1 match the added rows or intervals.")
+    print("B.2, H.1, H.9, H.14, H.15, I.4 and J.1 match the added rows or confidence intervals.")
     print("All five annual contributions reconcile with the total gain.")
 
 def other_checks():

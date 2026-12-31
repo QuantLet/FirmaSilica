@@ -1,4 +1,4 @@
-"""Interval methods for g(theta) = sum_k c_k |theta_k|, where theta is a vector of signed errors with an estimate theta_hat and
+"""Confidence interval methods for g(theta) = sum_k c_k |theta_k|, where theta is a vector of signed errors with an estimate theta_hat and
 Gaussian replicate deviations Z (replicates x coordinates, mean zero). One absolute error: c = (1). A gain over K years:
 c = +1/K on the errors of the reference forecast and -1/K on those of the model.
 
@@ -7,7 +7,7 @@ derivative  Fang and Santos (2019): g(theta_hat) less the quantiles of the estim
             the derivative of |.| is taken as sign(theta_hat) z if |theta_hat| > kappa se, and |z| otherwise
 numerical   Hong and Li (2018): the derivative replaced by [g(theta_hat + s Z) - g(theta_hat)] / s, step s > 1 in units of Z
 two_step    simultaneous band of level 1 - a1 for the signed errors fixes the signs it can; for every pattern of the
-            remaining signs g is linear, with a normal interval of level 1 - a2; the union over patterns (a1 + a2 = 0.05)
+            remaining signs g is linear, with a normal confidence interval of level 1 - a2; the union over patterns (a1 + a2 = 0.05)
 two_step_bound  the same band; the deviation of g is bounded by a known function of Z for every value of the open coordinates
 two_step_sup  the method with a complete proof (PROOF.md): the same band; the limits use, coordinate by coordinate, the largest and
             the smallest deviation |a + z| - |a| over the values a of the band

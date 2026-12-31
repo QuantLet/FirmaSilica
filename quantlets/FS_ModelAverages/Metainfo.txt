@@ -2,7 +2,7 @@ Name of Quantlet: 'FS_ModelAverages'
 
 Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
 
-Description: 'Averages of the probabilities of the language models, firm by firm, before the tax liability is computed: Claude Haiku 5.5 and GPT-6 Sol with equal weights and with a weight estimated on earlier years, the four models with the shared prompt, and the median of the five models, with paired 95% intervals against the historical forecasts and against each of the two models, by year and period.'
+Description: 'Averages of the probabilities of the language models, firm by firm, before the tax liability is computed: Claude Haiku 5.5 and GPT-6 Sol with equal weights and with a weight estimated on earlier years, the four models with the shared prompt, and the median of the five models, with paired 95% confidence intervals against the historical forecasts and against each of the two models, by year and period.'
 
 Keywords:
 - large language models

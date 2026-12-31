@@ -2,7 +2,7 @@
 \caption{The five language models and their ten averages of two in the years with a change of rules}\label{tab:fifteen}
 \setlength{\tabcolsep}{3pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrll@{}}\toprule
-Forecast & \shortstack[r]{Mean annual\\error} & Gain & \shortstack[l]{95\% interval,\\one comparison} & \shortstack[l]{95\% interval,\\fifteen comparisons}\\\midrule
+Forecast & \shortstack[r]{Mean annual\\error} & Gain & \shortstack[l]{95\% confidence\\interval,\\one comparison} & \shortstack[l]{95\% confidence\\interval,\\fifteen comparisons}\\\midrule
 Average of Claude Haiku 5.5 and GPT-6 Sol & 59.3 & 197.9 & [68.3, 325.3] & [22.5, 369.6]\\
 GPT-6 Sol & 84.3 & 172.9 & [36.9, 305.3] & [$-$8.6, 349.7]\\
 Claude Haiku 5.5 & 101.1 & 156.1 & [32.1, 276.3] & [$-$11.8, 319.0]\\
@@ -19,4 +19,4 @@ Qwen 4 & 485.5 & $-$228.4 & [$-$341.4, $-$128.1] & [$-$388.1, $-$80.4]\\
 Nemotron 3.5 & 498.0 & $-$240.8 & [$-$339.6, $-$150.9] & [$-$387.8, $-$109.3]\\
 gpt-oss-120b & 518.3 & $-$261.1 & [$-$359.6, $-$162.4] & [$-$412.3, $-$118.8]\\
 \bottomrule\end{tabular*}\par\smallskip
-\begin{minipage}{\linewidth}\footnotesize Million lei a year, combined tax liability in 2018 and 2023--2026. Each average uses equal weights on the probabilities of two models for each firm. The gain is the mean annual absolute error of the matched historical forecast, 257.2 million lei, less that of the forecast. Both intervals are two-step intervals (Section~\ref{sec:inference}). The first has a level of 95\% for the comparison taken alone. The second divides the error level by fifteen, so the fifteen intervals hold jointly with a probability of at least 95\%. Forecasts are ordered by their error.\end{minipage}\end{table}
+\begin{minipage}{\linewidth}\footnotesize Million lei a year, combined tax liability in 2018 and 2023--2026. Each average uses equal weights on the probabilities of two models for each firm. The gain is the mean annual absolute error of the matched historical forecast, 257.2 million lei, less that of the forecast. Both confidence intervals are two-step confidence intervals (Section~\ref{sec:inference}). The first has a level of 95\% for the comparison taken alone. The second divides the error level by fifteen, so the fifteen confidence intervals hold jointly with a probability of at least 95\%. Forecasts are ordered by their error.\end{minipage}\end{table}

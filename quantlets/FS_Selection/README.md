@@ -35,13 +35,13 @@ For the sensitivity columns we perturb all nine years jointly, rank again within
 
 ## Comparing a fixed pair with one model
 
-The direct difference in Table I.5 is the 2023–2026 mean annual absolute error of the best pair through 2022 less that of the best single model through 2022. A positive value favours the single model. Compute each pair's signed error before taking its absolute value. The comparison uses the unrounded errors. Its 95% interval protects all 50 fixed contrasts separately from the comparisons with matched history.
+The direct difference in Table I.5 is the 2023–2026 mean annual absolute error of the best pair through 2022 less that of the best single model through 2022. A positive value favours the single model. Compute each pair's signed error before taking its absolute value. The comparison uses the unrounded errors. Its 95% confidence interval protects all 50 fixed contrasts separately from the comparisons with matched history.
 
-Using the same joint normal draws, construct a 99% band for the 15 forecasts over four evaluation years, excluding the historical forecast. Apply the two endpoint calculations above to each forecast. Average the deviations over years for a fixed choice. For the upper extreme subtract the smallest lower deviation among the five single models from the largest upper deviation among the ten pairs. For the lower extreme subtract the largest upper deviation among the five models from the smallest lower deviation among the pairs. The original covariance preserves the dependence where a pair contains the single model. Subtract the 98th and 2nd percentiles as above. The interval is conditional on the years and model answers. It does not cover future reforms. Use python3 contrast.py --strict to compare all fields on the reference platform.
+Using the same joint normal draws, construct a 99% band for the 15 forecasts over four evaluation years, excluding the historical forecast. Apply the two endpoint calculations above to each forecast. Average the deviations over years for a fixed choice. For the upper extreme subtract the smallest lower deviation among the five single models from the largest upper deviation among the ten pairs. For the lower extreme subtract the largest upper deviation among the five models from the smallest lower deviation among the pairs. The original covariance preserves the dependence where a pair contains the single model. Subtract the 98th and 2nd percentiles as above. The confidence interval is conditional on the years and model answers. It does not cover future reforms. Use python3 contrast.py --strict to compare all fields on the reference platform.
 
 ## Data
 
-- contrast.csv gives the chosen pair and single, simulation settings, critical values and direct interval in million lei per year.
+- contrast.csv gives the chosen pair and single, simulation settings, critical values and direct confidence interval in million lei per year.
 
 - summary.csv contains the eight mean errors and gains. ci_* and joint_* are the two-step limits within each rule and over all sequences. reselect_* are empirical percentiles under reselection. same_path is a fraction.
 - annual.csv gives the choices and signed errors by evaluation year. through is the last year used to rank forecasts.

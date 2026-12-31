@@ -2,7 +2,7 @@ Name of Quantlet: 'FS_LawVersions'
 
 Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
 
-Description: 'The historical forecast in four versions on the accounts of t-2 (rates of the latest transition or of all earlier years, with and without the missing-regime rate) next to the AI owner (Claude Haiku 5.5): annual and cumulative absolute error in combined tax with paired 95% intervals.'
+Description: 'The historical forecast in four versions on the accounts of t-2 (rates of the latest transition or of all earlier years, with and without the missing-regime rate) next to the AI owner (Claude Haiku 5.5): annual and cumulative absolute error in combined tax with paired 95% confidence intervals.'
 
 Keywords:
 - large language models

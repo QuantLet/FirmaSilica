@@ -1,4 +1,4 @@
-"""Paired intervals by kind of year for the four models that answer as the owner, and for Haiku with neutral labels (2024-2026),
+"""Paired confidence intervals by kind of year for the four models that answer as the owner, and for Haiku with neutral labels (2024-2026),
 against the matched historical forecast. Same panel, weights, replicates and seed as score_lawvar.py and periods_extra_1219.py.
 Stored answers only, no model call. Aggregates only. 19 Dec 2026. Copy of when_models_1219.py with gpt-6-sol added (full panel of 19 Dec); nothing else changed."""
 import json, sys, warnings

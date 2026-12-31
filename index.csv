@@ -24,9 +24,9 @@ Table B.3,tab:microline,Microenterprise tax alone,FS_MicroLine,FS_Results/Table_
 Table C.1,tab:tminus2,Logistic regression and gradient boosting by year,FS_AccountsVintage,FS_Results/Table_C.1.tex
 Table E.1,tab:legal,"Microenterprise regime by year of revenue, 2014–2026",FS_LegalParameters,FS_Results/Table_E.1.tex
 Figure F.1,fig:heat,"Reported revenue around the microenterprise eligibility ceiling, 2014–2025",FS_Figures,FS_Results/Figure_F.1.tex
-Table G.1,tab:inferencecompare,Percentile and two-step intervals for gains in combined tax liability,FS_Inference,FS_Results/Table_G.1.tex
+Table G.1,tab:inferencecompare,Percentile and two-step confidence intervals for gains in combined tax liability,FS_Inference,FS_Results/Table_G.1.tex
 Table G.2,tab:inferencecontrast,Gain in the years with a change of rules less gain in the years without,FS_Inference,FS_Results/Table_G.2.tex
-Table G.3,tab:inferencecoverage,Lowest simulated coverage of the 95% intervals for a gain,FS_Inference,FS_Results/Table_G.3.tex
+Table G.3,tab:inferencecoverage,Lowest simulated coverage of the 95% confidence intervals for a gain,FS_Inference,FS_Results/Table_G.3.tex
 Table H.1,tab:timing,When the rules and the tax registrations became public,FS_Sensitivity,FS_Results/Table_H.1.tex
 Table H.2,tab:mecht2,The mechanical rule in the nine panel years,FS_MechanicalLaw,FS_Results/Table_H.2.tex
 Table H.3,tab:exposure,Exposure to a change of rules and the exposure rule,FS_ExposureRule,FS_Results/Table_H.3.tex
