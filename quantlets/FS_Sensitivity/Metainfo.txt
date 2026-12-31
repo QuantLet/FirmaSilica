@@ -19,7 +19,7 @@ Submitted: '27 December 2026'
 Input:
 - dates.csv
 - models.csv
-- ../FS_Inference/annual_errors_intervals.csv
+- ../FS_Inference/annual_errors_confidence intervals.csv
 - ../FS_Inference/two_step_all.csv
 - ../FS_ExposureRule/exposure_six_decimals.csv
 - ../FS_Descriptives/sampling_frames.csv

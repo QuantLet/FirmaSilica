@@ -140,7 +140,7 @@ def panel_tables():
                for r in rows("sol_exposure_rule_20261221.csv") if r["alternative"] == "tm2m_pooled"]
     microalt = [dict(model=r["model"], against=r["against"], gain=num(r["micro"]), lo=num(r["micro_lo"]), hi=num(r["micro_hi"]))
                 for r in rows("by_quantity_gains_20261222.csv") if r["against"] == "tm2m_pooled"]
-    # every gain carries the two-step interval, valid when an error is close to zero (inference_check_20261226/exact.py); the subsample of 1,280 firms keeps its percentile interval
+    # every gain carries the two-step confidence interval, valid when an error is close to zero (inference_check_20261226/exact.py); the subsample of 1,280 firms keeps its percentile confidence interval
     TS = {(r["quantity"], r["model"], r["against"], r["period"]): (float(r["two_step_lo"]), float(r["two_step_hi"])) for r in rows("two_step_20261226.csv")}
     alias = {"2019-2022": "no change of rules", "2018,2023-2026": "change of rules"}
     ts = lambda q, m, h, per: TS[q, m, h, alias.get(per, per)]

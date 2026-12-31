@@ -1,7 +1,7 @@
 \begin{table}[H]\centering\footnotesize
-\caption{Percentile and two-step intervals for gains in combined tax liability}\label{tab:inferencecompare}
+\caption{Percentile and two-step confidence intervals for gains in combined tax liability}\label{tab:inferencecompare}
 \begin{tabular*}{.9\linewidth}{@{\extracolsep{\fill}}lrll@{}}\toprule
-Period & Gain & Percentile interval & Two-step interval\\\midrule
+Period & Gain & \shortstack[l]{Percentile\\confidence interval} & \shortstack[l]{Two-step\\confidence interval}\\\midrule
 \multicolumn{4}{@{}l}{\emph{Claude Haiku 5.5}}\\
 2018--2026 & 67.3 & [26.0, 98.7] & [$-$23.6, 158.9]\\
 Years with a change of rules & 156.1 & [95.4, 182.5] & [32.1, 276.3]\\
@@ -35,4 +35,4 @@ GPT-6 Sol over Claude Haiku 5.5 & 36.1 & [$-$10.4, 82.0] & [$-$72.2, 142.0]\\
 Average over Claude Haiku 5.5 & 46.5 & [19.1, 69.9] & [$-$59.9, 150.4]\\
 Average over GPT-6 Sol & 10.4 & [$-$25.5, 44.4] & [$-$104.8, 124.5]\\
 \bottomrule\end{tabular*}\par\smallskip
-\begin{minipage}{.9\linewidth}\footnotesize Million lei a year, combined tax liability. The gain is the mean annual absolute error of the forecast used for comparison less that of the forecast evaluated. The percentile interval runs between the 2.5th and 97.5th percentiles of the gain recalculated in 3{,}000 replicates. The last two percentile intervals use the same paired replicates as Table~\ref{tab:combine}. The two-step interval is defined in this subsection. Of the 364 distinct comparisons of combined tax liability between forecasts and periods that we computed, 52 have a percentile interval that excludes zero and a two-step interval that includes it. No comparison changes sign.\end{minipage}\end{table}
+\begin{minipage}{.9\linewidth}\footnotesize Million lei a year, combined tax liability. The gain is the mean annual absolute error of the forecast used for comparison less that of the forecast evaluated. The percentile confidence interval runs between the 2.5th and 97.5th percentiles of the gain recalculated in 3{,}000 replicates. The last two percentile confidence intervals use the same paired replicates as Table~\ref{tab:combine}. The two-step confidence interval is defined in this subsection. Of the 364 distinct comparisons of combined tax liability between forecasts and periods that we computed, 52 have a percentile confidence interval that excludes zero and a two-step confidence interval that includes it. No comparison changes sign.\end{minipage}\end{table}

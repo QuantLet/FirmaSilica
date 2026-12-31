@@ -2,7 +2,7 @@ Name of Quantlet: 'FS_ExposureRule'
 
 Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
 
-Description: 'Exposure of firms to a change of rules, computed before the forecast: share of firms for which the fiscal calculator returns a different microenterprise tax, rate or eligibility under the rules of year t than under those of the year before, with and without the tax on dividends, and among firms admitted to the regime. The rule uses the AI owner in the years in which more than 0.5% of firms are affected and the matched historical forecast otherwise; its error is reported for Claude Haiku 5.5 and GPT-6 Sol with paired 95% intervals.'
+Description: 'Exposure of firms to a change of rules, computed before the forecast: share of firms for which the fiscal calculator returns a different microenterprise tax, rate or eligibility under the rules of year t than under those of the year before, with and without the tax on dividends, and among firms admitted to the regime. The rule uses the AI owner in the years in which more than 0.5% of firms are affected and the matched historical forecast otherwise; its error is reported for Claude Haiku 5.5 and GPT-6 Sol with paired 95% confidence intervals.'
 
 Keywords:
 - large language models

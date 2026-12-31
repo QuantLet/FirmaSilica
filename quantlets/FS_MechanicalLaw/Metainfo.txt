@@ -2,7 +2,7 @@ Name of Quantlet: 'FS_MechanicalLaw'
 
 Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
 
-Description: 'The law applied mechanically, with no model and no fitted rates: a microenterprise that the rules of year t no longer admit moves to profit tax, the other firms stay in their regime and no firm enters. Reported on the accounts of t-2 with unknown prior regimes counted as microenterprises (m) or as profit-tax payers (p); firms with no reported number of employees are moved to profit tax or kept (k). Differences from the AI owner with paired 95% intervals.'
+Description: 'The law applied mechanically, with no model and no fitted rates: a microenterprise that the rules of year t no longer admit moves to profit tax, the other firms stay in their regime and no firm enters. Reported on the accounts of t-2 with unknown prior regimes counted as microenterprises (m) or as profit-tax payers (p); firms with no reported number of employees are moved to profit tax or kept (k). Differences from the AI owner with paired 95% confidence intervals.'
 
 Keywords:
 - large language models

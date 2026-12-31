@@ -2,7 +2,7 @@ Name of Quantlet: 'FS_Direct2024_2025'
 
 Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
 
-Description: 'The simulated change in microenterprise and profit tax liability between the preceding and the enacted schedule in 2024 and 2025, as answered by the AI owner (Claude Haiku 5.5): the enacted schedule at the choices under the preceding one, the effect of the change in choices and the total, with 95% intervals.'
+Description: 'The simulated change in microenterprise and profit tax liability between the preceding and the enacted schedule in 2024 and 2025, as answered by the AI owner (Claude Haiku 5.5): the enacted schedule at the choices under the preceding one, the effect of the change in choices and the total, with 95% confidence intervals.'
 
 Keywords:
 - large language models

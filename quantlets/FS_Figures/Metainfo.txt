@@ -2,7 +2,7 @@ Name of Quantlet: 'FS_Figures'
 
 Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
 
-Description: 'Figure 2 and Figures F.1 and J.1. Figure J.1 displays percentile intervals. Table 8 reports two-step intervals.'
+Description: 'Figure 2 and Figures F.1 and J.1. Figure J.1 displays percentile confidence intervals. Table 8 reports two-step confidence intervals.'
 
 Keywords:
 - large language models

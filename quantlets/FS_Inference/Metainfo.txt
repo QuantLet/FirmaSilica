@@ -20,19 +20,19 @@ Input:
 - by_quantity_gains_20261222.csv
 - by_quantity_20261222.csv
 - panel_level_20261222.csv
-- annual_errors_intervals.csv
+- annual_errors_confidence intervals.csv
 - audit_design.csv
 - audit_variance.csv
 - averages.csv
-- components_intervals.csv
+- components_confidence intervals.csv
 - fifteen_alternatives.csv
-- gains_intervals_methods.csv
+- gains_confidence intervals_methods.csv
 - mc_calibrated.csv
 - mc_design.csv
 - mc_design_diagnostics.csv
 - mc_gaussian_pair.csv
 - mc_gaussian_single.csv
-- offsetting_index_intervals.csv
+- offsetting_index_confidence intervals.csv
 - reform_less_no_reform.csv
 - two_step_all.csv
 - without_2018_2024.csv

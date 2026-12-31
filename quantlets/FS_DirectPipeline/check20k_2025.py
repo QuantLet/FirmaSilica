@@ -1,5 +1,5 @@
 """The two annual comparisons of 2025 with a lower limit near zero (boosting on t-2 less Haiku; law on t-2 with rates of all earlier years less Haiku),
-recomputed with 20,000 replicates under five seeds. The first seed, 121212, is the seed of every other interval. Aggregates only.
+recomputed with 20,000 replicates under five seeds. The first seed, 121212, is the seed of every other confidence interval. Aggregates only.
 usage: python check20k_2025.py  (writes interval_check_20000_2025.csv beside it)"""
 import sys, warnings
 from pathlib import Path

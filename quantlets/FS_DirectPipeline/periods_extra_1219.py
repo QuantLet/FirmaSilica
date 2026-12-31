@@ -1,4 +1,4 @@
-"""Paired intervals for further period sums of the historical forecasts against Haiku.
+"""Paired confidence intervals for further period sums of the historical forecasts against Haiku.
 Same code, replicates and seed as ~/c6mac/ft/owners12800/review2-1214/score_lawvar.py; writes nothing there. Aggregates only."""
 import sys, warnings
 from pathlib import Path

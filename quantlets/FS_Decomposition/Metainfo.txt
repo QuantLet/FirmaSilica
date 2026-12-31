@@ -18,8 +18,8 @@ Submitted: '27 December 2026'
 
 Input:
 - decomposition_annual.csv
-- decomposition_intervals_annual.csv
-- decomposition_intervals_summary.csv
+- decomposition_confidence intervals_annual.csv
+- decomposition_confidence intervals_summary.csv
 - decomposition_subsamples_annual.csv
 - decomposition_subsamples_summary.csv
 - decomposition_summary.csv

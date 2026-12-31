@@ -133,7 +133,7 @@ def filing_gap():
 
 
 def models_gain():
-    """Gain of each language model over the matched historical forecast, with paired 95% intervals. Values in
+    """Gain of each language model over the matched historical forecast, with paired 95% confidence intervals. Values in
     models_gain.csv (written by make_models_table.py), million lei, as in the table by kind of year."""
     d = pd.read_csv(HERE / "models_gain.csv")
     names = list(dict.fromkeys(d.model)); periods = list(dict.fromkeys(d.period))

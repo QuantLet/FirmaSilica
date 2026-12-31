@@ -32,7 +32,7 @@ reassign = {m: dict(years=v, original=ro[m]["All"][0], mean=ro[m]["All"][1], omi
 # selection on earlier years against the pair chosen with all years known
 sel = [dict(year=r["year"], partner=r["updated_2"], weight=float(r["haiku_weight"]), **{k: float(r[k]) for k in ("historical", "fixed_pair", "updated_pair", "prior_weight", "equal_weight", "sol")}) for r in rows("FS_Sensitivity/selection.csv")]
 selm = {k: float(v) for k, v in rows("FS_Sensitivity/selection_means.csv")[0].items() if k != "period"}
-# fifteen candidates in the reform years: two-step interval for one comparison and for the fifteen jointly
+# fifteen candidates in the reform years: two-step confidence interval for one comparison and for the fifteen jointly
 ts = {(r["model"], r["period"]): r for r in rows("FS_Inference/two_step_all.csv") if r["quantity"] == "combined" and r["against"] == "tm2m_pooled"}
 key = lambda m: "pair" if m == "haiku+sol" and ("haiku+sol", "change of rules") not in ts else m
 fifteen = []

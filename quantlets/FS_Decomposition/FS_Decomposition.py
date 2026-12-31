@@ -32,7 +32,7 @@ Forecast & Number & Allocation & Error & \shortstack{Offsetting\\index} & Number
 \bottomrule
 \end{tabular*}\par\smallskip
 \begin{minipage}{\linewidth}\footnotesize
-Million lei. For each year we sum each component over the three groups of prior regime. We then average its absolute value over the years. The last three columns give the minimum and maximum of the nine eight-year means obtained by omitting one year at a time. The offsetting index is one less the ratio of the sum of the absolute annual errors to the sum of the absolute values of the two annual components. It is descriptive and has no interval. The means of the two components do not add up to the mean error.
+Million lei. For each year we sum each component over the three groups of prior regime. We then average its absolute value over the years. The last three columns give the minimum and maximum of the nine eight-year means obtained by omitting one year at a time. The offsetting index is one less the ratio of the sum of the absolute annual errors to the sum of the absolute values of the two annual components. It is descriptive and has no confidence interval. The means of the two components do not add up to the mean error.
 \end{minipage}
 \end{table}
 """)
@@ -52,7 +52,7 @@ Year & \shortstack[r]{Matched historical\\forecast} & Claude Haiku 5.5 & GPT-6 S
 \bottomrule
 \end{tabular*}\par\smallskip
 \begin{minipage}{\linewidth}\footnotesize
-Million lei, signed, summed over the three groups of prior regime. The two components of a forecast in a year add up to its signed error in combined tax liability. Brackets give 95\% intervals from the replicates.
+Million lei, signed, summed over the three groups of prior regime. The two components of a forecast in a year add up to its signed error in combined tax liability. Brackets give 95\% confidence intervals from the replicates.
 \end{minipage}
 \end{table}
 """)

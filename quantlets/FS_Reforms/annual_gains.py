@@ -20,10 +20,10 @@ for b, M in enumerate(BLOCKS):
     pad = 3 - len(M)   # the second block leaves the last pair of columns empty, so both blocks align
     L += [r'\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlrlrl@{}}' + (r'\toprule' if b == 0 else r'\midrule'),
           ' & ' + ' & '.join([r'\multicolumn{2}{c}{' + lab + '}' for _, lab in M] + [r'\multicolumn{2}{c}{}'] * pad) + r'\\' + ''.join(r'\cmidrule(lr){%d-%d}' % (2 + 2 * j, 3 + 2 * j) for j in range(len(M))),
-          'Year & ' + ' & '.join([r'Gain & 95\% interval'] * len(M) + [' & '] * pad) + r'\\\midrule']
+          'Year & ' + ' & '.join([r'Gain & 95\% confidence interval'] * len(M) + [' & '] * pad) + r'\\\midrule']
     L += [t + ' & ' + ' & '.join([cell(k, t) for k, _ in M] + [' & '] * pad) + r'\\' for t in years]
     L += [(r'\bottomrule' if b == len(BLOCKS) - 1 else '') + r'\end{tabular*}' + (r'\par\smallskip' if b == len(BLOCKS) - 1 else r'\par')]
-L += [r"\begin{minipage}{\linewidth}\footnotesize Million lei. The gain is the absolute error of the matched historical forecast in combined tax liability less that of the model, so positive values favour the model. Brackets give paired 95\% intervals from 3{,}000 replicates, on the same firms and weights as Table~\mref{tab:whenmodels} of the paper. The Claude Haiku 5.5 columns repeat the first gain and its interval in Table~\ref{tab:when}. Nemotron 3.5 is asked in yes-or-no form and cannot call the calculator (Table~\ref{tab:nemotron}).\end{minipage}\end{table}"]
+L += [r"\begin{minipage}{\linewidth}\footnotesize Million lei. The gain is the absolute error of the matched historical forecast in combined tax liability less that of the model, so positive values favour the model. Brackets give paired 95\% confidence intervals from 3{,}000 replicates, on the same firms and weights as Table~\mref{tab:whenmodels} of the paper. The Claude Haiku 5.5 columns repeat the first gain and its confidence interval in Table~\ref{tab:when}. Nemotron 3.5 is asked in yes-or-no form and cannot call the calculator (Table~\ref{tab:nemotron}).\end{minipage}\end{table}"]
 (H / 'when_models_annual.tex').write_text('\n'.join(L) + '\n')
 print((H / 'when_models_annual.tex').read_text())
 
@@ -35,5 +35,5 @@ format_num = lambda x: f"{x:.1f}".replace("-", "$-$")
 def conf(name):
     pair = limits.loc[name]
     return "[" + format_num(pair.two_step_lo) + ", " + format_num(pair.two_step_hi) + "]"
-note = '\\begin{minipage}{\\linewidth}\\footnotesize Million lei. The gain is the absolute error of the matched historical forecast in combined tax liability less that of the model, so positive values favour the model. Brackets give paired 95\\% percentile intervals from 3{,}000 replicates. The firms and weights are those of Table~\\mref{tab:whenmodels}. For 2024 the two-step intervals are @HAIKU@ for Claude Haiku 5.5 and @SOL@ for GPT-6 Sol. Table~\\ref{tab:when} also reports the gains of Claude Haiku 5.5. Nemotron 3.5 is asked in yes-or-no form and cannot call the calculator (Table~\\ref{tab:nemotron}).\\end{minipage}\\end{table}'
+note = '\\begin{minipage}{\\linewidth}\\footnotesize Million lei. The gain is the absolute error of the matched historical forecast in combined tax liability less that of the model, so positive values favour the model. Brackets give paired 95\\% percentile confidence intervals from 3{,}000 replicates. The firms and weights are those of Table~\\mref{tab:whenmodels}. For 2024 the two-step confidence intervals are @HAIKU@ for Claude Haiku 5.5 and @SOL@ for GPT-6 Sol. Table~\\ref{tab:when} also reports the gains of Claude Haiku 5.5. Nemotron 3.5 is asked in yes-or-no form and cannot call the calculator (Table~\\ref{tab:nemotron}).\\end{minipage}\\end{table}'
 out.write_text(out.read_text().split(r'\begin{minipage}')[0]+note.replace("@HAIKU@",conf("haiku")).replace("@SOL@",conf("sol"))+"\n")

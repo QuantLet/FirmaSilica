@@ -1,5 +1,5 @@
 """19 Dec 2026. (a) Reassignment of the probabilities of Haiku and of Sol among comparable firms (within sampling stratum, prior regime and survey weight,
-firms with both tax bills, 10,000 permutations a year). (b) Combinations of the stored answers of the language models, with paired intervals.
+firms with both tax bills, 10,000 permutations a year). (b) Combinations of the stored answers of the language models, with paired confidence intervals.
 Same panel, valuation, weights, replicates and seed as when_models_sol_1219.py. Stored answers only. Aggregates only.
 usage: combine_1219.py OUT_PERM.csv OUT_COMB.csv"""
 import json, sys, warnings

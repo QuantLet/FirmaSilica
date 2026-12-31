@@ -5,7 +5,7 @@
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrlrlrl@{}}\toprule
  & & \multicolumn{6}{c}{Gain over}\\\cmidrule(l){3-8}
  & Mean annual & \multicolumn{2}{c}{historical forecast} & \multicolumn{2}{c}{Claude Haiku 5.5} & \multicolumn{2}{c}{GPT-6 Sol}\\\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(l){7-8}
-Average & error & Gain & 95\% interval & Gain & 95\% interval & Gain & 95\% interval\\\midrule
+Average & error & Gain & \shortstack[l]{95\% confidence\\interval} & Gain & \shortstack[l]{95\% confidence\\interval} & Gain & \shortstack[l]{95\% confidence\\interval}\\\midrule
 Two models, equal weights & 50.5 & 113.8 & [63.0, 151.9] & 46.5 & [19.1, 69.9] & 10.4 & [$-$25.5, 44.4]\\
 Two models, estimated weight & 58.3 & 106.0 & [53.0, 145.4] & 38.7 & [$-$2.0, 76.2] & 2.6 & [$-$14.7, 25.1]\\
 Four models, equal weights & 144.7 & 19.5 & [$-$23.5, 67.6] & $-$47.7 & [$-$68.4, $-$6.7] & $-$83.8 & [$-$127.1, $-$23.5]\\
@@ -24,7 +24,7 @@ Year & & & & Fixed & Updated & Estimated & Equal & Sol\\\midrule
 Mean &  &  & 274.0 & 276.9 & 344.6 & 81.4 & 41.9 & 94.6\\
 \bottomrule\end{tabular*}\par\smallskip
 \begin{minipage}{\linewidth}\footnotesize
-Million lei. Panel A gives mean annual absolute errors and gains over the indicated forecast, with percentile intervals from 3{,}000 paired replicates. The two models are Claude Haiku 5.5 and GPT-6 Sol. The four are those that share the prompt. Table~\ref{tab:inferencecompare} gives two-step intervals for the first row.
+Million lei. Panel A gives mean annual absolute errors and gains over the indicated forecast, with percentile confidence intervals from 3{,}000 paired replicates. The two models are Claude Haiku 5.5 and GPT-6 Sol. The four are those that share the prompt. Table~\ref{tab:inferencecompare} gives two-step confidence intervals for the first row.
 \par\smallskip
 In Panel B the fixed pair is GPT-6 Sol and Nemotron 3.5, selected on 2018--2022. The updated pair uses the ranking over 2018 through $t-1$. Both give the two models equal weights. In both panels we estimate the weight on Claude Haiku 5.5 by minimising the sum of absolute errors through $t-1$ on a grid from zero to one in steps of 0.01, starting at 0.50 in 2018. GPT-6 Sol receives the remainder. Column three applies only to the estimated weights in column seven. We report point estimates for Panel B.
 \end{minipage}\end{table}

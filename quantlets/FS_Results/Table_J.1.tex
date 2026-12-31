@@ -3,7 +3,7 @@
 \textit{A. Claude Haiku 5.5 by year}\par\smallskip
 \begin{tabular*}{.8\linewidth}{@{\extracolsep{\fill}}lrrrrl@{}}\toprule
  & Firms & \multicolumn{2}{c}{Absolute error} & \multicolumn{2}{c}{Gain of Claude Haiku 5.5}\\\cmidrule(lr){3-4}\cmidrule(l){5-6}
-Year & affected (\%) & \shortstack{Matched\\historical} & \shortstack{Claude\\Haiku 5.5} & Gain & 95\% interval\\\midrule
+Year & affected (\%) & \shortstack{Matched\\historical} & \shortstack{Claude\\Haiku 5.5} & Gain & 95\% confidence interval\\\midrule
 2018 & 3.1 & 190.0 & 300.9 & $-$110.9 & [$-$146.0, $-$75.8]\\
 2019 & 0 & 73.8 & 22.0 & 51.8 & [$-$30.9, 96.1]\\
 2020 & 0 & 43.5 & 96.6 & $-$53.1 & [$-$134.8, 32.6]\\
@@ -30,7 +30,7 @@ Year & Main change & \shortstack[r]{Affected\\(\%)} & \shortstack[r]{Coverage\\(
 2026 & Lower ceiling, new base and rate & 42.2 & 80.8 & 36.7 & 30.5 & 223.9\\
 \bottomrule\end{tabular*}\par\smallskip
 \begin{minipage}{\linewidth}\footnotesize
-Million lei. The gain is the absolute error of the matched historical forecast less that of the forecast evaluated. Panel A gives paired percentile intervals from 3{,}000 replicates and means for the periods indicated. A firm is affected if the two schedules give different results for the ceiling or employment test, rate or microenterprise tax on the accounts in the prompt. Missing employment counts as zero. The calculation omits the 2018 profit tax option, the 2023 choice of regime, ownership and consulting restrictions and the 2024 changes for common owners and linked firms. Shares use the survey weights among firms with known revenue and activity (Appendix~\ref{app:exposure}).
+Million lei. The gain is the absolute error of the matched historical forecast less that of the forecast evaluated. Panel A gives paired percentile confidence intervals from 3{,}000 replicates and means for the periods indicated. A firm is affected if the two schedules give different results for the ceiling or employment test, rate or microenterprise tax on the accounts in the prompt. Missing employment counts as zero. The calculation omits the 2018 profit tax option, the 2023 choice of regime, ownership and consulting restrictions and the 2024 changes for common owners and linked firms. Shares use the survey weights among firms with known revenue and activity (Appendix~\ref{app:exposure}).
 \par\smallskip
 Coverage is the share of total survey weight with both liabilities (Table~\mref{tab:valuationcoverage}). Number and Allocation are signed components for the average forecast, summed over the three groups of prior regime (Table~\ref{tab:decompyears}). They add to its signed error before rounding. For 2026 the change in the base followed the date in the prompt (Appendix~\ref{app:legal}).
 \end{minipage}\end{table}

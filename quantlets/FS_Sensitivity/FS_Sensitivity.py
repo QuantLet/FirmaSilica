@@ -1,7 +1,7 @@
 """Reproduce the retrospective checks in B, H, I and J from published aggregates.
 
 Run from an extracted package. All errors are in million lei. No model or
-network calls. The intervals are read from the paired inference output.
+network calls. The confidence intervals are read from the paired inference output.
 """
 from pathlib import Path
 from statistics import mean

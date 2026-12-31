@@ -122,14 +122,14 @@ def build():
 \setlength{\tabcolsep}{1.2pt}
 \textit{A. Selected forecasts and mean annual absolute error}\par\smallskip
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccrrr@{}}\toprule
-&\multicolumn{4}{c}{Forecast used in}& &\multicolumn{2}{c}{95\% interval for the error}\\
+&\multicolumn{4}{c}{Forecast used in}& &\multicolumn{2}{c}{\shortstack{95\% confidence interval\\for the error}}\\
 \cmidrule(lr){2-5}\cmidrule(l){7-8}
 Rule & 2023 & 2024 & 2025 & 2026 & Error & Within rule & All rules\\\midrule"""]
     for panel in [0,1]:
         if panel:
             lines.append(r"""\medskip\textit{B. Gain over the matched historical forecast and stability of the choice}\par\smallskip
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
-& &\multicolumn{2}{c}{95\% interval for the gain}&\multicolumn{2}{c}{Repeating the selection}\\
+& &\multicolumn{2}{c}{95\% confidence interval for the gain}&\multicolumn{2}{c}{Repeating the selection}\\
 \cmidrule(lr){3-4}\cmidrule(l){5-6}
 Rule & Gain & Within rule & All rules & \shortstack[r]{Same four\\choices (\%)} & \shortstack[r]{Gain, 2.5th and\\97.5th percentiles}\\\midrule""")
         for s in SCHED:
@@ -147,12 +147,12 @@ Rule & Gain & Within rule & All rules & \shortstack[r]{Same four\\choices (\%)} 
         lines.append(r'\bottomrule\end{tabular*}\par\smallskip')
     lines.append(r"\begin{minipage}{\linewidth}\footnotesize")
     lines.append(r"\textit{Fixed choices.} The estimated mean annual error of the best pair exceeds that of the best single model by "
-                 +fmt(delta)+r" million lei, with a simultaneous 95\% interval of "+interval(direct,'ci')
+                 +fmt(delta)+r" million lei, with a simultaneous 95\% confidence interval of "+interval(direct,'ci')
                  +r" million over the 50 fixed comparisons. We calculate the difference before rounding.\par\smallskip")
     lines.append(r"""
 Million lei a year. S denotes GPT-6 Sol, N Nemotron 3.5, Q Qwen 4 and H Claude Haiku 5.5. A plus sign denotes equal weights. We rank forecasts by mean absolute error from 2018 through 2022 or through the year preceding the forecast. The two best models are ranked separately. The best pair minimises the error of the average. The matched historical forecast has an error of 274.0 million lei. A positive gain favours the selected forecast.
 \par\smallskip
-The intervals allow for all choices within a rule or across rules, separately for error and gain. In the last two columns we repeat the selection in each of 1{,}000{,}000 draws. We report how often all four choices recur and the percentiles of the resulting gains.
+The confidence intervals allow for all choices within a rule or across rules, separately for error and gain. In the last two columns we repeat the selection in each of 1{,}000{,}000 draws. We report how often all four choices recur and the percentiles of the resulting gains.
 \end{minipage}\end{table}""")
     return '\n'.join(lines)+'\n'
 
