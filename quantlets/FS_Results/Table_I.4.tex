@@ -6,10 +6,10 @@
  & & \multicolumn{6}{c}{Gain over}\\\cmidrule(l){3-8}
  & Mean annual & \multicolumn{2}{c}{historical forecast} & \multicolumn{2}{c}{Claude Haiku 5.5} & \multicolumn{2}{c}{GPT-6 Sol}\\\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(l){7-8}
 Average & error & Gain & \shortstack[l]{95\% confidence\\interval} & Gain & \shortstack[l]{95\% confidence\\interval} & Gain & \shortstack[l]{95\% confidence\\interval}\\\midrule
-Two models, equal weights & 50.5 & 113.8 & [63.0, 151.9] & 46.5 & [19.1, 69.9] & 10.4 & [$-$25.5, 44.4]\\
-Two models, estimated weight & 58.3 & 106.0 & [53.0, 145.4] & 38.7 & [$-$2.0, 76.2] & 2.6 & [$-$14.7, 25.1]\\
-Four models, equal weights & 144.7 & 19.5 & [$-$23.5, 67.6] & $-$47.7 & [$-$68.4, $-$6.7] & $-$83.8 & [$-$127.1, $-$23.5]\\
-Median of five models & 159.8 & 4.4 & [$-$43.0, 36.2] & $-$62.9 & [$-$101.9, $-$29.5] & $-$98.9 & [$-$143.1, $-$57.0]\\
+Two models, equal weights & 47.9 & 117.1 & [64.4, 153.9] & 49.6 & [19.8, 69.2] & 12.5 & [$-$23.5, 47.3]\\
+Two models, estimated weight & 57.9 & 107.1 & [52.3, 148.6] & 39.6 & [$-$2.0, 77.2] & 2.5 & [$-$14.3, 26.1]\\
+Four models, equal weights & 145.5 & 19.4 & [$-$24.3, 70.0] & $-$48.0 & [$-$68.2, $-$5.8] & $-$85.2 & [$-$126.2, $-$23.5]\\
+Median of five models & 160.8 & 4.1 & [$-$45.0, 37.5] & $-$63.3 & [$-$104.7, $-$31.6] & $-$100.4 & [$-$146.6, $-$57.0]\\
 \bottomrule\end{tabular*}\par\smallskip
 
 \medskip\textit{B. Absolute errors in 2023--2026}\par\smallskip
@@ -17,11 +17,11 @@ Median of five models & 159.8 & 4.4 & [$-$43.0, 36.2] & $-$62.9 & [$-$101.9, $-$
 & \shortstack[l]{Partner of Sol\\if updated} & \shortstack[r]{Weight of\\Haiku} & \shortstack[r]{Matched\\historical} & \multicolumn{2}{c}{Selected pair} & \multicolumn{2}{c}{Haiku and Sol} & \\
 \cmidrule(lr){5-6}\cmidrule(lr){7-8}
 Year & & & & Fixed & Updated & Estimated & Equal & Sol\\\midrule
-2023 & Nemotron & 0.12 & 509.3 & 640.5 & 640.5 & 41.3 & 58.3 & 35.9\\
-2024 & Qwen & 0.12 & 253.2 & 227.4 & 634.9 & 93.6 & 6.2 & 121.1\\
-2025 & Haiku & 0.13 & 42.4 & 139.1 & 35.9 & 73.5 & 35.9 & 86.8\\
-2026 & Haiku & 0.13 & 291.1 & 100.5 & 67.2 & 117.1 & 67.2 & 134.7\\
-Mean &  &  & 274.0 & 276.9 & 344.6 & 81.4 & 41.9 & 94.6\\
+2023 & Nemotron & 0.12 & 509.2 & 640.5 & 640.5 & 41.3 & 58.3 & 35.9\\
+2024 & Qwen & 0.12 & 252.1 & 227.4 & 634.9 & 93.6 & 6.2 & 121.1\\
+2025 & Haiku & 0.13 & 41.2 & 139.1 & 35.9 & 73.5 & 35.9 & 86.8\\
+2026 & Haiku & 0.13 & 292.3 & 100.5 & 67.2 & 117.1 & 67.2 & 134.7\\
+Mean &  &  & 273.7 & 276.9 & 344.6 & 81.4 & 41.9 & 94.6\\
 \bottomrule\end{tabular*}\par\smallskip
 \begin{minipage}{\linewidth}\footnotesize
 Million lei. Panel A gives mean annual absolute errors and gains over the indicated forecast, with percentile confidence intervals from 3{,}000 paired replicates. The two models are Claude Haiku 5.5 and GPT-6 Sol. The four are those that share the prompt. Table~\ref{tab:inferencecompare} gives two-step confidence intervals for the first row.

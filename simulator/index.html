@@ -349,7 +349,7 @@ function labels(){const t=T[lang];const G=glossText[lang];$("b-gloss-s").textCon
 function changed(delay){labels();clearTimeout(timer);$("b-res").classList.add("busy");timer=setTimeout(load,delay===undefined?250:delay);}
 const GRID={};
 async function load(){const p=params().toString();
- try{const c=$("in-ceil").value,k=(+$("in-rate").value).toFixed(1)+"|"+($("in-emp").checked?"1":"0");if(!GRID[c]){const r=await fetch("data/c"+c+".json?v=a625e890d5",{cache:"no-cache"});if(!r.ok) throw Error(r.status);GRID[c]=await r.json();}const d=GRID[c][k];if(!d) throw Error(k);if(p!==params().toString()) return;CUR=d;$("b-res").classList.remove("busy");renderB();
+ try{const c=$("in-ceil").value,k=(+$("in-rate").value).toFixed(1)+"|"+($("in-emp").checked?"1":"0");if(!GRID[c]){const r=await fetch("data/c"+c+".json?v=fb5467743b",{cache:"no-cache"});if(!r.ok) throw Error(r.status);GRID[c]=await r.json();}const d=GRID[c][k];if(!d) throw Error(k);if(p!==params().toString()) return;CUR=d;$("b-res").classList.remove("busy");renderB();
   clearTimeout(poll); if(d.run.running||(d.ask&&d.ask.busy.length)) poll=setTimeout(load,20000);}catch(e){$("b-class").className="note";$("b-class").textContent=T[lang].err+" "+e.message;}}
 async function startRun(){const p=params();p.set("n",$("run-n").value);$("run-btn").disabled=true;
  const r=await fetch("/api/run?"+p.toString(),{method:"POST"});const d=await r.json();if(d.error||d.started===false){$("s3-status").textContent=d.error||d.reason;} load();}
@@ -829,7 +829,7 @@ $("in-emp").addEventListener("change",()=>changed(0));$("in-two").addEventListen
 $("lang").onclick=()=>{lang=lang==="ro"?"en":"ro";render();renderAccount();};
 
 render();
-fetch("data/meta.json?v=a625e890d5",{cache:"no-cache"}).then(r=>r.json()).then(d=>{META=d;if(!META.reforms[year]) year=2024;render();}).catch(e=>{if(view!==2) $("t-sub").textContent=T[lang].err;});
+fetch("data/meta.json?v=fb5467743b",{cache:"no-cache"}).then(r=>r.json()).then(d=>{META=d;if(!META.reforms[year]) year=2024;render();}).catch(e=>{if(view!==2) $("t-sub").textContent=T[lang].err;});
 </script>
 <div id="pnote"></div>
 </body>
