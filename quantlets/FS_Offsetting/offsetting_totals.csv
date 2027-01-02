@@ -1,15 +1,15 @@
 file,years,forecast,net_abs,sum_abs_groups,share_offset,groups
-offsetting_groups_accounts_t2.csv,2018-2026,haiku,872.9,2788.9,0.687,
-offsetting_groups_accounts_t2.csv,2018-2026,qwen,2597.6,4156.5,0.375,
-offsetting_groups_accounts_t2.csv,without 2023,haiku,792.2,2139.0,0.63,
-offsetting_groups_accounts_t2.csv,without 2023,qwen,2452.8,3471.5,0.293,
-offsetting_law_versions.csv,2018-2026,haiku,872.9,2788.9,0.687,tm2
-offsetting_law_versions.csv,2018-2026,tm2_pooled,2300.3,4269.8,0.461,tm2
-offsetting_law_versions.csv,2018-2026,tm2_stored,2893.0,4656.5,0.379,tm2
-offsetting_law_versions.csv,2018-2026,tm2m_pooled,1478.4,3208.3,0.539,tm2
-offsetting_law_versions.csv,2018-2026,tm2m_stored,2224.6,3879.6,0.427,tm2
-offsetting_law_versions.csv,without 2023,haiku,792.2,2139.0,0.63,tm2
-offsetting_law_versions.csv,without 2023,tm2_pooled,1231.0,2014.5,0.389,tm2
-offsetting_law_versions.csv,without 2023,tm2_stored,1823.7,2401.2,0.241,tm2
-offsetting_law_versions.csv,without 2023,tm2m_pooled,969.1,1511.9,0.359,tm2
-offsetting_law_versions.csv,without 2023,tm2m_stored,1715.3,2183.2,0.214,tm2
+offsetting_groups_accounts_t2.csv,2018-2026,haiku,2.9,4388.1,0.999,
+offsetting_groups_accounts_t2.csv,2018-2026,qwen,2465.1,5918.3,0.583,
+offsetting_groups_accounts_t2.csv,without 2023,haiku,2.9,4388.1,0.999,
+offsetting_groups_accounts_t2.csv,without 2023,qwen,2465.1,5918.3,0.583,
+offsetting_law_versions.csv,2018-2026,haiku,2.9,4388.1,0.999,tm2
+offsetting_law_versions.csv,2018-2026,tm2_pooled,2210.4,5521.3,0.6,tm2
+offsetting_law_versions.csv,2018-2026,tm2_stored,385.6,3288.0,0.883,tm2
+offsetting_law_versions.csv,2018-2026,tm2m_pooled,2630.3,4168.3,0.369,tm2
+offsetting_law_versions.csv,2018-2026,tm2m_stored,417.3,2502.5,0.833,tm2
+offsetting_law_versions.csv,without 2023,haiku,2.9,4388.1,0.999,tm2
+offsetting_law_versions.csv,without 2023,tm2_pooled,2210.4,5521.3,0.6,tm2
+offsetting_law_versions.csv,without 2023,tm2_stored,385.6,3288.0,0.883,tm2
+offsetting_law_versions.csv,without 2023,tm2m_pooled,2630.3,4168.3,0.369,tm2
+offsetting_law_versions.csv,without 2023,tm2m_stored,417.3,2502.5,0.833,tm2

@@ -50,7 +50,7 @@ Forecast & \shortstack[r]{Mean annual\\error} & Gain & \shortstack[l]{95\% confi
 
 # paper: quantity table, panel B with the two-step confidence intervals
 q = (H / "quantity_inputs.tex").read_text(); a, b = g("micro", "haiku", "2018-2026"), g("micro", "sol", "2018-2026")
-q2 = re.sub(r"\{290\.7 \[[^\]]*\]\}", lambda m: "{" + f"{f(a.estimate)} {iv(a.two_step_lo, a.two_step_hi)}" + "}", q); q2 = re.sub(r"\{138\.8 \[[^\]]*\]\}", lambda m: "{" + f"{f(b.estimate)} {iv(b.two_step_lo, b.two_step_hi)}" + "}", q2)
+q2 = re.sub(r"\{288\.9 \[[^\]]*\]\}", lambda m: "{" + f"{f(a.estimate)} {iv(a.two_step_lo, a.two_step_hi)}" + "}", q); q2 = re.sub(r"\{138\.1 \[[^\]]*\]\}", lambda m: "{" + f"{f(b.estimate)} {iv(b.two_step_lo, b.two_step_hi)}" + "}", q2)
 assert q2 != q and "Brackets give paired 95\\% confidence intervals." in q2; write("quantity.tex", q2.replace("Brackets give paired 95\\% confidence intervals.", "Brackets give two-step 95\\% confidence intervals (Section~\\ref{sec:inference})."))
 
 # Online Appendix: percentile and two-step confidence intervals side by side

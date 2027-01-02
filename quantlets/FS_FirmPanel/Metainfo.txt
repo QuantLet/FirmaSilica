@@ -2,7 +2,7 @@ Name of Quantlet: 'FS_FirmPanel'
 
 Published in: 'Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania'
 
-Description: 'Code that builds the firm-level panel from public sources: download of the published financial statements, exchange rates, the register of taxpayers with the tax regime of each firm, the Trade Register attributes, the firm by year panel and the inputs of the forecasts. The data are public; the panel itself is not distributed.'
+Description: 'Code that builds the firm-level panel from public sources: download of the published financial statements, exchange rates, the register of taxpayers with the tax regime of each firm, the rule for the two county-years missing from it, the Trade Register attributes, the firm by year panel and the inputs of the forecasts. The data are public; the panel itself is not distributed.'
 
 Keywords:
 - large language models

@@ -9,8 +9,8 @@ d = pd.read_csv(R / 'by_quantity_20261222.csv').set_index('forecast'); g = pd.re
 n = lambda x: f'{x:,.1f}'.replace('-', '$-$').replace(',', '{,}'); i = lambda x: f'{int(round(x)):,}'.replace(',', '{,}')
 ROWS = [('haiku', 'Claude Haiku 5.5', '$t-2$'), ('sol', 'GPT-6 Sol', '$t-2$'), ('qwen', 'Qwen 4', '$t-2$'), ('gptoss', 'gpt-oss-120b', '$t-2$'), ('nemotron', 'Nemotron 3.5', '$t-2$'),
         ('tm2m_pooled', 'Matched historical forecast', '$t-2$')]
-for k, v in (('haiku', 97.0), ('sol', 60.9), ('qwen', 288.6), ('gptoss', 312.9), ('nemotron', 300.0), ('tm2m_pooled', 164.3)): assert abs(d.loc[k, 'combined'] - v) < .05   # Table tab:summary
-for k, v in (('haiku', 93.7), ('sol', 245.6)): assert abs(d.loc[k, 'micro'] - v) < .05                                                          # Table tab:solextra
+for k, v in (('haiku', 97.5), ('sol', 60.4), ('qwen', 290.2), ('gptoss', 313.5), ('nemotron', 300.7), ('tm2m_pooled', 164.9)): assert abs(d.loc[k, 'combined'] - v) < .05   # Table tab:summary
+for k, v in (('haiku', 94.4), ('sol', 245.2)): assert abs(d.loc[k, 'micro'] - v) < .05                                                          # Table tab:solextra
 L = [r'\begin{table}[!htbp]\centering\footnotesize',
      r'\caption{Mean annual error by quantity forecast, 2018--2026}\label{tab:quantity}',
      r'\setlength{\tabcolsep}{3pt}',
